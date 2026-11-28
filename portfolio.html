@@ -95,6 +95,138 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
   </div>
 </section>
 
+<!-- VITRINE ANIMÉE -->
+<style>
+.sc-sec{padding:72px 0}
+.sc-wrap{display:grid;grid-template-columns:380px 1fr;gap:40px;align-items:start;margin-top:28px}
+.sc-list{display:grid;gap:10px;max-height:720px;overflow:auto;padding-right:6px}
+.sc-group{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B7280;margin:6px 0 2px}
+.sc-item{display:grid;gap:4px;text-align:left;background:#fff;border:1px solid #E8ECF4;border-radius:18px;padding:16px 18px;cursor:pointer;font-family:inherit;transition:transform .25s,border-color .25s,background .25s;position:relative}
+.sc-item:hover{transform:translateY(-2px);border-color:#C9D6F5}
+.sc-item.on{background:#0B0B0F;border-color:#0B0B0F;color:#fff}
+.sc-meta{font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6B7280}
+.sc-item.on .sc-meta{color:rgba(255,255,255,.6)}
+.sc-name{font-size:17px;font-weight:700;padding-right:84px}
+.sc-sub{font-size:13.5px;color:#6B7280}.sc-item.on .sc-sub{color:rgba(255,255,255,.7)}
+.sc-tag{position:absolute;top:16px;right:16px;font-size:11px;font-weight:700;border-radius:50px;padding:4px 10px;background:#E8F0FF;color:#0057FF}
+.sc-tag.c{background:#F5F7FC;color:#6B7280}
+.sc-item.on .sc-tag{background:rgba(255,255,255,.14);color:#fff}
+.sc-stage{position:sticky;top:110px}
+.sc-ctrl{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.sc-seg{display:inline-flex;background:#fff;border:1px solid #E8ECF4;border-radius:16px;padding:4px;gap:4px}
+.sc-seg button,.sc-pause{border:0;background:transparent;font:600 13.5px 'Poppins',sans-serif;padding:8px 16px;border-radius:12px;cursor:pointer;color:#6B7280}
+.sc-seg button.on{background:#0B0B0F;color:#fff}
+.sc-pause{border:1px solid #E8ECF4;background:#fff;color:#0B0B0F}
+.sc-view{position:relative;padding:0 56px 44px 0;min-height:420px}
+.sc-lap{border:1px solid #E8ECF4;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(11,11,15,.45)}
+.sc-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#F5F7FC;border-bottom:1px solid #E8ECF4}
+.sc-bar i{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:2px}
+.sc-url{margin:0 auto;font-size:11.5px;color:#6B7280;background:#fff;border-radius:6px;padding:3px 14px;min-width:180px;text-align:center}
+.sc-scr{aspect-ratio:16/10;overflow:hidden;background:#EEF1F7;position:relative}
+.sc-phone{position:absolute;right:0;bottom:0;width:31%;max-width:240px;border-radius:36px;background:#0B0B0F;padding:9px;box-shadow:0 30px 60px -20px rgba(11,11,15,.55)}
+.sc-phone .sc-scr{aspect-ratio:390/844;border-radius:28px}
+.sc-phone:before{content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);width:32%;height:18px;border-radius:20px;background:#0B0B0F;z-index:3}
+.sc-scr video{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.sc-scroll{position:absolute;inset:0;background-size:100% auto;background-repeat:no-repeat;background-position:50% 0;animation:scScroll 16s ease-in-out infinite}
+@keyframes scScroll{0%,8%{background-position:50% 0}46%,56%{background-position:50% 100%}94%,100%{background-position:50% 0}}
+.sc-view.paused .sc-scroll{animation-play-state:paused}
+.sc-view.m-desk .sc-phone{display:none}.sc-view.m-desk{padding:0}
+.sc-view.m-mob .sc-lap{display:none}.sc-view.m-mob{padding:0;display:flex;justify-content:center}
+.sc-view.m-mob .sc-phone{position:relative;width:300px;max-width:300px}
+.sc-view.nomob .sc-phone{display:none}.sc-view.nomob{padding:0}
+.sc-note{margin-top:14px;font-size:12.5px;color:#6B7280}
+.sc-cta{margin-top:16px}
+@media(max-width:980px){.sc-wrap{grid-template-columns:1fr}.sc-stage{position:static;order:-1}.sc-list{max-height:none}}
+.luna{margin-top:72px;border-radius:32px;padding:56px;background:linear-gradient(135deg,#5B3FA0,#8E6BD8 60%,#B48CF0);color:#fff;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;overflow:hidden}
+.luna-k{display:flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.9}
+.luna-k img{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.15)}
+.luna-k b{display:block;font-size:15px;letter-spacing:0;text-transform:none}
+.luna h3{font-size:clamp(40px,5vw,64px);line-height:1;margin:22px 0 14px;font-weight:800;letter-spacing:-.03em}
+.luna h3 em{font-style:italic;opacity:.85}
+.luna p{opacity:.9;max-width:460px;line-height:1.6}
+.luna-chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.luna-chips span{border:1px solid rgba(255,255,255,.35);border-radius:50px;padding:6px 14px;font-size:13px;background:rgba(255,255,255,.08)}
+.luna-did{background:rgba(255,255,255,.1);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;font-size:14px;margin-bottom:22px}
+.luna-did b{grid-column:1/-1;font-size:12px;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+.luna-btns{display:flex;flex-wrap:wrap;gap:10px}
+.luna-btns a{background:#fff;color:#2E1D5E;border-radius:14px;padding:11px 18px;font-weight:700;font-size:14px}
+.luna-btns a.o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.luna-shots{display:flex;justify-content:center;gap:0;perspective:1200px}
+.luna-shots img{width:34%;border-radius:22px;box-shadow:0 30px 60px -20px rgba(0,0,0,.45)}
+.luna-shots img:nth-child(1){transform:rotate(-8deg) translate(18%,6%)}
+.luna-shots img:nth-child(2){z-index:2;transform:translateY(-4%)}
+.luna-shots img:nth-child(3){transform:rotate(8deg) translate(-18%,6%)}
+@media(max-width:980px){.luna{grid-template-columns:1fr;padding:34px 24px}.luna-did{grid-template-columns:1fr}}
+</style>
+<section class="sc-sec" id="vitrine">
+  <div class="wrap">
+    <div class="sec-head"><div class="tag">Nos sites en mouvement</div><h2>Voyez-les comme vos clients<br>les verront.</h2><p>Choisissez un projet : il défile sur ordinateur et sur téléphone, comme en vrai.</p></div>
+    <div class="sc-wrap">
+      <div class="sc-list">
+        <div class="sc-group">Sites en ligne</div>
+        <button type="button" class="sc-item on" data-i="0"><span class="sc-meta">01 · Reims, France</span><span class="sc-name">Le Riad</span><span class="sc-sub">Restaurant oriental</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="1"><span class="sc-meta">02 · France</span><span class="sc-name">Imobuycash</span><span class="sc-sub">Plateforme d&#x27;investissement immobilier</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="2"><span class="sc-meta">03 · Reims, France</span><span class="sc-name">Reims Plomberie</span><span class="sc-sub">Artisan plombier</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="3"><span class="sc-meta">04 · Paris, France</span><span class="sc-name">Arc de Triomphe Autos</span><span class="sc-sub">Concession automobile</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="4"><span class="sc-meta">05 · Reims, France</span><span class="sc-name">Arena Pizza Kebab</span><span class="sc-sub">Restauration et commande en ligne</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="5"><span class="sc-meta">06 · Reims, France</span><span class="sc-name">Croc Meal</span><span class="sc-sub">Restauration rapide</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="6"><span class="sc-meta">07 · Reims, France</span><span class="sc-name">La Pizza</span><span class="sc-sub">Pizzeria et commande en ligne</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="7"><span class="sc-meta">08 · En ligne</span><span class="sc-name">LifeOS</span><span class="sc-sub">Application SaaS</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="8"><span class="sc-meta">09 · En ligne</span><span class="sc-name">Dripmoto</span><span class="sc-sub">Pièces et équipement moto</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="9"><span class="sc-meta">10 · En ligne</span><span class="sc-name">Maison Rivage</span><span class="sc-sub">Marque de vêtements</span><span class="sc-tag">En ligne</span></button><button type="button" class="sc-item" data-i="10"><span class="sc-meta">11 · France</span><span class="sc-name">Épiltherm</span><span class="sc-sub">Institut d&#x27;épilation</span><span class="sc-tag">En ligne</span></button>
+        <div class="sc-group">Concepts</div>
+        <button type="button" class="sc-item" data-i="11"><span class="sc-meta">12 · Kénitra, Maroc</span><span class="sc-name">Hammam &amp; spa pour femmes</span><span class="sc-tag c">Concept</span></button><button type="button" class="sc-item" data-i="12"><span class="sc-meta">13 · Casablanca, Maroc</span><span class="sc-name">Hammam &amp; spa</span><span class="sc-tag c">Concept</span></button><button type="button" class="sc-item" data-i="13"><span class="sc-meta">14 · Casablanca, Maroc</span><span class="sc-name">Studio Pilates &amp; yoga avec café</span><span class="sc-tag c">Concept</span></button><button type="button" class="sc-item" data-i="14"><span class="sc-meta">15 · Marrakech, Maroc</span><span class="sc-name">Studio de Reformer Pilates</span><span class="sc-tag c">Concept</span></button><button type="button" class="sc-item" data-i="15"><span class="sc-meta">16 · Tanger, Maroc</span><span class="sc-name">Studio reformer &amp; bien-être</span><span class="sc-tag c">Concept</span></button><button type="button" class="sc-item" data-i="16"><span class="sc-meta">17 · Kénitra, Maroc</span><span class="sc-name">Social wellness club</span><span class="sc-tag c">Concept</span></button><button type="button" class="sc-item" data-i="17"><span class="sc-meta">18 · Bouskoura, Maroc</span><span class="sc-name">Spa &amp; institut de beauté</span><span class="sc-tag c">Concept</span></button><button type="button" class="sc-item" data-i="18"><span class="sc-meta">19 · Sarasota, États-Unis</span><span class="sc-name">Entreprise de cuisines sur mesure</span><span class="sc-tag c">Concept</span></button><button type="button" class="sc-item" data-i="19"><span class="sc-meta">20 · Calgary, Canada</span><span class="sc-name">Aménagement de sous-sols</span><span class="sc-tag c">Concept</span></button>
+      </div>
+      <div class="sc-stage">
+        <div class="sc-ctrl">
+          <div class="sc-seg"><button type="button" class="on" data-mode="both">Les deux</button><button type="button" data-mode="desk">Ordinateur</button><button type="button" data-mode="mob">Mobile</button></div>
+          <button type="button" class="sc-pause" id="scPause">Pause</button>
+        </div>
+        <div class="sc-view" id="scView">
+          <div class="sc-lap"><div class="sc-bar"><span><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><span class="sc-url" id="scUrl"></span></div><div class="sc-scr" id="scDesk"></div></div>
+          <div class="sc-phone"><div class="sc-scr" id="scMob"></div></div>
+        </div>
+        <p class="sc-note" id="scNote"></p>
+        <div class="sc-cta"><a class="btn btn-blue" href="/contact.html">Je veux un site comme ça</a> <a class="btn btn-ghost" id="scVisit" href="#" target="_blank" rel="noopener">Visiter le site</a></div>
+      </div>
+    </div>
+
+    <div class="luna">
+      <div>
+        <div class="luna-k"><img src="img/omar/luna-avatar.png" alt=""><span>L'application que nous avons créée<b>Luna : AI Cycle Tracker</b></span></div>
+        <h3>Chaque phase<br><em>de vous.</em></h3>
+        <p>Une application de santé féminine qui écoute sans juger : suivi du cycle en trois langues, compagnon IA et accompagnement de grossesse, pensée autour de la confidentialité.</p>
+        <div class="luna-chips"><span>Compagnon IA qui connaît votre cycle</span><span>Prédictions cycle et ovulation</span><span>Grossesse, semaine 1 à 40</span><span>Calendriers grégorien et hégirien</span><span>Anglais, français, arabe</span><span>Données jamais revendues</span></div>
+        <div class="luna-did"><b>Ce que nous avons fait</b><span>Conception et développement</span><span>Publication sur l'App Store et Google Play</span><span>Captures et fiches des stores (ASO)</span><span>Lancement : publicité, carrousels TikTok, influence au Maghreb et au Moyen-Orient</span></div>
+        <div class="luna-btns"><a href="https://apps.apple.com/app/luna-ai-cycle-tracker/id6779824998" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=app.iamluna.luna" target="_blank" rel="noopener">Google Play</a><a class="o" href="https://iamluna.app" target="_blank" rel="noopener">iamluna.app ↗</a></div>
+      </div>
+      <div class="luna-shots"><img src="img/omar/luna-chat.jpg" alt="Luna, discussion avec l'IA" loading="lazy"><img src="img/omar/luna-cycle.jpg" alt="Luna, vue du cycle" loading="lazy"><img src="img/omar/luna-pregnancy.jpg" alt="Luna, suivi de grossesse" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var D=[{"k": "le-riad", "t": "img", "name": "Le Riad", "place": "Reims, France", "sub": "Restaurant oriental", "url": "https://restaurant-leriad-reims.fr/", "host": "restaurant-leriad-reims.fr", "d": "img/work/le-riad.jpg", "m": "img/work/le-riad-mobile.jpg", "tag": "En ligne"}, {"k": "imobuycash", "t": "img", "name": "Imobuycash", "place": "France", "sub": "Plateforme d'investissement immobilier", "url": "https://www.imobuycash.com/", "host": "imobuycash.com", "d": "img/work/imobuycash.jpg", "m": "img/work/imobuycash-mobile.jpg", "tag": "En ligne"}, {"k": "reims-plomberie", "t": "img", "name": "Reims Plomberie", "place": "Reims, France", "sub": "Artisan plombier", "url": "https://reimsplomberie.net/", "host": "reimsplomberie.net", "d": "img/work/reims-plomberie.jpg", "m": "img/work/reims-plomberie-mobile.jpg", "tag": "En ligne"}, {"k": "arc-de-triomphe", "t": "img", "name": "Arc de Triomphe Autos", "place": "Paris, France", "sub": "Concession automobile", "url": "https://www.arcdetriomphe.net/", "host": "arcdetriomphe.net", "d": "img/work/arc-de-triomphe.jpg", "m": "img/work/arc-de-triomphe-mobile.jpg", "tag": "En ligne"}, {"k": "arena", "t": "img", "name": "Arena Pizza Kebab", "place": "Reims, France", "sub": "Restauration et commande en ligne", "url": "https://www.arenapizza-reims.fr/", "host": "arenapizza-reims.fr", "d": "img/work/arena.jpg", "m": "img/work/arena-mobile.jpg", "tag": "En ligne"}, {"k": "croc-meal", "t": "img", "name": "Croc Meal", "place": "Reims, France", "sub": "Restauration rapide", "url": "https://aktoook.github.io/croc-meal/", "host": "aktoook.github.io", "d": "img/work/croc-meal.jpg", "m": "img/work/croc-meal-mobile.jpg", "tag": "En ligne"}, {"k": "pizza-paris", "t": "img", "name": "La Pizza", "place": "Reims, France", "sub": "Pizzeria et commande en ligne", "url": "https://pizzareims.fr/", "host": "pizzareims.fr", "d": "img/work/pizza-paris.jpg", "m": "img/work/pizza-paris-mobile.jpg", "tag": "En ligne"}, {"k": "lifeos", "t": "img", "name": "LifeOS", "place": "En ligne", "sub": "Application SaaS", "url": "https://www.lifeosapp.site/", "host": "lifeosapp.site", "d": "img/work/lifeos.jpg", "m": "img/work/lifeos-mobile.jpg", "tag": "En ligne"}, {"k": "dripmoto", "t": "img", "name": "Dripmoto", "place": "En ligne", "sub": "Pièces et équipement moto", "url": "https://dripmoto.com/", "host": "dripmoto.com", "d": "img/work/dripmoto.jpg", "m": "img/work/dripmoto-mobile.jpg", "tag": "En ligne"}, {"k": "maison-rivage", "t": "img", "name": "Maison Rivage", "place": "En ligne", "sub": "Marque de vêtements", "url": "https://maisonrivage.eu/", "host": "maisonrivage.eu", "d": "img/work/maison-rivage.jpg", "m": "", "tag": "En ligne"}, {"k": "epiltherm", "t": "img", "name": "Épiltherm", "place": "France", "sub": "Institut d'épilation", "url": "https://epiltherm.com/", "host": "epiltherm.com", "d": "img/work/epiltherm.jpg", "m": "", "tag": "En ligne"}, {"k": "vapeurs-dorient", "t": "vid", "name": "Hammam & spa pour femmes", "place": "Kénitra, Maroc", "sub": "", "url": "", "host": "concept", "d": "img/omar/vapeurs-dorient-desktop.mp4", "dp": "img/omar/vapeurs-dorient-desktop.jpg", "m": "img/omar/vapeurs-dorient-mobile.mp4", "mp": "img/omar/vapeurs-dorient-mobile.jpg", "tag": "Concept"}, {"k": "topkapi-hammams", "t": "vid", "name": "Hammam & spa", "place": "Casablanca, Maroc", "sub": "", "url": "", "host": "concept", "d": "img/omar/topkapi-hammams-desktop.mp4", "dp": "img/omar/topkapi-hammams-desktop.jpg", "m": "img/omar/topkapi-hammams-mobile.mp4", "mp": "img/omar/topkapi-hammams-mobile.jpg", "tag": "Concept"}, {"k": "align-casablanca", "t": "vid", "name": "Studio Pilates & yoga avec café", "place": "Casablanca, Maroc", "sub": "", "url": "", "host": "concept", "d": "img/omar/align-casablanca-desktop.mp4", "dp": "img/omar/align-casablanca-desktop.jpg", "m": "img/omar/align-casablanca-mobile.mp4", "mp": "img/omar/align-casablanca-mobile.jpg", "tag": "Concept"}, {"k": "cloud-pilates", "t": "vid", "name": "Studio de Reformer Pilates", "place": "Marrakech, Maroc", "sub": "", "url": "", "host": "concept", "d": "img/omar/cloud-pilates-desktop.mp4", "dp": "img/omar/cloud-pilates-desktop.jpg", "m": "img/omar/cloud-pilates-mobile.mp4", "mp": "img/omar/cloud-pilates-mobile.jpg", "tag": "Concept"}, {"k": "omind-wellness", "t": "vid", "name": "Studio reformer & bien-être", "place": "Tanger, Maroc", "sub": "", "url": "", "host": "concept", "d": "img/omar/omind-wellness-desktop.mp4", "dp": "img/omar/omind-wellness-desktop.jpg", "m": "img/omar/omind-wellness-mobile.mp4", "mp": "img/omar/omind-wellness-mobile.jpg", "tag": "Concept"}, {"k": "maison-alina", "t": "vid", "name": "Social wellness club", "place": "Kénitra, Maroc", "sub": "", "url": "", "host": "concept", "d": "img/omar/maison-alina-desktop.mp4", "dp": "img/omar/maison-alina-desktop.jpg", "m": "img/omar/maison-alina-mobile.mp4", "mp": "img/omar/maison-alina-mobile.jpg", "tag": "Concept"}, {"k": "le16eme-spa", "t": "vid", "name": "Spa & institut de beauté", "place": "Bouskoura, Maroc", "sub": "", "url": "", "host": "concept", "d": "img/omar/le16eme-spa-desktop.mp4", "dp": "img/omar/le16eme-spa-desktop.jpg", "m": "img/omar/le16eme-spa-mobile.mp4", "mp": "img/omar/le16eme-spa-mobile.jpg", "tag": "Concept"}, {"k": "sarasota-kitchen", "t": "vid", "name": "Entreprise de cuisines sur mesure", "place": "Sarasota, États-Unis", "sub": "", "url": "", "host": "concept", "d": "img/omar/sarasota-kitchen-desktop.mp4", "dp": "img/omar/sarasota-kitchen-desktop.jpg", "m": "img/omar/sarasota-kitchen-mobile.mp4", "mp": "img/omar/sarasota-kitchen-mobile.jpg", "tag": "Concept"}, {"k": "kave", "t": "vid", "name": "Aménagement de sous-sols", "place": "Calgary, Canada", "sub": "", "url": "", "host": "concept", "d": "img/omar/kave-desktop.mp4", "dp": "img/omar/kave-desktop.jpg", "m": "img/omar/kave-mobile.mp4", "mp": "img/omar/kave-mobile.jpg", "tag": "Concept"}],cur=0,mode=window.innerWidth<640?'mob':'both',paused=false;
+  var v=document.getElementById('scView'),dk=document.getElementById('scDesk'),mb=document.getElementById('scMob');
+  function media(src,poster,isVid){
+    if(!src)return '';
+    if(isVid)return '<video src="'+src+'" poster="'+poster+'" muted loop playsinline autoplay preload="metadata"></video>';
+    return '<div class="sc-scroll" style="background-image:url('+src+')"></div>';
+  }
+  function show(i){
+    cur=i;var it=D[i],vid=it.t==='vid';
+    dk.innerHTML=media(it.d,it.dp,vid);mb.innerHTML=media(it.m,it.mp,vid);
+    v.classList.toggle('nomob',!it.m);
+    document.getElementById('scUrl').textContent=vid?'concept · domaine masqué':it.host;
+    document.getElementById('scNote').textContent=vid?'Concept réalisé par notre équipe pour une entreprise réelle, enregistré en direct. Domaine masqué.':'Site en ligne, réalisé par Pixeldor.';
+    var a=document.getElementById('scVisit');a.style.display=it.url?'':'none';if(it.url)a.href=it.url;
+    document.querySelectorAll('.sc-item').forEach(function(b){b.classList.toggle('on',+b.dataset.i===i)});
+    apply();
+  }
+  function apply(){
+    v.classList.toggle('m-desk',mode==='desk');v.classList.toggle('m-mob',mode==='mob');v.classList.toggle('paused',paused);
+    document.querySelectorAll('.sc-seg button').forEach(function(b){b.classList.toggle('on',b.dataset.mode===mode)});
+    document.getElementById('scPause').textContent=paused?'Lecture':'Pause';
+    v.querySelectorAll('video').forEach(function(x){if(paused)x.pause();else{var p=x.play();if(p&&p.catch)p.catch(function(){})}});
+  }
+  document.querySelectorAll('.sc-item').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i)})});
+  document.querySelectorAll('.sc-seg button').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;apply()})});
+  document.getElementById('scPause').addEventListener('click',function(){paused=!paused;apply()});
+  show(0);
+})();
+</script>
+
 <!-- SITES IMMERSIFS 3D -->
 <section class="imm-section soft">
   <div class="wrap">
