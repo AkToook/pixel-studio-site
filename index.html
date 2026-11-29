@@ -368,16 +368,16 @@ html,body{overflow-x:clip}
 .note.left{text-align:left}
 
 /* Le constat (noir) */
-.problem{background:var(--ink);color:#fff;padding:120px 0}
-.problem-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
-.problem .tag{color:#8FB0FF}
-.problem h2{font-size:clamp(34px,4.4vw,56px);font-weight:900;letter-spacing:-.04em;line-height:1.02;margin-bottom:20px}
-.problem h2 .dim{color:rgba(255,255,255,.45)}
-.problem-txt > p{color:rgba(255,255,255,.7);font-size:17px;line-height:1.65;margin-bottom:24px}
+.problem{background:#EEF3FF;color:var(--ink);padding:120px 0}
+.problem-grid{display:grid;grid-template-columns:1.12fr 1fr;gap:56px;align-items:center}
+.problem h2{font-size:clamp(30px,3.3vw,44px);font-weight:900;letter-spacing:-.04em;line-height:1.04;margin-bottom:20px}
+.problem h2 .dim{color:#8A93A8}
+.problem-txt > p{color:var(--ink-2);font-size:17px;line-height:1.65;margin-bottom:24px}
 .problem-pts{list-style:none;display:grid;gap:10px;margin:0 0 32px;padding:0}
-.problem-pts li{font-size:16px;color:rgba(255,255,255,.85);border-top:1px solid rgba(255,255,255,.12);padding-top:12px}
-.problem-pts .bp-n{font-weight:900;color:#8FB0FF;margin-right:10px}
-.problem .sd-kicker{color:rgba(255,255,255,.55);text-align:left;margin-bottom:16px}
+.problem-pts li{font-size:16px;color:var(--ink);border-top:1px solid #D6E0F5;padding-top:12px}
+.problem-pts .bp-n{font-weight:900;color:var(--blue);margin-right:10px}
+.problem .sd-kicker{color:var(--muted);text-align:left;margin-bottom:16px}
+.problem .sd-bar,.problem .sd-results{box-shadow:0 24px 60px -20px rgba(0,87,255,.25)}
 .problem .sd-box{max-width:none;margin:0;color:var(--ink)}
 #offres .note{text-align:left}
 .problem .sd-bar{border-color:transparent}
@@ -578,8 +578,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 <section class="problem" aria-label="Exemple de recherche Google">
   <div class="wrap problem-grid">
     <div class="problem-txt">
-      <div class="tag">Pas de site web ? Vous perdez des clients.</div>
-      <h2>Vos clients vous cherchent.<br><span class="dim">Vous n'êtes pas là.</span></h2>
+      <div class="tag">Le constat</div>
+      <h2>Vous perdez de l'argent tous les jours,<br><span class="dim">sans même le savoir…</span></h2>
       <p>Chaque jour, des gens tapent votre métier et votre ville sur Google. S'ils ne vous trouvent pas, ils vont chez votre concurrent. On règle ça.</p>
       <ul class="problem-pts">
         <li><span class="bp-n">1/</span>Vous n'avez <strong>pas de site web</strong></li>
