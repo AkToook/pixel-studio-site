@@ -358,10 +358,124 @@ html,body{overflow-x:clip}
   .offer{padding:28px 22px;min-width:0}
   .offer h3{font-size:25px}
   .offer .pill{white-space:normal;flex-wrap:wrap;row-gap:6px}
-  .works{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:0 -20px;padding:4px 20px 14px;scrollbar-width:none}
-  .works::-webkit-scrollbar{display:none}
-  .work,.work.big{flex:0 0 84%;scroll-snap-align:center}
-  .work .shot .pic,.work.big .shot .pic{height:220px}
+}
+
+/* ===== Nouvelle mise en page des sections (rythme) ===== */
+.soft-bg{background:var(--soft)}
+.head.split{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:end;text-align:left;max-width:none;margin:0 0 56px}
+.head.split h2{margin:0}
+.head.split > p{margin:0 0 6px}
+.note.left{text-align:left}
+
+/* Le constat (noir) */
+.problem{background:var(--ink);color:#fff;padding:120px 0}
+.problem-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.problem .tag{color:#8FB0FF}
+.problem h2{font-size:clamp(34px,4.4vw,56px);font-weight:900;letter-spacing:-.04em;line-height:1.02;margin-bottom:20px}
+.problem h2 .dim{color:rgba(255,255,255,.45)}
+.problem-txt > p{color:rgba(255,255,255,.7);font-size:17px;line-height:1.65;margin-bottom:24px}
+.problem-pts{list-style:none;display:grid;gap:10px;margin:0 0 32px;padding:0}
+.problem-pts li{font-size:16px;color:rgba(255,255,255,.85);border-top:1px solid rgba(255,255,255,.12);padding-top:12px}
+.problem-pts .bp-n{font-weight:900;color:#8FB0FF;margin-right:10px}
+.problem .sd-kicker{color:rgba(255,255,255,.55);text-align:left;margin-bottom:16px}
+.problem .sd-box{max-width:none;margin:0;color:var(--ink)}
+#offres .note{text-align:left}
+.problem .sd-bar{border-color:transparent}
+.problem .sd-results{border-color:transparent}
+
+/* Offres en 3 pôles */
+.poles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pole{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;display:flex;flex-direction:column;min-width:0}
+.pole-n{font-size:13px;font-weight:700;letter-spacing:.1em;color:var(--muted)}
+.pole h3{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.15;margin:14px 0 10px}
+.pole > p{color:var(--muted);font-size:15px;line-height:1.6;margin-bottom:22px}
+.pole-list{display:grid;margin-bottom:28px;border-top:1px solid var(--line)}
+.pole-list a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);font-weight:600;font-size:15px;transition:color .2s,padding .2s}
+.pole-list a:hover{color:var(--blue);padding-left:4px}
+.pole-list em{font-style:normal;font-weight:500;font-size:13.5px;color:var(--muted);white-space:nowrap}
+.pole-ul{list-style:none;display:grid;gap:12px;margin:0 0 28px;padding:0;font-size:15px;color:var(--ink-2)}
+.pole-ul li{display:flex;gap:10px}.pole-ul li:before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--blue);margin-top:9px}
+.pole .btn{margin-top:auto;align-self:flex-start}
+.pole.featured{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pole.featured > p,.pole.featured .pole-n,.pole.featured .pole-list em{color:rgba(255,255,255,.6)}
+.pole.featured .pole-list,.pole.featured .pole-list a{border-color:rgba(255,255,255,.12)}
+.pole.featured .pole-list a:hover{color:#8FB0FF}
+.pole.featured .btn.white{color:var(--ink)}
+
+/* Réalisations : rail pleine largeur */
+#realisations .head.split{margin-bottom:40px}
+#realisations .head.split p{color:var(--muted);margin-top:14px;font-size:16px}
+.rail-ctrl{display:flex;align-items:center;justify-content:flex-end;gap:10px}
+.rail-ctrl a{font-weight:600;color:var(--blue);margin-right:10px}
+.rail-btn{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-size:18px;cursor:pointer;transition:border-color .2s,color .2s}
+.rail-btn:hover{border-color:var(--ink)}
+.works-rail{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px max(28px,calc((100vw - 1200px)/2 + 28px)) 18px;scroll-padding-left:max(28px,calc((100vw - 1200px)/2 + 28px))}
+.works-rail::-webkit-scrollbar{display:none}
+.works-rail .works{display:flex;gap:20px;width:max-content}
+.works-rail .work,.works-rail .work.big{flex:0 0 clamp(280px,40vw,520px);scroll-snap-align:start}
+.works-rail .work .shot .pic{height:300px}
+.works-rail .work:hover .shot img{transform:translateY(calc(-100% + 300px))}
+
+/* Méthode : titre fixe à gauche, étapes à droite */
+.method-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:72px;align-items:start}
+.method-l{position:sticky;top:110px}
+.method-l h2{font-size:clamp(34px,4.4vw,56px);font-weight:900;letter-spacing:-.04em;line-height:1.02;margin-bottom:30px}
+.method-l .guarantee{justify-content:flex-start;text-align:left;margin:0}
+.steps.v{display:grid;grid-template-columns:1fr;gap:0;border-left:2px solid var(--line);padding-left:36px}
+.steps.v .step{display:flex;gap:22px;background:none;border-radius:0;padding:0 0 44px;position:relative}
+.steps.v .step:last-child{padding-bottom:0}
+.steps.v .step b{flex:none;margin:0;position:absolute;left:-57px;top:0;box-shadow:0 0 0 6px #fff}
+.steps.v .step h3{font-size:22px;margin:6px 0 8px}
+.steps.v .step p{font-size:16px}
+
+/* Guides : une ligne de liens */
+.guides{padding:0 0 110px}
+.guides-row{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.guides-k{padding:26px 24px 26px 0}
+.guides-k .tag{margin-bottom:6px}
+.guides-k strong{display:block;font-size:20px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
+.guides-row a{display:block;padding:26px 24px;border-left:1px solid var(--line);font-weight:600;font-size:15.5px;line-height:1.4;position:relative;transition:background .2s}
+.guides-row a:hover{background:var(--soft)}
+.guides-row a span{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:8px}
+.guides-row a i{font-style:normal;color:var(--blue);margin-left:6px}
+
+/* FAQ 2 colonnes */
+.faq-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:72px;align-items:start}
+.faq-l{position:sticky;top:110px}
+.faq-l h2{font-size:clamp(34px,4.4vw,56px);font-weight:900;letter-spacing:-.04em;line-height:1.02;margin-bottom:16px}
+.faq-l p{color:var(--muted);margin-bottom:24px;font-size:16px}
+.faq-grid .faq{max-width:none;margin:0;border-top:1px solid var(--line)}
+
+/* CTA final noir pleine largeur */
+.final-sec{background:var(--ink);padding:110px 0}
+.final-sec .final{background:none;border-radius:0;padding:0;text-align:left;display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+.final-sec .final p{margin:18px 0 0;max-width:520px}
+.final-sec .cta-row{flex-direction:column;align-items:stretch;justify-content:flex-start}
+.final-sec .cta-row .btn{width:100%}
+.final-sec .btn.white{color:var(--ink)}
+footer{margin-top:0}
+
+@media(max-width:1000px){
+  .poles{grid-template-columns:1fr}
+  .problem-grid,.method-grid,.faq-grid,.final-sec .final{grid-template-columns:1fr;gap:40px}
+  .method-l,.faq-l{position:static}
+  .guides-row{grid-template-columns:1fr}
+  .guides-k{padding:24px 0 12px}
+  .guides-row a{border-left:0;border-top:1px solid var(--line);padding:20px 0}
+  .head.split{grid-template-columns:1fr;gap:16px}
+  .rail-ctrl{justify-content:flex-start}
+}
+@media(max-width:560px){
+  .problem,.final-sec{padding:80px 0}
+  section{padding:84px 0}
+  .guides{padding:0 0 84px}
+  .pole{padding:28px 22px}
+  .works-rail{padding:4px 20px 14px;scroll-padding-left:20px}
+  .works-rail .work,.works-rail .work.big{flex:0 0 84vw}
+  .works-rail .work .shot .pic{height:220px}
+  .rail-btn{display:none}
+  .steps.v{padding-left:28px}
+  .steps.v .step b{left:-49px}
 }
 .offer.featured .more{color:#fff}
 .xoffer .more{display:inline-block;margin-left:14px;font-weight:600;color:#fff;text-decoration:underline}
@@ -460,20 +574,20 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
   <script>(function(){var s=document.querySelector('.logos-set');if(!s)return;var c=s.cloneNode(true);c.setAttribute('aria-hidden','true');s.parentNode.appendChild(c)})();</script>
 </section>
 
-<!-- Bandeau bleu -->
-<section class="band">
-  <div class="wrap">
-    <h2>Pas de site web ?<br>Vous perdez des clients.</h2>
-    <div class="band-points two">
-      <div><span class="bp-n">1/</span>Vous n'avez <strong>pas de site web</strong></div>
-      <div><span class="bp-n">2/</span>Votre site est <strong>mal fait et invisible sur Google</strong></div>
+<!-- Le constat : section noire, texte à gauche, démo Google à droite -->
+<section class="problem" aria-label="Exemple de recherche Google">
+  <div class="wrap problem-grid">
+    <div class="problem-txt">
+      <div class="tag">Pas de site web ? Vous perdez des clients.</div>
+      <h2>Vos clients vous cherchent.<br><span class="dim">Vous n'êtes pas là.</span></h2>
+      <p>Chaque jour, des gens tapent votre métier et votre ville sur Google. S'ils ne vous trouvent pas, ils vont chez votre concurrent. On règle ça.</p>
+      <ul class="problem-pts">
+        <li><span class="bp-n">1/</span>Vous n'avez <strong>pas de site web</strong></li>
+        <li><span class="bp-n">2/</span>Votre site est <strong>mal fait et invisible sur Google</strong></li>
+      </ul>
+      <button type="button" class="btn blue" onclick="openIntake()">Réserver un appel gratuit →</button>
     </div>
-  </div>
-</section>
-
-<!-- Démo recherche Google -->
-<section class="search-demo" aria-label="Exemple de recherche Google">
-  <div class="wrap">
+    <div class="problem-demo">
     <p class="sd-kicker">Voilà ce que tapent vos clients en ce moment.</p>
     <div class="sd-box">
       <div class="sd-bar">
@@ -488,64 +602,54 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
         <div class="sd-miss"><span class="sd-dot"></span>Vous n'êtes pas là. Vos concurrents récupèrent vos clients.</div>
       </div>
     </div>
-    <h2 class="sd-h">Vos clients vous cherchent.<br><span class="em">Vous n'êtes pas là.</span></h2>
-    <p class="sd-p">Chaque jour, des gens tapent votre métier et votre ville sur Google. S'ils ne vous trouvent pas, ils vont chez votre concurrent. On règle ça.</p>
-    <div class="cta-row"><button type="button" class="btn blue" onclick="openIntake()">Réserver un appel gratuit →</button></div>
+    </div>
   </div>
 </section>
 
 <!-- Offres -->
 <section id="offres">
   <div class="wrap">
-    <div class="head">
-      <div class="tag">Nos offres</div>
-      <h2>Ce qu'on <span class="em">construit.</span></h2>
+    <div class="head split">
+      <div><div class="tag">Nos offres</div>
+      <h2>Ce qu'on construit.</h2></div>
       <p>Trois expertises, un seul interlocuteur, du premier appel à la mise en ligne.</p>
       <div class="market" role="tablist" aria-label="Choisir le pays pour les tarifs" style="display:none">
         <button type="button" data-market="fr" class="on" role="tab">France</button>
         <button type="button" data-market="ma" role="tab">Maroc</button>
       </div>
     </div>
-    <div class="offers">
-      <article class="offer">
-        <div class="num">01</div>
-        <h3>Sites web</h3>
-        <p>Vitrine, landing page ou e-commerce : un site rapide qui donne envie de vous contacter.</p>
-        <ul><li>Design sur mesure</li><li>Textes rédigés pour vous</li><li>SEO local inclus</li></ul>
-        <div class="pill">Site vitrine <b data-fr="dès 990 €" data-ma="dès 5 900 DH">dès 990 €</b></div>
-        <a class="more" href="creation-site-vitrine.html">Voir le détail →</a>
+    <div class="poles">
+      <article class="pole featured">
+        <div class="pole-n">01</div>
+        <h3>Studio de développement</h3>
+        <p>Sites, applications et outils métier sur mesure, rapides et pensés pour vos clients comme pour votre équipe.</p>
+        <div class="pole-list">
+          <a href="creation-site-vitrine.html"><span>Sites web</span><em data-fr="dès 990 €" data-ma="dès 5 900 DH">dès 990 €</em></a>
+          <a href="creation-web-app.html"><span>Web apps</span><em data-fr="dès 2 900 €" data-ma="dès 24 900 DH">dès 2 900 €</em></a>
+          <a href="creation-application-mobile.html"><span>Applications mobiles</span><em data-fr="dès 3 900 €" data-ma="dès 24 900 DH">dès 3 900 €</em></a>
+          <a href="creation-crm-erp.html"><span>CRM / ERP</span><em>sur devis</em></a>
+          <a href="refonte-site-web.html"><span>Refonte de site</span><em>sur devis</em></a>
+        </div>
+        <button type="button" class="btn white" onclick="openIntake()">Demander un devis →</button>
       </article>
-      <article class="offer featured">
-        <div class="num">02</div>
-        <h3>Web apps</h3>
-        <p>Réservations, tableau de bord, CRM : vos outils métier en ligne, pensés pour votre équipe.</p>
-        <ul><li>Espace client et admin</li><li>Paiement en ligne</li><li>Statistiques en temps réel</li></ul>
-        <div class="pill">Application web <b data-fr="dès 2 900 €" data-ma="dès 24 900 DH">dès 2 900 €</b></div>
-        <a class="more" href="creation-web-app.html">Voir le détail →</a>
+      <article class="pole">
+        <div class="pole-n">02</div>
+        <h3>Croissance et visibilité</h3>
+        <p>Être trouvé sur Google, apparaître sur Facebook et Instagram, et transformer les visites en appels.</p>
+        <div class="pole-list">
+          <a href="referencement-seo.html"><span>Référencement SEO</span><em>sur devis</em></a>
+          <a href="google-ads.html"><span>Google Ads</span><em>sur devis</em></a>
+          <a href="meta-ads.html"><span>Meta Ads</span><em>sur devis</em></a>
+          <a href="fiche-google-maps.html"><span>Fiche Google</span><em data-fr="290 €" data-ma="1 490 DH">290 €</em></a>
+        </div>
+        <button type="button" class="btn" onclick="openIntake()">Audit gratuit →</button>
       </article>
-      <article class="offer">
-        <div class="num">03</div>
-        <h3>Apps mobiles</h3>
-        <p>Une seule application pour iPhone et Android, simple à utiliser et rapide.</p>
-        <ul><li>iOS et Android</li><li>Commandes, livraison, rendez-vous</li><li>Notifications</li></ul>
-        <div class="pill">Application mobile <b data-fr="dès 3 900 €" data-ma="dès 24 900 DH">dès 3 900 €</b></div>
-        <a class="more" href="creation-application-mobile.html">Voir le détail →</a>
-      </article>
-    </div>
-    <div class="xoffers">
-      <article class="xoffer">
-        <div class="x-num">04</div>
-        <h3>Refonte &amp; optimisation</h3>
-        <p class="x-sub">Votre site existe, mais il ne rapporte pas ? On le fait évoluer.</p>
-        <ul><li>Audit technique et UX offert sous 48 h</li><li>Nouveau design pensé pour convertir</li><li>Migration sans coupure du site</li><li>SEO et suivi après la mise en ligne</li></ul>
-        <button type="button" class="btn white" onclick="openIntake()">Demander un audit →</button><a class="more" href="refonte-site-web.html">Voir le détail</a>
-      </article>
-      <article class="xoffer">
-        <div class="x-num">05</div>
-        <h3>Conseil &amp; stratégie</h3>
-        <p class="x-sub">Un projet de SaaS ou d'application ? On réfléchit avant de coder.</p>
-        <ul><li>Analyse de votre idée et de votre marché</li><li>Définition du MVP et estimation</li><li>Feuille de route et priorités</li><li>Accompagnement tech et design</li></ul>
-        <a class="btn white" href="https://calendly.com/pixelbyreda/" target="_blank" rel="noopener">Réserver un appel →</a><a class="more" href="conseil-strategie-digitale.html">Voir le détail</a>
+      <article class="pole">
+        <div class="pole-n">03</div>
+        <h3>Conseil en stratégie</h3>
+        <p>Un projet de SaaS ou d'application ? On réfléchit avant de coder.</p>
+        <ul class="pole-ul"><li>Analyse de votre idée et de votre marché</li><li>Définition du MVP et estimation</li><li>Feuille de route et priorités</li><li>Accompagnement tech et design</li></ul>
+        <a class="btn" href="https://calendly.com/pixelbyreda/" target="_blank" rel="noopener">Réserver un appel →</a>
       </article>
     </div>
     <p class="note">Prix de départ indicatifs. Devis gratuit et adapté à votre projet.</p>
@@ -594,13 +698,16 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 </section>
 
 <!-- Réalisations -->
-<section id="realisations" style="padding-top:0">
+<section id="realisations" class="soft-bg">
   <div class="wrap">
-    <div class="head">
-      <div class="tag">Réalisations</div>
-      <h2>Quelques <span class="em">projets.</span></h2>
-      <p>Des sites en ligne, à visiter. Passez la souris sur un projet pour le parcourir.</p>
+    <div class="head split">
+      <div><div class="tag">Réalisations</div>
+      <h2>Quelques projets.</h2>
+      <p>Des sites en ligne, à visiter. Passez la souris sur un projet pour le parcourir.</p></div>
+      <div class="rail-ctrl"><a href="portfolio.html">Voir tout →</a><button type="button" class="rail-btn" data-dir="-1" aria-label="Projets précédents">←</button><button type="button" class="rail-btn" data-dir="1" aria-label="Projets suivants">→</button></div>
     </div>
+  </div>
+  <div class="works-rail" id="worksRail">
     <div class="works">
       <a class="work big" href="https://restaurant-leriad-reims.fr/" target="_blank" rel="noopener"><div class="shot"><div class="bar"><i></i><i></i><i></i><span>restaurant-leriad-reims.fr</span></div><div class="pic"><img src="img/work/le-riad.jpg" alt="Site du restaurant Le Riad" loading="lazy"></div></div><div class="work-info"><strong>Le Riad</strong><span>Restaurant oriental · Commande et réservation</span></div></a>
       <a class="work big" href="https://www.imobuycash.com/" target="_blank" rel="noopener"><div class="shot"><div class="bar"><i></i><i></i><i></i><span>imobuycash.com</span></div><div class="pic"><img src="img/work/imobuycash.jpg" alt="Plateforme Imobuycash" loading="lazy"></div></div><div class="work-info"><strong>Imobuycash</strong><span>Plateforme d'investissement immobilier</span></div></a>
@@ -613,46 +720,47 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
       <a class="work" href="https://maisonrivage.eu/" target="_blank" rel="noopener"><div class="shot"><div class="bar"><i></i><i></i><i></i><span>maisonrivage.eu</span></div><div class="pic"><img src="img/work/maison-rivage.jpg" alt="Boutique Maison Rivage" loading="lazy"></div></div><div class="work-info"><strong>Maison Rivage</strong><span>Marque de vêtements · E-commerce</span></div></a>
       <a class="work" href="https://dripmoto.com/" target="_blank" rel="noopener"><div class="shot"><div class="bar"><i></i><i></i><i></i><span>dripmoto.com</span></div><div class="pic"><img src="img/work/dripmoto.jpg" alt="Boutique Dripmoto" loading="lazy"></div></div><div class="work-info"><strong>Dripmoto</strong><span>Pièces et équipement moto · E-commerce</span></div></a>
     </div>
-    <p class="note"><a href="portfolio.html">Voir toutes les réalisations →</a> &nbsp;·&nbsp; <a href="etudes-de-cas.html">Voir les études de cas →</a></p>
   </div>
+  <div class="wrap"><p class="note left">Des résultats chiffrés ? <a href="etudes-de-cas.html">Voir les études de cas →</a></p></div>
+  <script>(function(){var r=document.getElementById('worksRail');if(!r)return;document.querySelectorAll('.rail-btn').forEach(function(b){b.addEventListener('click',function(){var c=r.querySelector('.work');var w=c?c.getBoundingClientRect().width+20:400;r.scrollBy({left:+b.dataset.dir*w,behavior:'smooth'})})})})();</script>
 </section>
 
 <!-- Méthode -->
-<section id="methode" style="padding-top:0">
-  <div class="wrap">
-    <div class="head">
+<section id="methode">
+  <div class="wrap method-grid">
+    <div class="method-l">
       <div class="tag">Méthode</div>
-      <h2>De l'idée au site <span class="em">en ligne.</span></h2>
+      <h2>De l'idée au site en ligne.</h2>
+      <div class="guarantee"><span><strong>Satisfait ou remboursé.</strong> 2 révisions incluses. Si le résultat ne vous convient pas, on vous rembourse.</span></div>
     </div>
-    <div class="steps">
-      <div class="step"><b>1</b><h3>On s'appelle</h3><p>30 minutes pour comprendre votre activité et vos clients. Gratuit, sans engagement.</p></div>
-      <div class="step"><b>2</b><h3>Maquette sous 48 h</h3><p>Vous validez votre site avant le développement. On ne code rien sans votre accord.</p></div>
-      <div class="step"><b>3</b><h3>On construit</h3><p>Textes, design, SEO : on s'occupe de tout et vous suivez l'avancée.</p></div>
-      <div class="step"><b>4</b><h3>On livre et on reste</h3><p>Le code vous appartient. 3 mois de support inclus.</p></div>
+    <div class="steps v">
+      <div class="step"><b>1</b><div><h3>On s'appelle</h3><p>30 minutes pour comprendre votre activité et vos clients. Gratuit, sans engagement.</p></div></div>
+      <div class="step"><b>2</b><div><h3>Maquette sous 48 h</h3><p>Vous validez votre site avant le développement. On ne code rien sans votre accord.</p></div></div>
+      <div class="step"><b>3</b><div><h3>On construit</h3><p>Textes, design, SEO : on s'occupe de tout et vous suivez l'avancée.</p></div></div>
+      <div class="step"><b>4</b><div><h3>On livre et on reste</h3><p>Le code vous appartient. 3 mois de support inclus.</p></div></div>
     </div>
-    <div class="guarantee"><span><strong>Satisfait ou remboursé.</strong> 2 révisions incluses. Si le résultat ne vous convient pas, on vous rembourse.</span></div>
   </div>
 </section>
 
 <!-- Blog -->
-<section id="blog" style="padding-top:0">
-  <div class="wrap">
-    <div class="head">
-      <div class="tag">Guides</div>
-      <h2>Bien préparer <span class="em">votre site.</span></h2>
-    </div>
-    <div class="posts">
-      <a class="post" href="creation-site-web-paris.html"><span>Paris</span><h3>Créer un site web à Paris : prix, délais, méthode</h3><p>Ce qu'il faut savoir avant de lancer votre site en France.</p></a>
-      <a class="post" href="creation-site-web-maroc.html"><span>Maroc</span><h3>Créer un site web au Maroc : prix, délais, méthode</h3><p>WhatsApp, paiement en ligne, domaine .ma : le guide complet.</p></a>
-      <a class="post" href="blog/combien-coute-site-web-pme.html"><span>Tarifs</span><h3>Combien coûte un site web pour une PME ?</h3><p>Ce qui fait varier le prix et les pièges à éviter.</p></a>
-    </div>
+<section id="blog" class="guides">
+  <div class="wrap guides-row">
+    <div class="guides-k"><div class="tag">Guides</div><strong>Bien préparer votre site.</strong></div>
+    <a href="creation-site-web-paris.html"><span>Paris</span>Créer un site web à Paris : prix, délais, méthode<i>→</i></a>
+    <a href="creation-site-web-maroc.html"><span>Maroc</span>Créer un site web au Maroc : prix, délais, méthode<i>→</i></a>
+    <a href="blog/combien-coute-site-web-pme.html"><span>Tarifs</span>Combien coûte un site web pour une PME ?<i>→</i></a>
   </div>
 </section>
 
 <!-- FAQ -->
-<section id="faq" style="padding-top:0">
-  <div class="wrap">
-    <div class="head"><div class="tag">FAQ</div><h2>Vos <span class="em">questions.</span></h2></div>
+<section id="faq" class="soft-bg">
+  <div class="wrap faq-grid">
+    <div class="faq-l">
+      <div class="tag">FAQ</div>
+      <h2>Vos questions.</h2>
+      <p>Une autre question ? On vous répond en direct.</p>
+      <a class="btn" data-wa-geo href="https://wa.me/33620757517?text=Bonjour%20Pixeldor%2C%20j%27ai%20une%20question" target="_blank" rel="noopener">Poser ma question sur WhatsApp</a>
+    </div>
     <div class="faq">
       <details><summary>Quels sont les délais de livraison ?</summary><p>De 72 h pour un site vitrine simple à 2 semaines pour un site complet. Pour une web app ou une application mobile, le délai est fixé au devis. Dans tous les cas, vous recevez une maquette sous 48 h avant que l'on code.</p></details>
       <details><summary>Combien coûte un site web ?</summary><p><span data-fr="Un site vitrine démarre à 990 €, une web app à 2 900 € et une application mobile à 3 900 €." data-ma="Un site vitrine démarre à 5 900 DH, une web app et une application mobile à 24 900 DH.">Un site vitrine démarre à 990 €, une web app à 2 900 € et une application mobile à 3 900 €.</span> La maquette est validée avec vous avant le développement.</p></details>
@@ -664,11 +772,13 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 </section>
 
 <!-- CTA final -->
-<section id="contact" style="padding-top:0;padding-bottom:0">
+<section id="contact" class="final-sec">
   <div class="wrap">
     <div class="final">
+      <div class="final-txt">
       <h2>Parlons de votre<br>projet.</h2>
       <p>Dites-nous ce que vous voulez construire. On revient vers vous sous 24 h, sans engagement.</p>
+      </div>
       <div class="cta-row">
         <button type="button" class="btn white" onclick="openIntake()">Demander un devis →</button>
         <a class="btn ghost" data-wa-geo href="https://wa.me/33620757517?text=Bonjour%20Pixeldor%2C%20je%20voudrais%20discuter%20d%27un%20projet" target="_blank" rel="noopener">WhatsApp</a>
@@ -824,6 +934,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
   var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if(reduce){fill(list[0][0],list[0][1]);R.classList.add('show');return}
   var i=0,started=false;
+  fill(list[0][0],list[0][1]);R.classList.add('show');
   function type(el,txt,cb){var k=0;el.textContent='';(function step(){el.textContent=txt.slice(0,++k);if(k<txt.length)setTimeout(step,70);else cb&&cb()})()}
   function erase(el,cb){(function step(){el.textContent=el.textContent.slice(0,-1);if(el.textContent.length)setTimeout(step,35);else cb&&cb()})()}
   function cycle(){
