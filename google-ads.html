@@ -148,6 +148,36 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
   </div>
 </section>
 
+<style>
+.proof{background:#0B0B0F;color:#fff;padding:96px 0}
+.proof-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
+.proof .tag{color:#8FB0FF}
+.proof h2{color:#fff;font-size:clamp(30px,3.6vw,46px);font-weight:900;letter-spacing:-.04em;line-height:1.05;margin:12px 0 26px}
+.proof-stats{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:24px}
+.proof-stats div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:22px}
+.proof-stats b{display:block;white-space:nowrap;font-size:clamp(30px,4vw,52px);font-weight:900;letter-spacing:-.04em;line-height:1;color:#fff}
+.proof-stats span{display:block;margin-top:8px;font-size:14px;line-height:1.45;color:rgba(255,255,255,.7)}
+.proof p{color:rgba(255,255,255,.7);font-size:16px;line-height:1.6}
+.proof-vid{border-radius:22px;overflow:hidden;background:#000;box-shadow:0 40px 80px -30px rgba(0,87,255,.45)}
+.proof-vid video{display:block;width:100%;height:auto}
+@media(max-width:900px){.proof-grid{grid-template-columns:1fr;gap:32px}.proof{padding:72px 0}}
+@media(max-width:560px){.proof-stats{gap:10px}.proof-stats div{padding:18px 16px}.proof-stats b{font-size:30px}}
+</style>
+<section class="proof" id="resultats">
+  <div class="wrap proof-grid">
+    <div>
+      <div class="tag">Nos résultats</div>
+      <h2>Des campagnes qui ont déjà fait leurs preuves.</h2>
+      <div class="proof-stats">
+        <div><b>+2 M$</b><span>de budget publicitaire déjà dépensé pour nos clients</span></div>
+        <div><b>+80 M€</b><span>de chiffre d'affaires généré pour nos clients</span></div>
+      </div>
+      <p>Dans cette vidéo, on ouvre en direct nos comptes publicitaires et les rendez-vous obtenus pour nos clients du BTP.</p>
+    </div>
+    <div class="proof-vid"><video src="/img/resultats-btp.mp4" poster="/img/resultats-btp.jpg" controls playsinline preload="none"></video></div>
+  </div>
+</section>
+
 <section>
   <div class="wrap">
     <div class="sec-head"><div class="tag">Pour qui</div><h2>Cette offre est faite pour vous si…</h2></div>
