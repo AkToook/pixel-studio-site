@@ -7,7 +7,17 @@ const MAX = 300;
 const clean = (v) => String(v == null ? '' : v).replace(/[<>]/g, '').trim().slice(0, MAX);
 const esc = (s) => s.replace(/&/g, '&amp;');
 
+const ALLOWED = ['https://pixelstudioo.fr', 'https://www.pixelstudioo.fr'];
+
 module.exports = async (req, res) => {
+  const origin = req.headers.origin || '';
+  if (ALLOWED.includes(origin)) res.setHeader('Access-Control-Allow-Origin', origin);
+  res.setHeader('Access-Control-Allow-Methods', 'POST, OPTIONS');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
+  if (req.method === 'OPTIONS') {
+    res.status(204).end();
+    return;
+  }
   if (req.method !== 'POST') {
     res.status(405).json({ ok: false });
     return;

@@ -1,6 +1,8 @@
 /* Pixeldor one page: questions → contact → /api/lead (Telegram) → WhatsApp.
    Each page sets window.LP = {offre, wa, waText, questions:[{q,o:[...]}], fields:[{id,label,type,req}]} */
 (function () {
+  // Le site est servi par GitHub Pages : la fonction d'envoi Telegram tourne sur Vercel.
+  var LEAD_URL = 'https://pixel-studio-site.vercel.app/api/lead';
   var C = window.LP, step = 0, answers = [];
   var box = document.getElementById('quiz');
   var total = C.questions.length + 1;
@@ -52,7 +54,7 @@
     f.querySelector('.cta').disabled = true;
     track('Lead', { content_name: C.offre });
     try {
-      fetch('/api/lead', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(d) });
+      fetch(LEAD_URL, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(d) });
     } catch (x) {}
     var url = 'https://wa.me/' + C.wa + '?text=' + encodeURIComponent(C.waText.replace('{nom}', d.nom));
     box.innerHTML = '<div class="done"><div class="ok">✓</div><div class="q" style="margin-top:12px">C\'est noté, ' +
