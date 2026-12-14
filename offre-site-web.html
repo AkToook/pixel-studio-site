@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Votre site web dès 5 900 DH · Pixeldor</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/lp/lp.css">
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','887666694377103');fbq('track','PageView');</script>
+</head>
+<body>
+<main class="wrap">
+  <div class="brand"><i>P</i>PIXELDOR</div>
+  <span class="tag">PROMO DE FIN D'ANNÉE</span>
+  <h1>On crée votre <em>site web</em> professionnel</h1>
+  <p class="price">dès <s>7 900 DH</s> <b>5 900 DH</b></p>
+  <span class="note">5 places seulement · jusqu'au 31 décembre</span>
+  <ul class="pts">
+    <li>Maquette gratuite avant de vous engager</li>
+    <li>Budget fixe et délai écrit dès le départ</li>
+    <li>Plus de 40 sites livrés</li>
+  </ul>
+  <section class="card" id="quiz"></section>
+  <p class="legal">Vos réponses servent uniquement à vous recontacter. <a href="/confidentialite.html">Confidentialité</a></p>
+</main>
+<script>
+window.LP = {
+  offre: 'Site web 5 900 DH',
+  wa: '212788330413', // ← remplacer par le numéro WhatsApp Business (format 2126XXXXXXXX)
+  waText: "Bonjour Pixeldor, je m'appelle {nom}. Je viens de remplir le formulaire pour l'offre site web à 5 900 DH.",
+  questions: [
+    { k: 'Objectif', q: 'Quel est votre objectif principal avec un site web ?', o: [
+      'Ramener plus de clients et de ventes', 'Augmenter mon chiffre d\'affaires', 'Être plus crédible que mes concurrents',
+      'Donner une image pro', 'Un peu de tout ça, c\'est indispensable pour un business en 2026'] },
+    { k: 'Type de site', q: 'Quel type de site vous faut-il ?', o: [
+      'Site vitrine', 'Site e-commerce', 'Site sur mesure', 'Site avec espace admin + dashboard'] },
+    { k: 'Taille', q: 'Combien de salariés dans votre entreprise ?', o: ['1 à 5', '6 à 20', '21 à 50', 'Plus de 50'] },
+    { k: 'Budget', q: 'Quel budget prévoyez-vous pour votre site ?', o: [
+      'Moins de 10 000 DH', '10 000 à 20 000 DH', '20 000 à 30 000 DH', 'Plus de 30 000 DH'] }
+  ],
+  fields: [
+    { id: 'nom', label: 'Nom et prénom', req: true },
+    { id: 'tel', label: 'Téléphone (WhatsApp)', type: 'tel', req: true },
+    { id: 'entreprise', label: 'Nom de l\'entreprise', req: true },
+    { id: 'secteur', label: 'Secteur d\'activité', req: false }
+  ]
+};
+</script>
+<script src="/lp/lp.js"></script>
+</body>
+</html>

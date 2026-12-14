@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Acquisition B2B · Pixeldor</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/lp/lp.css">
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','887666694377103');fbq('track','PageView');</script>
+</head>
+<body>
+<main class="wrap">
+  <div class="brand"><i>P</i>PIXELDOR</div>
+  <span class="tag" style="background:var(--b)">ENTREPRISES B2B</span>
+  <h1>10 à 30 <em>RDV qualifiés</em> par mois, ou vous ne payez rien</h1>
+  <p class="sub">Pour les entreprises de services au Maroc : système d'acquisition B2B, publicité, funnel et qualification.</p>
+  <ul class="pts">
+    <li>Plus de 2 millions de dollars de budget publicitaire gérés</li>
+    <li>Plus de 10 millions de dollars de chiffre d'affaires générés pour nos clients</li>
+  </ul>
+  <section class="card" id="quiz"></section>
+  <p class="legal">Vos réponses servent uniquement à vous recontacter. <a href="/confidentialite.html">Confidentialité</a></p>
+</main>
+<script>
+window.LP = {
+  offre: 'Acquisition B2B',
+  wa: '212788330413', // ← remplacer par le numéro WhatsApp Business (format 2126XXXXXXXX)
+  waText: "Bonjour Pixeldor, je m'appelle {nom}. Je viens de remplir le formulaire pour l'acquisition B2B.",
+  questions: [
+    { k: 'Valeur client', q: 'Combien vous rapporte un client en moyenne ?', o: ['Moins de 50 000 DH', '50 000 à 200 000 DH', 'Plus de 200 000 DH'] },
+    { k: 'Acquisition', q: 'Comment trouvez-vous vos clients aujourd\'hui ?', o: ['Prospection', 'Réseau', 'Salons', 'Publicité'] },
+    { k: 'Budget pub / mois', q: 'Quel budget publicitaire mensuel prévoyez-vous ?', o: ['Moins de 10 000 DH', '10 000 à 30 000 DH', '30 000 à 60 000 DH'] }
+  ],
+  fields: [
+    { id: 'nom', label: 'Nom et prénom', req: true },
+    { id: 'tel', label: 'Téléphone (WhatsApp)', type: 'tel', req: true },
+    { id: 'entreprise', label: 'Nom de l\'entreprise', req: true },
+    { id: 'secteur', label: 'Votre secteur d\'activité', req: true }
+  ]
+};
+</script>
+<script src="/lp/lp.js"></script>
+</body>
+</html>
