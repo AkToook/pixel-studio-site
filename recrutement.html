@@ -43,7 +43,7 @@ nav{background:rgba(255,255,255,0.97);border-bottom:1px solid rgba(11,11,15,0.05
 .step.active{display:block}
 
 /* ── ROLE CARDS ── */
-.role-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:32px}
+.role-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-bottom:32px}
 .role-card{background:rgba(11,11,15,0.028);border:2px solid rgba(11,11,15,0.07);border-radius:18px;padding:28px 24px;cursor:pointer;transition:.25s;text-align:center;position:relative}
 .role-card:hover{border-color:rgba(11,11,15,0.175);background:rgba(11,11,15,0.042);transform:translateY(-2px)}
 .role-card.selected{border-color:var(--accent);background:rgba(0,87,255,.07)}
@@ -97,7 +97,10 @@ footer{border-top:1px solid var(--line);padding:24px 28px;text-align:center;font
 footer a{color:var(--accent)}
 
 @media(max-width:520px){.role-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.cv-note{font-size:14px;color:var(--muted);margin:4px 0 22px}
 </style>
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2430569001081411');fbq('track','PageView');</script>
 </head>
 <body>
 
@@ -124,6 +127,12 @@ footer a{color:var(--accent)}
   <div class="step active" id="step1">
     <p style="font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:20px">Tu es…</p>
     <div class="role-grid">
+      <div class="role-card" id="role-cold" onclick="selectRole(this,'cold')">
+        <div class="role-check">✓</div>
+        <span class="role-icon">☎️</span>
+        <div class="role-title">Cold caller</div>
+        <div class="role-sub">Tu appelles des entreprises et tu décroches des RDV. 100 % à la commission.</div>
+      </div>
       <div class="role-card" id="role-dev" onclick="selectRole(this,'dev')">
         <div class="role-check">✓</div>
         <span class="role-icon">💻</span>
@@ -154,12 +163,12 @@ footer a{color:var(--accent)}
         <input type="text" id="fNom" placeholder="Nom" required>
       </div>
       <div class="field">
-        <label>Email</label>
-        <input type="email" id="fEmail" placeholder="ton@email.com" required>
+        <label>Email (optionnel)</label>
+        <input type="email" id="fEmail" placeholder="ton@email.com">
       </div>
       <div class="field">
         <label>Téléphone</label>
-        <input type="tel" id="fPhone" placeholder="+33 6 …" required>
+        <input type="tel" id="fPhone" placeholder="06 12 34 56 78" inputmode="tel" autocomplete="tel" required>
       </div>
       <div class="field full">
         <label>LinkedIn (optionnel)</label>
@@ -167,13 +176,9 @@ footer a{color:var(--accent)}
       </div>
     </div>
 
-    <div class="drop-zone" id="dropZone">
-      <input type="file" id="cvInput" accept=".pdf,.doc,.docx" onchange="handleFile(this.files[0])">
-      <span class="drop-icon drop-default">📄</span>
-      <div class="drop-title drop-default">Glisse ton CV ici</div>
-      <div class="drop-sub drop-default">PDF, Word · Max 10 Mo</div>
-      <div class="drop-file-name" id="fileName"></div>
-    </div>
+    <p class="cv-note">📄 Ton CV : tu pourras l'envoyer directement sur WhatsApp juste après.</p>
+    <input class="hp" id="fWebsite" tabindex="-1" autocomplete="off">
+    <div id="formErr" style="color:#dc2626;font-size:14px;margin-bottom:12px"></div>
 
     <button class="btn-next" id="btnSubmit" onclick="submitForm()">Envoyer ma candidature →</button>
     <button class="btn-back" onclick="goStep(1)">← Changer de profil</button>
@@ -199,6 +204,7 @@ let _role = '';
 let _cvFile = null;
 
 const roleLabels = {
+  cold: '☎️ Cold caller',
   dev: '💻 Développeur Web / App',
   sales: '📞 Closer / Setter'
 };
@@ -226,23 +232,9 @@ function goStep(n) {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function handleFile(file) {
-  if (!file) return;
-  _cvFile = file;
-  const zone = document.getElementById('dropZone');
-  zone.classList.add('has-file');
-  document.getElementById('fileName').textContent = '✓ ' + file.name;
-}
-
-const dropZone = document.getElementById('dropZone');
-dropZone.addEventListener('dragover', e => { e.preventDefault(); dropZone.classList.add('drag-over'); });
-dropZone.addEventListener('dragleave', () => dropZone.classList.remove('drag-over'));
-dropZone.addEventListener('drop', e => {
-  e.preventDefault();
-  dropZone.classList.remove('drag-over');
-  const file = e.dataTransfer.files[0];
-  if (file) handleFile(file);
-});
+const LEAD_URL = 'https://pixel-studio-site.vercel.app/api/lead';
+const WA = '212787489791';
+const params = new URLSearchParams(location.search);
 
 function submitForm() {
   const prenom = document.getElementById('fPrenom').value.trim();
@@ -250,39 +242,36 @@ function submitForm() {
   const email = document.getElementById('fEmail').value.trim();
   const phone = document.getElementById('fPhone').value.trim();
   const linkedin = document.getElementById('fLinkedin').value.trim();
+  const err = document.getElementById('formErr');
 
-  if (!prenom || !nom || !email || !phone) {
-    alert('Merci de remplir tous les champs obligatoires.');
-    return;
-  }
+  if (!prenom || !nom || !phone) { err.textContent = 'Merci de remplir ton prénom, ton nom et ton téléphone.'; return; }
+  if (phone.replace(/\D/g, '').length < 9) { err.textContent = 'Numéro de téléphone invalide.'; return; }
+  err.textContent = '';
 
-  const roleLabel = roleLabels[_role];
-  const subject = encodeURIComponent('Candidature ' + roleLabel + ' — ' + prenom + ' ' + nom);
-  const body = encodeURIComponent(
-    'Bonjour,\n\n' +
-    'Nouvelle candidature reçue via pixelstudioo.fr :\n\n' +
-    'Profil : ' + roleLabel + '\n' +
-    'Prénom : ' + prenom + '\n' +
-    'Nom : ' + nom + '\n' +
-    'Email : ' + email + '\n' +
-    'Téléphone : ' + phone + '\n' +
-    (linkedin ? 'LinkedIn : ' + linkedin + '\n' : '') +
-    (_cvFile ? 'CV : ' + _cvFile.name + ' (voir pièce jointe)\n' : 'CV : non joint\n') +
-    '\nCordialement,\n' + prenom + ' ' + nom
-  );
+  const roleLabel = roleLabels[_role].replace(/^\S+\s/, '');
+  const d = {
+    offre: 'Candidature ' + roleLabel,
+    nom: prenom + ' ' + nom,
+    tel: phone,
+    website: document.getElementById('fWebsite').value,
+    answers: [{ q: 'Poste', r: roleLabel }]
+  };
+  if (email) d.answers.push({ q: 'Email', r: email });
+  if (linkedin) d.answers.push({ q: 'LinkedIn', r: linkedin });
+  ['utm_source', 'utm_campaign', 'utm_content', 'fbclid'].forEach(k => { if (params.get(k)) d[k] = params.get(k); });
 
-  const mailLink = 'mailto:universalis.ndco@gmail.com?subject=' + subject + '&body=' + body;
-  window.location.href = mailLink;
+  document.getElementById('btnSubmit').disabled = true;
+  try { if (window.fbq) fbq('track', 'Lead', { content_name: d.offre }); } catch (e) {}
+  try {
+    fetch(LEAD_URL, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(d) });
+  } catch (e) {}
 
+  const waUrl = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Bonjour, je viens de postuler chez Pixeldor (' + roleLabel + '). Je suis ' + prenom + ' ' + nom + ', voici mon CV :');
   document.getElementById('successNote').innerHTML =
-    '<strong>Important :</strong> Un email vient de s\'ouvrir dans votre messagerie. ' +
-    (_cvFile ? 'Pensez à joindre votre CV <strong>' + _cvFile.name + '</strong> en pièce jointe avant d\'envoyer.' : 'Joignez votre CV en pièce jointe.');
-
-  setTimeout(() => {
-    document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
-    document.getElementById('step3').classList.add('active');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  }, 800);
+    'Envoie ton CV sur WhatsApp pour accélérer : <a href="' + waUrl + '" style="color:var(--accent);font-weight:700">Ouvrir WhatsApp →</a>';
+  document.querySelectorAll('.step').forEach(s => s.classList.remove('active'));
+  document.getElementById('step3').classList.add('active');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 </script>
 </body>
