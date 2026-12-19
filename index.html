@@ -279,6 +279,63 @@ h1{font-size:clamp(40px,5.1vw,82px);line-height:.94}
 .hbar-line{flex:1;height:3px;border-radius:3px;background:rgba(11,11,15,.12);overflow:hidden}
 .hbar-line i{display:block;height:100%;width:100%;background:var(--blue);transform-origin:0 50%;transform:scaleX(0)}
 
+/* ───── Projets en mouvement ───── */
+.sc-intro{max-width:560px;color:var(--muted);font-size:18px;margin:-14px 0 40px}
+.sc-wrap{display:grid;grid-template-columns:350px minmax(0,1fr);gap:56px;align-items:start}
+.sc-list{display:grid;gap:10px}
+.sc-group{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:12px 0 2px}
+.sc-group:first-child{margin-top:0}
+.sc-item{position:relative;display:grid;gap:3px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px 18px;cursor:pointer;font:inherit;color:var(--ink);transition:transform .25s,border-color .25s,background .25s,color .25s}
+.sc-item:hover{transform:translateY(-2px);border-color:var(--blue)}
+.sc-item.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.sc-meta{font-size:11.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);padding-right:84px}
+.sc-name{font-family:var(--display);font-weight:800;font-size:19px;letter-spacing:-.01em;line-height:1.15}
+.sc-sub{font-size:14px;color:var(--muted)}
+.sc-item.on .sc-meta,.sc-item.on .sc-sub{color:rgba(255,255,255,.8)}
+.sc-tag{position:absolute;top:13px;right:13px;font-size:11px;font-weight:700;border-radius:50px;padding:4px 10px;background:var(--sky);color:var(--blue)}
+.sc-tag.c{background:var(--paper);color:var(--muted)}
+.sc-item.on .sc-tag{background:rgba(255,255,255,.2);color:#fff}
+.sc-ctrl{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:18px;flex-wrap:wrap}
+.sc-seg{display:inline-flex;background:#fff;border:1px solid var(--line);border-radius:16px;padding:4px;gap:4px}
+.sc-seg button,.sc-pause{border:0;background:transparent;font:600 14px/1 inherit;font-family:inherit;padding:10px 16px;border-radius:12px;cursor:pointer;color:var(--muted)}
+.sc-seg button.on{background:var(--blue);color:#fff}
+.sc-pause{border:1px solid var(--line);background:#fff;color:var(--ink)}
+.sc-view{position:relative;padding:0 56px 44px 0}
+.sc-lap{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -44px rgba(11,11,15,.4)}
+.sc-bar{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#F1EEE7;border-bottom:1px solid var(--line)}
+.sc-bar i{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:5px}
+.sc-url{margin:0 auto;font-size:12px;color:var(--muted);background:#fff;border-radius:6px;padding:3px 14px;min-width:180px;text-align:center}
+.sc-scr{aspect-ratio:16/10;overflow:hidden;background:#EDEAE3;position:relative}
+.sc-phone{position:absolute;right:0;bottom:0;width:31%;max-width:230px;border-radius:36px;background:#0B0B0F;padding:9px;box-shadow:0 30px 60px -22px rgba(11,11,15,.5)}
+.sc-phone .sc-scr{aspect-ratio:390/844;border-radius:28px}
+.sc-phone:before{content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);width:32%;height:18px;border-radius:20px;background:#0B0B0F;z-index:3}
+.sc-scr video{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.sc-scroll{position:absolute;inset:0;background-size:100% auto;background-repeat:no-repeat;background-position:50% 0;animation:scScroll 16s ease-in-out infinite}
+@keyframes scScroll{0%,8%{background-position:50% 0}46%,56%{background-position:50% 100%}94%,100%{background-position:50% 0}}
+.sc-view.paused .sc-scroll{animation-play-state:paused}
+.sc-view.m-desk .sc-phone,.sc-view.nomob .sc-phone{display:none}
+.sc-view.m-desk,.sc-view.nomob{padding:0}
+.sc-view.m-mob .sc-lap{display:none}
+.sc-view.m-mob{padding:0;display:flex;justify-content:center}
+.sc-view.m-mob .sc-phone{position:relative;width:min(270px,72vw);max-width:none}
+.sc-note{margin-top:18px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline}
+.sc-duo{margin-top:22px}
+.sc-more{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px 28px}
+@media(max-width:999px){
+  .sc-intro{margin:0 0 24px;font-size:17px}
+  .sc-wrap{grid-template-columns:minmax(0,1fr);gap:20px}
+  .sc-list{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -28px;padding:4px 28px 10px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .sc-list::-webkit-scrollbar{display:none}
+  .sc-group{display:none}
+  .sc-item{flex:none;width:236px;scroll-snap-align:center;align-content:start}
+  .sc-item:hover{transform:none}
+  .sc-view{padding:0 34px 34px 0}
+}
+@media(max-width:560px){
+  .sc-list{margin:0 -20px;padding:4px 20px 10px}
+  .sc-ctrl{justify-content:center}
+}
+
 /* ───── Méthode ───── */
 .methode{padding:150px 0 130px}
 .methode h2{max-width:9em;margin-bottom:120px}
@@ -676,87 +733,75 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 <section class="work" id="realisations">
   <div class="wrap work-head">
     <h2 class="rise"><span class="ln" style="--i:0"><span>Quelques</span></span> <span class="ln" style="--i:1"><span>projets.</span></span></h2>
-    <div class="meta"><span class="kick">01 — 05 / En ligne, à visiter</span><a class="ulink" href="portfolio.html">Voir tout le portfolio</a></div>
+    <div class="meta"><span class="kick">4 sites en ligne · 3 concepts</span><a class="ulink" href="portfolio.html">Voir tout le portfolio</a></div>
   </div>
-  <div class="hwrap" id="hwrap">
-    <div class="hpin">
-      <div class="htrack" id="htrack">
-
-        <article class="proj" style="--c:#A2401F;--t:#fff">
-          <div class="proj-l">
-            <div><div class="kick">01 / 05 · Restaurant marocain · Reims</div><h3>Le Riad</h3></div>
-            <div class="proj-story"><h4>Dîner sur place ou emporter ?</h4><p>Le site pose la question dès le premier écran et envoie chacun au bon endroit : la réservation d'une table ou la commande à emporter.</p><a class="ulink" href="https://restaurant-leriad-reims.fr/" target="_blank" rel="noopener">Voir le site ↗</a></div>
-          </div>
-          <div class="devices">
-            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>restaurant-leriad-reims.fr</em></span><img src="/img/home/le-riad-d.webp" width="960" height="600" alt="Page d'accueil du site Le Riad" loading="lazy"></span>
-            <span class="phone"><img src="/img/home/le-riad-m.webp" width="390" height="800" alt="" loading="lazy"></span>
-            <div class="tile"><small>Sur le site</small><strong>2 parcours</strong><span>Réserver une table, ou commander à emporter.</span></div>
-          </div>
-        </article>
-
-        <article class="proj" style="--c:#F6CF45;--t:#0B0B0F">
-          <div class="proj-l">
-            <div><div class="kick">02 / 05 · Investissement immobilier</div><h3>Imobuy&shy;cash</h3></div>
-            <div class="proj-story"><h4>Inspirer confiance, vite.</h4><p>Une plateforme en lancement n'a pas le droit au flou. Le premier projet ouvert apparaît dès l'accueil, avec le bouton pour devenir actionnaire.</p><a class="ulink" href="https://www.imobuycash.com/" target="_blank" rel="noopener">Voir le site ↗</a></div>
-          </div>
-          <div class="devices">
-            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>imobuycash.com</em></span><img src="/img/home/imobuycash-d.webp" width="960" height="600" alt="Page d'accueil de la plateforme Imobuycash" loading="lazy"></span>
-            <span class="phone"><img src="/img/home/imobuycash-m.webp" width="390" height="800" alt="" loading="lazy"></span>
-            <div class="tile"><small>Dès l'accueil</small><strong>Le projet ouvert</strong><span>Le premier bien à financer est présenté tout de suite.</span></div>
-          </div>
-        </article>
-
-        <article class="proj" style="--c:#D42B2B;--t:#fff">
-          <div class="proj-l">
-            <div><div class="kick">03 / 05 · Pizzeria · Reims</div><h3>Pizza Reims</h3></div>
-            <div class="proj-story"><h4>On a faim, on est sur son téléphone.</h4><p>Le site pose d'abord la question : livraison ou à emporter. Ensuite la carte, le panier et le numéro pour appeler restent sous la main.</p><a class="ulink" href="https://www.pizzareims.fr/" target="_blank" rel="noopener">Voir le site ↗</a></div>
-          </div>
-          <div class="devices">
-            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>pizzareims.fr</em></span><img src="/img/home/pizzareims-d.webp" width="960" height="600" alt="Page d'accueil du site Pizza Reims" loading="lazy"></span>
-            <span class="phone"><img src="/img/home/pizzareims-m.webp" width="390" height="800" alt="" loading="lazy"></span>
-            <div class="tile"><small>Sur le site</small><strong>Commander</strong><span>Livraison ou à emporter, le panier toujours visible.</span></div>
-          </div>
-        </article>
-
-        <article class="proj" style="--c:#CDBBF3;--t:#0B0B0F">
-          <div class="proj-l">
-            <div><div class="kick">04 / 05 · Institut d'épilation</div><h3>Épil&shy;therm</h3></div>
-            <div class="proj-story"><h4>Entrer dans l'institut avant de réserver.</h4><p>Une épilation définitive se choisit en confiance. Le site montre le lieu en grand et explique la méthode avant de proposer le rendez-vous.</p><a class="ulink" href="https://epiltherm.com/" target="_blank" rel="noopener">Voir le site ↗</a></div>
-          </div>
-          <div class="devices">
-            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>epiltherm.com</em></span><img src="/img/home/epiltherm-d.webp" width="960" height="600" alt="Page d'accueil du site Épiltherm" loading="lazy"></span>
-            <span class="phone"><img src="/img/home/epiltherm-m.webp" width="390" height="800" alt="" loading="lazy"></span>
-            <div class="tile"><small>L'ambiance</small><strong>Site immersif</strong><span>Le lieu en plein écran dès l'arrivée.</span></div>
-          </div>
-        </article>
-
-        <article class="proj" style="--c:#2F4A3A;--t:#fff">
-          <div class="proj-l">
-            <div><div class="kick">05 / 05 · Marque de vêtements</div><h3>Maison Rivage</h3></div>
-            <div class="proj-story"><h4>Une collection qui se vend en ligne.</h4><p>La boutique s'ouvre sur une image de la collection. Le panier reste accessible à tout moment.</p><a class="ulink" href="https://maisonrivage.eu/" target="_blank" rel="noopener">Voir le site ↗</a></div>
-          </div>
-          <div class="devices">
-            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>maisonrivage.eu</em></span><img src="/img/home/maison-rivage-d.webp" width="960" height="600" alt="Page d'accueil de la boutique Maison Rivage" loading="lazy"></span>
-            <span class="phone"><img src="/img/home/maison-rivage-m.webp" width="390" height="800" alt="" loading="lazy"></span>
-            <div class="tile"><small>Boutique</small><strong>E-commerce</strong><span>Catalogue, panier et paiement au même endroit.</span></div>
-          </div>
-        </article>
-
-        <article class="proj end">
-          <div class="kick">Et 40 autres</div>
-          <h3>Voir les 45 projets.</h3>
-          <div class="cta-duo col">
-            <button type="button" class="btn gold" onclick="openIntake()">Demander un devis <span class="ar" aria-hidden="true">→</span></button>
-            <a class="btn white" href="https://wa.me/212787489791?text=Bonjour%20Pixeldor%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20gratuit" target="_blank" rel="noopener">Réservez un appel gratuit</a>
-          </div>
-          <a class="ulink" href="portfolio.html">Ouvrir le portfolio</a>
-          <a class="ulink" href="etudes-de-cas.html">Des résultats chiffrés ? Les études de cas</a>
-        </article>
-
+  <div class="wrap">
+    <p class="sc-intro rv">Choisissez un projet : il défile sur ordinateur et sur téléphone, comme en vrai.</p>
+    <div class="sc-wrap">
+      <div class="sc-list" id="scList">
+        <div class="sc-group">Sites en ligne</div>
+        <button type="button" class="sc-item on" data-i="0"><span class="sc-meta">01 · Paris, France</span><span class="sc-name">Arc de Triomphe Autos</span><span class="sc-sub">Concession automobile</span><span class="sc-tag">En ligne</span></button>
+        <button type="button" class="sc-item" data-i="1"><span class="sc-meta">02 · Reims, France</span><span class="sc-name">Pizza Reims</span><span class="sc-sub">Pizzeria et commande en ligne</span><span class="sc-tag">En ligne</span></button>
+        <button type="button" class="sc-item" data-i="2"><span class="sc-meta">03 · Moto</span><span class="sc-name">Dripmoto</span><span class="sc-sub">Pièces et équipement moto</span><span class="sc-tag">En ligne</span></button>
+        <button type="button" class="sc-item" data-i="3"><span class="sc-meta">04 · Mode</span><span class="sc-name">Maison Rivage</span><span class="sc-sub">Marque de vêtements</span><span class="sc-tag">En ligne</span></button>
+        <div class="sc-group">Concepts</div>
+        <button type="button" class="sc-item" data-i="4"><span class="sc-meta">05 · Kénitra, Maroc</span><span class="sc-name">Hammam &amp; spa pour femmes</span><span class="sc-tag c">Concept</span></button>
+        <button type="button" class="sc-item" data-i="5"><span class="sc-meta">06 · Casablanca, Maroc</span><span class="sc-name">Studio Pilates &amp; yoga avec café</span><span class="sc-tag c">Concept</span></button>
+        <button type="button" class="sc-item" data-i="6"><span class="sc-meta">07 · Sarasota, États-Unis</span><span class="sc-name">Cuisines sur mesure</span><span class="sc-tag c">Concept</span></button>
       </div>
-      <div class="hbar" aria-hidden="true"><span id="hcount">01 / 05</span><span class="hbar-line"><i id="hline"></i></span><span>Défilez</span></div>
+      <div class="sc-stage">
+        <div class="sc-ctrl">
+          <div class="sc-seg"><button type="button" class="on" data-mode="both">Les deux</button><button type="button" data-mode="desk">Ordinateur</button><button type="button" data-mode="mob">Mobile</button></div>
+          <button type="button" class="sc-pause" id="scPause">Pause</button>
+        </div>
+        <div class="sc-view" id="scView">
+          <div class="sc-lap"><div class="sc-bar"><span><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i></span><span class="sc-url" id="scUrl">arcdetriomphe.net</span></div><div class="sc-scr" id="scDesk"></div></div>
+          <div class="sc-phone"><div class="sc-scr" id="scMob"></div></div>
+        </div>
+        <p class="sc-note"><span id="scNote">Site en ligne, réalisé par Pixeldor.</span> <a class="ulink" id="scVisit" href="https://www.arcdetriomphe.net/" target="_blank" rel="noopener">Visiter le site ↗</a></p>
+        <div class="cta-duo sc-duo">
+          <button type="button" class="btn" onclick="openIntake()">Je veux un site comme ça <span class="ar" aria-hidden="true">→</span></button>
+          <a class="btn ink-line" href="https://wa.me/212787489791?text=Bonjour%20Pixeldor%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20gratuit" target="_blank" rel="noopener">Réservez un appel gratuit</a>
+        </div>
+        <p class="sc-more"><a class="ulink" href="portfolio.html">Voir les 45 projets</a><a class="ulink" href="etudes-de-cas.html">Des résultats chiffrés ? Les études de cas</a></p>
+      </div>
     </div>
   </div>
+  <script>
+  (function(){
+    var D=[{"t":"img","name":"Arc de Triomphe Autos","url":"https://www.arcdetriomphe.net/","host":"arcdetriomphe.net","d":"/img/work/arc-de-triomphe.jpg","m":"/img/work/arc-de-triomphe-mobile.jpg","tag":"En ligne"},{"t":"img","name":"Pizza Reims","url":"https://www.pizzareims.fr/","host":"pizzareims.fr","d":"/img/work/pizza-paris.jpg","m":"/img/work/pizza-paris-mobile.jpg","tag":"En ligne"},{"t":"img","name":"Dripmoto","url":"https://dripmoto.com/","host":"dripmoto.com","d":"/img/work/dripmoto.jpg","m":"/img/work/dripmoto-mobile.jpg","tag":"En ligne"},{"t":"img","name":"Maison Rivage","url":"https://maisonrivage.eu/","host":"maisonrivage.eu","d":"/img/work/maison-rivage.jpg","m":"/img/work/maison-rivage-mobile.jpg","tag":"En ligne"},{"t":"vid","name":"Hammam & spa pour femmes","url":"","host":"concept","d":"/img/omar/vapeurs-dorient-desktop.mp4","dp":"/img/omar/vapeurs-dorient-desktop.jpg","m":"/img/omar/vapeurs-dorient-mobile.mp4","mp":"/img/omar/vapeurs-dorient-mobile.jpg","tag":"Concept"},{"t":"vid","name":"Studio Pilates & yoga avec café","url":"","host":"concept","d":"/img/omar/align-casablanca-desktop.mp4","dp":"/img/omar/align-casablanca-desktop.jpg","m":"/img/omar/align-casablanca-mobile.mp4","mp":"/img/omar/align-casablanca-mobile.jpg","tag":"Concept"},{"t":"vid","name":"Cuisines sur mesure","url":"","host":"concept","d":"/img/omar/sarasota-kitchen-desktop.mp4","dp":"/img/omar/sarasota-kitchen-desktop.jpg","m":"/img/omar/sarasota-kitchen-mobile.mp4","mp":"/img/omar/sarasota-kitchen-mobile.jpg","tag":"Concept"}],cur=0,mode=window.innerWidth<640?'mob':'both',paused=false,ready=false;
+    var v=document.getElementById('scView'),dk=document.getElementById('scDesk'),mb=document.getElementById('scMob'),list=document.getElementById('scList');
+    if(!v)return;
+    function media(src,poster,vid){
+      if(!src)return '';
+      if(vid)return '<video src="'+src+'" poster="'+poster+'" muted loop playsinline autoplay preload="metadata"></video>';
+      return '<div class="sc-scroll" style="background-image:url('+src+')"></div>';
+    }
+    function show(i){
+      cur=i;var it=D[i],vid=it.t==='vid',con=it.tag==='Concept';
+      if(ready){dk.innerHTML=media(it.d,it.dp,vid);mb.innerHTML=media(it.m,it.mp,vid);}
+      v.classList.toggle('nomob',!it.m);
+      document.getElementById('scUrl').textContent=con?'concept · domaine masqué':it.host;
+      document.getElementById('scNote').textContent=con?'Concept réalisé par notre équipe pour une entreprise réelle, enregistré en direct. Domaine masqué.':'Site en ligne, réalisé par Pixeldor.';
+      var a=document.getElementById('scVisit');a.style.display=it.url?'':'none';if(it.url)a.href=it.url;
+      list.querySelectorAll('.sc-item').forEach(function(b){var on=+b.dataset.i===i;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)});
+      apply();
+    }
+    function apply(){
+      v.classList.toggle('m-desk',mode==='desk');v.classList.toggle('m-mob',mode==='mob');v.classList.toggle('paused',paused);
+      document.querySelectorAll('.sc-seg button').forEach(function(b){b.classList.toggle('on',b.dataset.mode===mode)});
+      document.getElementById('scPause').textContent=paused?'Lecture':'Pause';
+      v.querySelectorAll('video').forEach(function(x){if(paused)x.pause();else{var p=x.play();if(p&&p.catch)p.catch(function(){})}});
+    }
+    list.querySelectorAll('.sc-item').forEach(function(b){b.addEventListener('click',function(){ready=true;show(+b.dataset.i);if(list.scrollWidth>list.clientWidth)list.scrollTo({left:b.getBoundingClientRect().left-list.getBoundingClientRect().left+list.scrollLeft-(list.clientWidth-b.offsetWidth)/2,behavior:'smooth'})})});
+    document.querySelectorAll('.sc-seg button').forEach(function(b){b.addEventListener('click',function(){mode=b.dataset.mode;apply()})});
+    document.getElementById('scPause').addEventListener('click',function(){paused=!paused;apply()});
+    if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)paused=true;
+    show(0);
+    function start(){if(ready)return;ready=true;show(cur)}
+    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();start()}},{rootMargin:'700px 0px'});io.observe(v)}else start();
+  })();
+  </script>
 </section>
 
 <!-- 8. Méthode -->
