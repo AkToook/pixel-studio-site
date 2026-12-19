@@ -153,7 +153,7 @@
       else if (dy > 5) nav.classList.add('hide');
       else if (dy < -5) nav.classList.remove('hide');
     }
-    if (callbtn) callbtn.classList.toggle('show', y > vh * 0.8);
+    if (callbtn) callbtn.classList.toggle('show', y > vh * 0.8 && !d.querySelector('#cnil-banner.visible'));
     if (!fx) return;
 
     if (hero && y < M.heroH + 40) {
