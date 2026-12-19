@@ -199,7 +199,7 @@ h1{font-size:clamp(40px,5.1vw,82px);line-height:.94}
 .lg-luna{font-size:21px;font-weight:300;letter-spacing:.18em;text-transform:lowercase}
 
 /* ───── Les chiffres en une phrase ───── */
-.manifest-sec{padding:130px 0 150px}
+.manifest-sec{padding:130px 0 30px}
 .manifest{font-family:var(--display);font-weight:700;font-size:clamp(29px,4.3vw,64px);line-height:1.06;letter-spacing:-.035em;max-width:1160px}
 .manifest .mf{display:block}
 .manifest .mf+.mf{margin-top:.55em}
@@ -207,37 +207,6 @@ h1{font-size:clamp(40px,5.1vw,82px);line-height:.94}
 .manifest b{font-weight:800;color:var(--blue)}
 .fx .manifest .w{opacity:.14;transition:opacity .3s}
 .fx .manifest .w.on{opacity:1}
-
-/* ───── Le constat ───── */
-.constat-in{background:var(--sky);color:var(--ink);padding:96px 0;display:flex;align-items:center;overflow:hidden}
-.pin .constat{height:230vh}
-.pin .constat-in{position:sticky;top:var(--gut);height:calc(100vh - 28px);padding:0}
-.constat-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;width:100%}
-.constat h2{font-size:clamp(34px,4.3vw,64px);margin:18px 0 22px}
-.constat h2 .dim{color:var(--blue)}
-.constat .kick{color:var(--blue)}
-.constat-txt>p{color:#3D4257;max-width:470px;margin-bottom:26px}
-.pts{list-style:none;display:grid;gap:10px;margin-bottom:34px}
-.pts li{display:flex;gap:14px;align-items:baseline;font-size:18px}
-.pts b{font-family:var(--display);color:var(--blue);font-size:22px}
-.sd-kicker{color:#3D4257;font-size:15px;margin-bottom:16px}
-.sd-bar{display:flex;align-items:center;gap:12px;background:#fff;color:var(--ink);box-shadow:0 14px 30px -18px rgba(0,40,140,.45);border-radius:999px;padding:19px 26px;font-size:19px;font-weight:600}
-.sd-bar svg{width:20px;height:20px;color:var(--muted);flex-shrink:0}
-.sd-q{white-space:pre}
-.sd-caret{width:2px;height:22px;background:var(--blue);animation:sdBlink 1s steps(1) infinite}
-@keyframes sdBlink{50%{opacity:0}}
-.sd-results{margin-top:14px;display:grid;gap:10px}
-.sd-meta{font-size:12.5px;color:#5B6178;padding:2px 6px}
-.sd-res{background:#fff;color:var(--ink);box-shadow:0 14px 30px -20px rgba(0,40,140,.4);border-radius:20px;padding:16px 22px}
-.sd-url{font-size:12.5px;color:var(--muted);display:flex;align-items:center;gap:8px}
-.sd-ad{font-size:11px;font-weight:700;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:2px 7px}
-.sd-title{color:var(--blue);font-weight:600;font-size:17px;margin:3px 0 2px}
-.sd-res p{color:var(--muted);font-size:13.5px}
-.sd-miss{display:flex;align-items:center;gap:12px;padding:18px 22px;background:var(--coral);color:#fff;border-radius:20px;font-weight:600;font-size:16px;transform-origin:0 50%}
-.sd-dot{width:10px;height:10px;border-radius:50%;background:#fff;flex-shrink:0}
-.fx .sd-res,.fx .sd-miss{opacity:0;transform:translateY(22px) rotate(1.2deg);transition:opacity .45s var(--ease),transform .55s var(--ease)}
-.fx .sd-res.on,.fx .sd-miss.on{opacity:1;transform:none}
-.fx .sd-miss.on{transform:rotate(-1.2deg)}
 
 /* ───── Ce qu'on construit ───── */
 .offres{padding:150px 0 60px}
@@ -456,9 +425,7 @@ footer{margin:var(--gut) var(--gut) 0;background:var(--sky);color:var(--ink);bor
   .hero{padding:116px 0 54px;min-height:0}
   .hero-grid{grid-template-columns:1fr;gap:64px}
   .stage{max-width:620px}
-  .manifest-sec{padding:90px 0}
-  .constat-grid{grid-template-columns:1fr;gap:44px}
-  .constat-in{padding:72px 0}
+  .manifest-sec{padding:90px 0 10px}
   .offres{padding:100px 0 40px}
   .offres-head{grid-template-columns:1fr;gap:18px;margin-bottom:90px}
   .offres-head p{justify-self:start}
@@ -500,8 +467,6 @@ footer{margin:var(--gut) var(--gut) 0;background:var(--sky);color:var(--ink);bor
   .cta-row{gap:18px}
   .phone{right:-6%}
   .stage-ui{margin-top:40px}
-  .pts li{font-size:16.5px}
-  .sd-bar{font-size:16px;padding:15px 20px}
   .tile{position:relative;right:auto;top:auto;width:auto;margin:34px 0 0 6%;transform:rotate(1.5deg)}
   .steps{grid-template-columns:1fr;gap:66px}
   .step{min-height:0}
@@ -619,38 +584,6 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 <section class="manifest-sec" aria-label="Pixeldor en chiffres">
   <div class="wrap">
     <p class="manifest" id="manifest"><span class="mf">Vous voyez votre maquette en <b>48 h</b>, offerte. Votre site est en ligne en <b>72 h</b> à <b>2 semaines</b>. On reste à vos côtés <b>3 mois</b>. Déjà <b>45 projets</b> livrés comme ça.</span> <span class="mf">Et pour votre marketing et votre communication : plus de <b>2 M$</b> de budget publicitaire gérés, plus de <b>10 M$</b> générés pour nos clients.</span></p>
-  </div>
-</section>
-
-<!-- 4. Le constat : la recherche Google se joue au scroll -->
-<section class="constat" id="constat" aria-label="Exemple de recherche Google">
-  <div class="constat-in blk">
-    <div class="wrap constat-grid">
-      <div class="constat-txt">
-        <div class="kick">Le constat</div>
-        <h2>Vous perdez de l'argent tous les jours, <span class="dim">sans même le savoir…</span></h2>
-        <p>Chaque jour, des gens tapent votre métier et votre ville sur Google. S'ils ne vous trouvent pas, ils vont chez votre concurrent. On règle ça.</p>
-        <ul class="pts">
-          <li><b>1/</b><span>Vous n'avez <strong>pas de site web</strong></span></li>
-          <li><b>2/</b><span>Votre site est <strong>mal fait et invisible sur Google</strong></span></li>
-        </ul>
-        <button type="button" class="btn blue" onclick="openIntake()">Réserver un appel gratuit <span class="ar" aria-hidden="true">→</span></button>
-      </div>
-      <div class="constat-demo">
-        <p class="sd-kicker">Voilà ce que tapent vos clients en ce moment.</p>
-        <div class="sd-bar">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-          <span class="sd-q" id="sdQ">restaurant <span class="bluet">Paris</span></span><span class="sd-caret" aria-hidden="true"></span>
-        </div>
-        <div class="sd-results" id="sdResults">
-          <div class="sd-meta">Exemple de résultats Google</div>
-          <div class="sd-res"><div class="sd-url"><span class="sd-ad">Sponsorisé</span>votre-concurrent.fr</div><div class="sd-title">Restaurant à <span class="sdV">Paris</span> — Réservez en ligne</div><p>Avis clients · Réservation en ligne · Ouvert 7j/7</p></div>
-          <div class="sd-res"><div class="sd-url">annuaire.fr › <span class="sdV">Paris</span></div><div class="sd-title">Les meilleurs restaurants à <span class="sdV">Paris</span></div><p>Comparez les avis, les prix et les horaires près de chez vous.</p></div>
-          <div class="sd-res"><div class="sd-url">google.com › maps</div><div class="sd-title">Restaurant à <span class="sdV">Paris</span> — Google Maps</div><p>Itinéraire · Horaires · Appeler</p></div>
-          <div class="sd-miss"><span class="sd-dot"></span>Vous n'êtes pas là. Vos concurrents récupèrent vos clients.</div>
-        </div>
-      </div>
-    </div>
   </div>
 </section>
 

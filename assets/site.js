@@ -62,6 +62,35 @@
     d.addEventListener('click', function () { setTimeout(sync, 400); });
     setTimeout(sync, 300);
   }
+  // Bloc « Le constat » : la recherche Google s'écrit puis les résultats arrivent, une seule fois.
+  var pc = d.querySelector('.pd-constat');
+  if (pc) {
+    var pq = pc.querySelector('.pdc-q'), pres = pc.querySelectorAll('.pdc-res'), mk = null, city = 'Paris';
+    try { mk = sessionStorage.getItem('pd_geo'); } catch (e) {}
+    if (!mk) { try { if (Intl.DateTimeFormat().resolvedOptions().timeZone === 'Africa/Casablanca') mk = 'ma'; } catch (e) {} }
+    if (mk === 'ma') city = 'Casablanca';
+    [].forEach.call(pc.querySelectorAll('.pdc-v'), function (e) { e.textContent = city; });
+    var full = 'restaurant ' + city;
+    var write = function (n) {
+      pq.textContent = full.slice(0, Math.min(n, 11));
+      if (n > 11) { var c = d.createElement('i'); c.textContent = full.slice(11, n); pq.appendChild(c); }
+    };
+    var still = window.matchMedia('(prefers-reduced-motion:reduce)').matches || !('IntersectionObserver' in window);
+    if (still) write(full.length);
+    else {
+      pc.classList.add('anim'); write(0);
+      new IntersectionObserver(function (es, o) {
+        if (!es[0].isIntersecting) return;
+        o.disconnect();
+        var n = 0, t = setInterval(function () {
+          write(++n);
+          if (n < full.length) return;
+          clearInterval(t);
+          [].forEach.call(pres, function (r, i) { setTimeout(function () { r.classList.add('on'); }, 250 + i * 320); });
+        }, 70);
+      }, { threshold: 0.35 }).observe(pc.querySelector('.pdc-demo'));
+    }
+  }
   // Sur les pages qui ont le bandeau cookies, le lien « Cookies » rouvre le choix au lieu de changer de page.
   var re = d.getElementById('cnilReopen');
   if (re && d.getElementById('cnil-banner')) re.addEventListener('click', function (e) { e.preventDefault(); });
