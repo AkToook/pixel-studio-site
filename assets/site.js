@@ -38,10 +38,7 @@
   }
   // Boutons flottants : WhatsApp en bas à droite partout, plus « Demander un devis » sur téléphone.
   if (!d.querySelector('.pd-fab') && d.body.classList.contains('pd-skin')) {
-    var geo = null, num = '33620757517';
-    try { geo = sessionStorage.getItem('pd_geo'); } catch (e) {}
-    if (!geo) { try { if (Intl.DateTimeFormat().resolvedOptions().timeZone === 'Africa/Casablanca') geo = 'ma'; } catch (e) {} }
-    if (geo === 'ma') num = '212788330413';
+    var num = '212787489791';
     var old = d.querySelector('a.wa[href*="wa.me"], a.wa-float[href*="wa.me"], .wa-float a[href*="wa.me"]');
     var msg = old && old.href.indexOf('?text=') > -1 ? old.href.split('?text=')[1] : 'Bonjour%20Pixeldor%2C%20je%20voudrais%20discuter%20d%27un%20projet';
     var onContact = /\/contact(\.html)?$/.test(location.pathname);
