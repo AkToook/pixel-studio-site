@@ -28,8 +28,6 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Pixeldor a-t-il un bureau à Casablanca ?","acceptedAnswer":{"@type":"Answer","text":"Non, et nous préférons le dire clairement : nous n'avons ni bureau ni adresse au Maroc. Vous nous joignez sur WhatsApp ou par téléphone au +212 7 88 33 04 13, et par e-mail. Le projet se cadre lors d'un appel en visio, ou lors d'un rendez-vous en personne quand notre responsable est sur place à Casablanca. Le décalage horaire avec la France ne dépasse généralement pas une heure, un peu plus pendant le Ramadan, ce qui permet de répondre dans la journée."}},{"@type":"Question","name":"Combien coûte la création d'un site web à Casablanca ?","acceptedAnswer":{"@type":"Answer","text":"Chez Pixeldor, un site vitrine démarre à 5 900 DH, une application web et une application mobile à 24 900 DH. Le devis est gratuit, la maquette est présentée en 48 h après la commande, et vous payez 40 % à la commande puis 60 % à la livraison, avec la garantie satisfait ou remboursé. Pour comparer avec les prix du marché, lisez notre article sur le prix d'un site web au Maroc."}},{"@type":"Question","name":"En combien de temps mon site sera-t-il en ligne ?","acceptedAnswer":{"@type":"Answer","text":"La maquette de la page d'accueil arrive sous 48 h. Un site est ensuite livré entre 72 h et deux semaines selon son ampleur ; pour une application web ou mobile, le délai est fixé dans le devis. Les démarches externes, comme l'enregistrement d'un domaine en .ma ou l'ouverture d'un contrat de paiement, peuvent s'ajouter à ce calendrier."}},{"@type":"Question","name":"Le site peut-il être en arabe en plus du français ?","acceptedAnswer":{"@type":"Answer","text":"Oui, sur demande. Une version arabe, affichée de droite à gauche, élargit votre clientèle ; nous la prévoyons dès la maquette pour éviter de tout reprendre ensuite."}},{"@type":"Question","name":"Faut-il choisir un nom de domaine en .ma ou en .com ?","acceptedAnswer":{"@type":"Answer","text":"Les deux fonctionnent. Le .ma, géré par l'ANRT, signale tout de suite une activité marocaine ; il s'enregistre auprès d'un prestataire, avec des justificatifs. Le .com convient mieux si vous visez aussi une clientèle internationale. Dans les deux cas, le domaine est enregistré à votre nom, et nous vous aidons à trancher selon votre cible."}},{"@type":"Question","name":"Pouvez-vous intégrer le paiement en ligne au Maroc ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Nous intégrons la passerelle que vous obtenez auprès de votre banque ou d'un établissement de paiement agréé, et nous pouvons prévoir le paiement à la livraison en parallèle. Le contrat de paiement lui-même se signe entre votre entreprise et l'organisme de paiement."}},{"@type":"Question","name":"Travaillez-vous aussi ailleurs qu'à Casablanca ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Nous accompagnons des entreprises dans tout le Maroc, notamment à Rabat, Marrakech, Tanger, Agadir ou Fès, avec la même méthode. Notre guide de la création de site web au Maroc détaille les besoins propres à chaque ville."}}]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--accent:#0057FF;--sky:#3D7BFF;--green:#16A34A;--muted:rgba(11,11,15,0.55);--line:rgba(11,11,15,0.07);--display:'Poppins',system-ui,sans-serif;--body:'Poppins',system-ui,sans-serif}
@@ -140,19 +138,26 @@ document.addEventListener('click',function(e){
 },true);
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.pd-dd.open').forEach(function(x){x.classList.remove('open')})});
 </script>
+<link rel="preload" href="/assets/fonts/cabinet-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
-<nav>
-  <a href="index.html" class="nav-logo">Pixel<span>dor</span></a>
-  <div class="nav-links">
-    <span class="pd-dd"><a href="/services.html">Services</a><span class="pd-dd-menu"><span class="pd-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pd-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pd-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pd-dd-all" href="/services.html">Tous les services</a></span></span>
-    <a href="/portfolio.html">Projets</a>
-    <a href="recrutement.html">On recrute</a>
-    <a href="blog.html">Blog</a>
-    <a href="/ar/agence-web-casablanca.html" lang="ar" hreflang="ar">العربية</a>
+<body class="pd-skin pd-city">
+<!--pdn-->
+<div class="pdn" id="pdn" role="banner">
+  <div class="pdn-in">
+    <a href="/" class="pdn-logo" aria-label="Pixeldor, accueil"><i aria-hidden="true">P.</i>Pixeldor</a>
+    <ul class="pdn-menu" id="pdnMenu">
+      <li><span class="pdn-dd"><a href="/services.html">Services</a><span class="pdn-dd-menu"><span class="pdn-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pdn-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pdn-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pdn-dd-all" href="/services.html">Tous les services</a></span></span></li>
+      <li><a href="/portfolio.html">Réalisations</a></li>
+      <li><a href="/recrutement.html">On recrute</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+    <a class="pdn-cta" href="https://wa.me/212788330413?text=Bonjour%2C%20je%20cherche%20une%20agence%20web%20pour%20mon%20entreprise%20%C3%A0%20Casablanca" target="_blank" rel="noopener">Démarrer un projet</a>
+    <button type="button" class="pdn-burger" id="pdnBurger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
-  <a href="https://wa.me/212788330413?text=Bonjour%2C%20je%20cherche%20une%20agence%20web%20pour%20mon%20entreprise%20%C3%A0%20Casablanca" class="nav-cta">Devis gratuit →</a>
-</nav>
+</div>
+<!--/pdn-->
 
 <div class="wrap">
 
@@ -345,9 +350,66 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 
 </div>
 
-<footer>
-  <p><a href="index.html">← Retour au site Pixeldor</a> &nbsp;·&nbsp; <a href="agence-web-paris.html">Agence web Paris</a> &nbsp;·&nbsp; <a href="creation-site-web-maroc.html">Création de site web au Maroc</a> &nbsp;·&nbsp; © 2026 Pixeldor</p>
-</footer>
+<!--pdf-->
+<div class="pdf" role="contentinfo">
+  <div class="pdf-wrap">
+    <div class="pdf-grid">
+      <div>
+        <a href="/" class="pdn-logo"><i aria-hidden="true">P.</i>Pixeldor</a>
+        <p>Sites web, web apps et applications mobiles sur mesure, à Paris et Casablanca.</p>
+        <p>+33 6 20 75 75 17</p>
+      </div>
+      <div>
+        <h4>Paris</h4>
+        <ul>
+          <li><a href="/agence-web-paris.html">Agence web Paris</a></li>
+          <li><a href="/agence-web-restaurant-paris.html">Site restaurant</a></li>
+          <li><a href="/agence-web-avocat-paris.html">Site avocat</a></li>
+          <li><a href="/agence-web-coiffeur-paris.html">Site coiffeur</a></li>
+          <li><a href="/agence-web-plombier-paris.html">Site plombier</a></li>
+          <li><a href="/agence-web-electricien-paris.html">Site électricien</a></li>
+          <li><a href="/agence-web-osteopathe-paris.html">Site ostéopathe</a></li>
+          <li><a href="/agence-web-comptable-paris.html">Site expert-comptable</a></li>
+          <li><a href="/agence-web-coach-sportif-paris.html">Site coach sportif</a></li>
+          <li><a href="/agence-web-photographe-paris.html">Site photographe</a></li>
+          <li><a href="/agence-web-auto-ecole-paris.html">Site auto-école</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Casablanca</h4>
+        <ul>
+          <li><a href="/agence-web-casablanca.html">Agence web Casablanca</a></li>
+          <li><a href="/agence-web-restaurant-casablanca.html">Site restaurant</a></li>
+          <li><a href="/agence-web-medecin-casablanca.html">Site médecin et clinique</a></li>
+          <li><a href="/agence-web-immobilier-casablanca.html">Site immobilier</a></li>
+          <li><a href="/agence-web-ecommerce-casablanca.html">Site e-commerce</a></li>
+          <li><a href="/creation-site-web-maroc.html">Guide Maroc</a></li>
+          <li><a href="/agence-web-rabat.html">Rabat</a> · <a href="/agence-web-marrakech.html">Marrakech</a> · <a href="/agence-web-tanger.html">Tanger</a> · <a href="/agence-web-agadir.html">Agadir</a></li>
+          <li><a href="/ar/agence-web-casablanca.html" lang="ar">الدار البيضاء بالعربية</a></li>
+          <li><a href="https://wa.me/212788330413" target="_blank" rel="noopener">+212 7 88 33 04 13</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pixeldor</h4>
+        <ul>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/portfolio.html">Réalisations</a></li>
+          <li><a href="/recrutement.html">On recrute</a></li>
+          <li><a href="/agence.html">L'agence</a></li>
+          <li><a href="/blog.html">Blog</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pdf-legal">
+      <span>© 2026 Pixeldor</span>
+      <span><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgv.html">CGV</a><a href="/cookies.html" id="cnilReopen">Cookies</a></span>
+    </div>
+  </div>
+  <div class="pdf-mark" aria-hidden="true">Pixel<span>dor</span></div>
+</div>
+<!--/pdf-->
 
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

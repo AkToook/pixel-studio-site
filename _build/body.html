@@ -1,0 +1,399 @@
+<!-- Navigation -->
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a href="/" class="logo" aria-label="Pixeldor, accueil"><i aria-hidden="true">P.</i>Pixeldor</a>
+    <ul class="menu" id="menu">
+      <li><span class="pd-dd"><a href="/services.html">Services</a><span class="pd-dd-menu"><span class="pd-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pd-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pd-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pd-dd-all" href="/services.html">Tous les services</a></span></span></li>
+      <li><a href="portfolio.html">Réalisations</a></li>
+      <li><a href="recrutement.html">On recrute</a></li>
+      <li><a href="blog.html">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button type="button" class="btn nav-cta" onclick="openIntake()">Démarrer un projet</button>
+    <button type="button" class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+<!-- 1. Hero -->
+<section class="hero blk" id="hero">
+  <div class="wrap hero-c">
+    <div class="eyebrow kick">Agence web et Google Ads · Casablanca · Paris</div>
+    <h1><span class="ln" style="--i:0"><span>Votre équipe de développeurs</span></span> <span class="ln" style="--i:1"><span>et marketing externe,</span></span> <span class="ln" style="--i:2"><span class="gold">sans la recruter.</span></span></h1>
+    <p class="lead">Sites, apps et logiciels sur mesure. Et le marketing pour vous rendre visible.</p>
+    <div class="cta-row">
+      <button type="button" class="btn gold big" onclick="openIntake()">Demander un devis <span class="ar" aria-hidden="true">→</span></button>
+      <a href="contact.html" class="btn line big">Prendre contact</a>
+    </div>
+    <p class="assure"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="#FFC83D" stroke-width="2"/><path d="m6 10.3 2.7 2.7L14.2 7.5" stroke="#FFC83D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Devis gratuit, réponse sous 24 h</p>
+  </div>
+</section>
+
+<!-- 2. Logos clients -->
+<section class="logos" aria-label="Ils nous ont fait confiance">
+  <div class="logos-k kick">Ils nous ont fait confiance</div>
+  <div class="logos-mask"><div class="logos-track" id="logosTrack">
+    <div class="logos-set">
+      <span class="lg lg-serif lg-riad"><svg width="16" height="20" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 19V9a7 7 0 0 1 14 0v10"/><path d="M5 19v-8a3 3 0 0 1 6 0v8"/></svg>Le Riad</span>
+      <span class="lg lg-imo"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor"><path d="M10 1 1 9h3v10h5v-6h2v6h5V9h3z"/></svg>imobuy<b>cash</b></span>
+      <span class="lg lg-serif lg-arc">Arc de Triomphe<small>Autos · Paris</small></span>
+      <span class="lg lg-arena">Arena<svg width="8" height="8" viewBox="0 0 8 8" fill="currentColor"><circle cx="4" cy="4" r="4"/></svg>Pizza</span>
+      <span class="lg lg-serif lg-pizza">La Pizza</span>
+      <span class="lg lg-life"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="10" cy="10" r="7.5"/><path d="M10 5v5l3 2"/></svg>LifeOS</span>
+      <span class="lg lg-drip">Dripmoto</span>
+      <span class="lg lg-serif lg-rivage">Maison Rivage</span>
+      <span class="lg lg-serif lg-epil">épiltherm</span>
+      <span class="lg lg-serif lg-cantine">La Cantine<small>du Château</small></span>
+      <span class="lg lg-ocroq"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><path d="M16.5 1.5C7 1.5 1.5 6 1.5 12c0 1.6.4 3 1 4.5C4 11 8 7.5 12 6c-3.5 2.2-6.4 5.6-8 10 1.3.8 2.7 1.2 4.3 1.2 5.6 0 8.2-6.7 8.2-15.7z"/></svg>O'Croq Vert</span>
+      <span class="lg lg-dead">Dead<span>zone</span></span>
+      <span class="lg lg-baby"><svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor"><path d="M9 16.5S1.5 12 1.5 6.5A3.8 3.8 0 0 1 9 4.6a3.8 3.8 0 0 1 7.5 1.9C16.5 12 9 16.5 9 16.5z"/></svg>My<span>Babysitt</span></span>
+      <span class="lg lg-fubiz">Fubiz</span>
+      <span class="lg lg-luna"><svg width="16" height="18" viewBox="0 0 16 18" fill="currentColor"><path d="M10.5 1A8 8 0 1 0 15 15.2 7 7 0 0 1 10.5 1z"/></svg>luna</span>
+    </div>
+  </div></div>
+  <script>(function(){var s=document.querySelector('.logos-set');if(!s)return;var c=s.cloneNode(true);c.setAttribute('aria-hidden','true');s.parentNode.appendChild(c)})();</script>
+</section>
+
+<!-- 3. Les chiffres en une phrase -->
+<section class="manifest-sec" aria-label="Pixeldor en chiffres">
+  <div class="wrap">
+    <p class="manifest" id="manifest"><b>45</b> projets livrés. Maquette en <b>48 h</b>. En ligne en <b>72 h</b> à <b>2 semaines</b>. <b>3 mois</b> de support inclus.</p>
+  </div>
+</section>
+
+<!-- 4. Le constat : la recherche Google se joue au scroll -->
+<section class="constat" id="constat" aria-label="Exemple de recherche Google">
+  <div class="constat-in blk">
+    <div class="wrap constat-grid">
+      <div class="constat-txt">
+        <div class="kick">Le constat</div>
+        <h2>Vous perdez de l'argent tous les jours, <span class="dim">sans même le savoir…</span></h2>
+        <p>Chaque jour, des gens tapent votre métier et votre ville sur Google. S'ils ne vous trouvent pas, ils vont chez votre concurrent. On règle ça.</p>
+        <ul class="pts">
+          <li><b>1/</b><span>Vous n'avez <strong>pas de site web</strong></span></li>
+          <li><b>2/</b><span>Votre site est <strong>mal fait et invisible sur Google</strong></span></li>
+        </ul>
+        <button type="button" class="btn blue" onclick="openIntake()">Réserver un appel gratuit <span class="ar" aria-hidden="true">→</span></button>
+      </div>
+      <div class="constat-demo">
+        <p class="sd-kicker">Voilà ce que tapent vos clients en ce moment.</p>
+        <div class="sd-bar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="sd-q" id="sdQ">restaurant <span class="bluet">Paris</span></span><span class="sd-caret" aria-hidden="true"></span>
+        </div>
+        <div class="sd-results" id="sdResults">
+          <div class="sd-meta">Exemple de résultats Google</div>
+          <div class="sd-res"><div class="sd-url"><span class="sd-ad">Sponsorisé</span>votre-concurrent.fr</div><div class="sd-title">Restaurant à <span class="sdV">Paris</span> — Réservez en ligne</div><p>Avis clients · Réservation en ligne · Ouvert 7j/7</p></div>
+          <div class="sd-res"><div class="sd-url">annuaire.fr › <span class="sdV">Paris</span></div><div class="sd-title">Les meilleurs restaurants à <span class="sdV">Paris</span></div><p>Comparez les avis, les prix et les horaires près de chez vous.</p></div>
+          <div class="sd-res"><div class="sd-url">google.com › maps</div><div class="sd-title">Restaurant à <span class="sdV">Paris</span> — Google Maps</div><p>Itinéraire · Horaires · Appeler</p></div>
+          <div class="sd-miss"><span class="sd-dot"></span>Vous n'êtes pas là. Vos concurrents récupèrent vos clients.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. Ce qu'on construit -->
+<section class="offres" id="offres">
+  <div class="wrap">
+    <div class="offres-head">
+      <h2 class="rise"><span class="ln" style="--i:0"><span>Ce qu'on</span></span> <span class="ln" style="--i:1"><span>construit.</span></span></h2>
+      <p class="rv">Trois expertises, un seul interlocuteur, du premier appel à la mise en ligne.</p>
+    </div>
+    <div class="poles" id="poles">
+      <article class="pole p1 blk" style="--n:0">
+        <div class="pole-l">
+          <span class="pole-n">01</span>
+          <img class="pole-obj" src="/img/3d/studio.webp" width="720" height="720" alt="" loading="lazy">
+          <h3>Studio de développement</h3>
+          <p>Sites, applications et outils métier sur mesure, rapides et pensés pour vos clients comme pour votre équipe.</p>
+          <button type="button" class="btn gold" onclick="openIntake()">Demander un devis <span class="ar" aria-hidden="true">→</span></button>
+        </div>
+        <div class="pole-list">
+          <a href="creation-site-vitrine.html"><span>Sites web</span><em data-fr="dès 990 €" data-ma="dès 5 900 DH">dès 990 €</em></a>
+          <a href="creation-web-app.html"><span>Web apps</span><em data-fr="dès 2 900 €" data-ma="dès 24 900 DH">dès 2 900 €</em></a>
+          <a href="creation-application-mobile.html"><span>Applications mobiles</span><em data-fr="dès 3 900 €" data-ma="dès 24 900 DH">dès 3 900 €</em></a>
+          <a href="creation-crm-erp.html"><span>CRM / ERP</span><em>sur devis</em></a>
+          <a href="refonte-site-web.html"><span>Refonte de site</span><em>sur devis</em></a>
+        </div>
+      </article>
+      <article class="pole p2 blk" style="--n:1">
+        <div class="pole-l">
+          <span class="pole-n">02</span>
+          <img class="pole-obj" src="/img/3d/growth.webp" width="720" height="720" alt="" loading="lazy">
+          <h3>Croissance et visibilité</h3>
+          <p>Être trouvé sur Google, apparaître sur Facebook et Instagram, et transformer les visites en appels.</p>
+          <button type="button" class="btn" onclick="openIntake()">Audit gratuit</button>
+        </div>
+        <div class="pole-list">
+          <a href="referencement-seo.html"><span>Référencement SEO</span><em>sur devis</em></a>
+          <a href="google-ads.html"><span>Google Ads</span><em>sur devis</em></a>
+          <a href="meta-ads.html"><span>Meta Ads</span><em>sur devis</em></a>
+          <a href="fiche-google-maps.html"><span>Fiche Google</span><em data-fr="290 €" data-ma="1 490 DH">290 €</em></a>
+        </div>
+      </article>
+      <article class="pole p3 blk" style="--n:2">
+        <div class="pole-l">
+          <span class="pole-n">03</span>
+          <img class="pole-obj" src="/img/3d/conseil.webp" width="720" height="720" alt="" loading="lazy">
+          <h3>Conseil en stratégie</h3>
+          <p>Un projet de SaaS ou d'application ? On réfléchit avant de coder.</p>
+          <a class="btn white" href="https://calendly.com/pixelbyreda/" target="_blank" rel="noopener">Réserver un appel</a>
+        </div>
+        <ul class="pole-list">
+          <li>Analyse de votre idée et de votre marché</li>
+          <li>Définition du MVP et estimation</li>
+          <li>Feuille de route et priorités</li>
+          <li>Accompagnement tech et design</li>
+        </ul>
+      </article>
+    </div>
+    <p class="note">Prix de départ indicatifs. Devis gratuit et adapté à votre projet.</p>
+  </div>
+</section>
+
+<!-- 6. Ruban -->
+<div class="ribbon" aria-hidden="true">
+  <div class="ribbon-in"><div class="ribbon-track" id="ribbon">
+    <span>Sites web<i>×</i></span><span>Applications<i>×</i></span><span>SEO<i>×</i></span><span>Google Ads<i>×</i></span><span>Meta Ads<i>×</i></span>
+  </div></div>
+</div>
+
+<!-- 7. Réalisations : défilement horizontal épinglé -->
+<section class="work" id="realisations">
+  <div class="wrap work-head">
+    <h2 class="rise"><span class="ln" style="--i:0"><span>Quelques</span></span> <span class="ln" style="--i:1"><span>projets.</span></span></h2>
+    <div class="meta"><span class="kick">01 — 06 / En ligne, à visiter</span><a class="ulink" href="portfolio.html">Voir tout le portfolio</a></div>
+  </div>
+  <div class="hwrap" id="hwrap">
+    <div class="hpin">
+      <div class="htrack" id="htrack">
+
+        <article class="proj" style="--c:#A2401F;--t:#fff">
+          <div class="proj-l">
+            <div><div class="kick">01 / 06 · Restaurant marocain · Reims</div><h3>Le Riad</h3></div>
+            <div class="proj-story"><h4>Dîner sur place ou emporter ?</h4><p>Le site pose la question dès le premier écran et envoie chacun au bon endroit : la réservation d'une table ou la commande à emporter.</p><a class="ulink" href="https://restaurant-leriad-reims.fr/" target="_blank" rel="noopener">Voir le site ↗</a></div>
+          </div>
+          <div class="devices">
+            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>restaurant-leriad-reims.fr</em></span><img src="/img/home/le-riad-d.webp" width="960" height="600" alt="Page d'accueil du site Le Riad" loading="lazy"></span>
+            <span class="phone"><img src="/img/home/le-riad-m.webp" width="390" height="800" alt="" loading="lazy"></span>
+            <div class="tile"><small>Sur le site</small><strong>2 parcours</strong><span>Réserver une table, ou commander à emporter.</span></div>
+          </div>
+        </article>
+
+        <article class="proj" style="--c:#F6CF45;--t:#0B0B0F">
+          <div class="proj-l">
+            <div><div class="kick">02 / 06 · Investissement immobilier</div><h3>Imobuy&shy;cash</h3></div>
+            <div class="proj-story"><h4>Inspirer confiance, vite.</h4><p>Une plateforme en lancement n'a pas le droit au flou. Le premier projet ouvert apparaît dès l'accueil, avec le bouton pour devenir actionnaire.</p><a class="ulink" href="https://www.imobuycash.com/" target="_blank" rel="noopener">Voir le site ↗</a></div>
+          </div>
+          <div class="devices">
+            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>imobuycash.com</em></span><img src="/img/home/imobuycash-d.webp" width="960" height="600" alt="Page d'accueil de la plateforme Imobuycash" loading="lazy"></span>
+            <span class="phone"><img src="/img/home/imobuycash-m.webp" width="390" height="800" alt="" loading="lazy"></span>
+            <div class="tile"><small>Dès l'accueil</small><strong>Le projet ouvert</strong><span>Le premier bien à financer est présenté tout de suite.</span></div>
+          </div>
+        </article>
+
+        <article class="proj" style="--c:#EFE6CC;--t:#0B0B0F">
+          <div class="proj-l">
+            <div><div class="kick">03 / 06 · Application SaaS</div><h3>LifeOS</h3></div>
+            <div class="proj-story"><h4>Une seule app pour tout.</h4><p>Tâches, sport, repas, agenda, habitudes. Le site présente le produit et remplit la liste d'attente avant la sortie.</p><a class="ulink" href="https://www.lifeosapp.site/" target="_blank" rel="noopener">Voir le site ↗</a></div>
+          </div>
+          <div class="devices">
+            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>lifeosapp.site</em></span><img src="/img/home/lifeos-d.webp" width="960" height="600" alt="Page d'accueil de l'application LifeOS" loading="lazy"></span>
+            <span class="phone"><img src="/img/home/lifeos-m.webp" width="390" height="800" alt="" loading="lazy"></span>
+            <div class="tile"><small>Avant le lancement</small><strong>Liste d'attente</strong><span>Les inscriptions s'ouvrent avant la sortie de l'app.</span></div>
+          </div>
+        </article>
+
+        <article class="proj" style="--c:#D42B2B;--t:#fff">
+          <div class="proj-l">
+            <div><div class="kick">04 / 06 · Restauration · Reims</div><h3>Arena Pizza</h3></div>
+            <div class="proj-story"><h4>On a faim, on est sur son téléphone.</h4><p>Le site va droit au but : la carte, un bouton pour commander, un autre pour appeler. Rien d'autre à chercher.</p><a class="ulink" href="https://www.arenapizza-reims.fr/" target="_blank" rel="noopener">Voir le site ↗</a></div>
+          </div>
+          <div class="devices">
+            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>arenapizza-reims.fr</em></span><img src="/img/home/arena-d.webp" width="960" height="600" alt="Page d'accueil du site Arena Pizza Kebab" loading="lazy"></span>
+            <span class="phone"><img src="/img/home/arena-m.webp" width="390" height="800" alt="" loading="lazy"></span>
+            <div class="tile"><small>Sur le site</small><strong>Commander</strong><span>La carte et la commande, accessibles dès l'accueil.</span></div>
+          </div>
+        </article>
+
+        <article class="proj" style="--c:#CDBBF3;--t:#0B0B0F">
+          <div class="proj-l">
+            <div><div class="kick">05 / 06 · Institut d'épilation</div><h3>Épil&shy;therm</h3></div>
+            <div class="proj-story"><h4>Entrer dans l'institut avant de réserver.</h4><p>Une épilation définitive se choisit en confiance. Le site montre le lieu en grand et explique la méthode avant de proposer le rendez-vous.</p><a class="ulink" href="https://epiltherm.com/" target="_blank" rel="noopener">Voir le site ↗</a></div>
+          </div>
+          <div class="devices">
+            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>epiltherm.com</em></span><img src="/img/home/epiltherm-d.webp" width="960" height="600" alt="Page d'accueil du site Épiltherm" loading="lazy"></span>
+            <span class="phone"><img src="/img/home/epiltherm-m.webp" width="390" height="800" alt="" loading="lazy"></span>
+            <div class="tile"><small>L'ambiance</small><strong>Site immersif</strong><span>Le lieu en plein écran dès l'arrivée.</span></div>
+          </div>
+        </article>
+
+        <article class="proj" style="--c:#2F4A3A;--t:#fff">
+          <div class="proj-l">
+            <div><div class="kick">06 / 06 · Marque de vêtements</div><h3>Maison Rivage</h3></div>
+            <div class="proj-story"><h4>Une collection qui se vend en ligne.</h4><p>La boutique s'ouvre sur une image de la collection. Le panier reste accessible à tout moment.</p><a class="ulink" href="https://maisonrivage.eu/" target="_blank" rel="noopener">Voir le site ↗</a></div>
+          </div>
+          <div class="devices">
+            <span class="browser"><span class="bbar"><i></i><i></i><i></i><em>maisonrivage.eu</em></span><img src="/img/home/maison-rivage-d.webp" width="960" height="600" alt="Page d'accueil de la boutique Maison Rivage" loading="lazy"></span>
+            <span class="phone"><img src="/img/home/maison-rivage-m.webp" width="390" height="800" alt="" loading="lazy"></span>
+            <div class="tile"><small>Boutique</small><strong>E-commerce</strong><span>Catalogue, panier et paiement au même endroit.</span></div>
+          </div>
+        </article>
+
+        <article class="proj end">
+          <div class="kick">Et 39 autres</div>
+          <h3>Voir les 45 projets.</h3>
+          <a class="btn gold" href="portfolio.html">Ouvrir le portfolio <span class="ar" aria-hidden="true">→</span></a>
+          <a class="ulink" href="etudes-de-cas.html">Des résultats chiffrés ? Les études de cas</a>
+        </article>
+
+      </div>
+      <div class="hbar" aria-hidden="true"><span id="hcount">01 / 06</span><span class="hbar-line"><i id="hline"></i></span><span>Défilez</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. Méthode -->
+<section class="methode" id="methode">
+  <div class="wrap">
+    <h2 class="rise"><span class="ln" style="--i:0"><span>De l'idée</span></span> <span class="ln" style="--i:1"><span>au site <span class="bluet">en ligne.</span></span></span></h2>
+    <div class="steps" id="steps">
+      <div class="step rv"><img src="/img/3d/call.webp" width="720" height="720" alt="" loading="lazy"><b>01</b><h3>On s'appelle</h3><p>30 minutes pour comprendre votre activité et vos clients. Gratuit, sans engagement.</p></div>
+      <div class="step rv" style="--dl:.08s"><img src="/img/3d/maquette.webp" width="720" height="720" alt="" loading="lazy"><b>02</b><h3>Maquette sous 48 h</h3><p>Vous validez votre site avant le développement. On ne code rien sans votre accord.</p></div>
+      <div class="step rv" style="--dl:.16s"><img src="/img/3d/build.webp" width="720" height="720" alt="" loading="lazy"><b>03</b><h3>On construit</h3><p>Textes, design, SEO : on s'occupe de tout et vous suivez l'avancée.</p></div>
+      <div class="step rv" style="--dl:.24s"><img src="/img/3d/launch.webp" width="720" height="720" alt="" loading="lazy"><b>04</b><h3>On livre et on reste</h3><p>Le code vous appartient. 3 mois de support inclus.</p></div>
+      <svg class="arrow a1" viewBox="0 0 110 52" aria-hidden="true"><path pathLength="1" d="M4 44C22 10 66 2 102 26"/><path pathLength="1" d="M88 12l15 14-20 5"/></svg>
+      <svg class="arrow a2" viewBox="0 0 110 52" aria-hidden="true"><path pathLength="1" d="M4 44C22 10 66 2 102 26"/><path pathLength="1" d="M88 12l15 14-20 5"/></svg>
+      <svg class="arrow a3" viewBox="0 0 110 52" aria-hidden="true"><path pathLength="1" d="M4 44C22 10 66 2 102 26"/><path pathLength="1" d="M88 12l15 14-20 5"/></svg>
+    </div>
+    <div class="guar rv">
+      <div class="stamp"><span>Satisfait<br>ou<br>remboursé</span><img src="/img/3d/pixel.webp" width="720" height="720" alt="" loading="lazy"></div>
+      <p><strong>2 révisions incluses.</strong> Si le résultat ne vous convient pas, on vous rembourse.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. Qui sommes-nous -->
+<section class="about" id="qui-sommes-nous">
+  <div class="about-vid" id="aboutVid">
+    <video src="img/qui-sommes-nous.mp4" controls playsinline preload="none" poster="img/qui-sommes-nous.jpg"></video>
+    <div class="about-ph" aria-hidden="true">
+      <div class="about-play"><svg width="28" height="28" viewBox="0 0 24 24" fill="#0B0B0F"><path d="M8 5v14l11-7z"/></svg></div>
+      <span>Présentation de l'équipe · 1 min 30</span>
+    </div>
+  </div>
+  <div class="wrap about-grid">
+    <h2 class="rise"><span class="ln" style="--i:0"><span>Une équipe,</span></span> <span class="ln" style="--i:1"><span class="bluet">pas un prestataire.</span></span></h2>
+    <div class="about-r rv">
+      <p>Pixeldor réunit des développeurs et des spécialistes du marketing entre Casablanca et Paris. On travaille avec vous comme une équipe interne : même objectif, mêmes outils, des réponses rapides.</p>
+      <ul>
+        <li><span><b>Développement et marketing</b> dans la même équipe : votre site et votre visibilité avancent ensemble.</span></li>
+        <li><span><b>Un interlocuteur unique</b> du premier appel au suivi mensuel.</span></li>
+      </ul>
+      <a class="btn blue" href="https://calendly.com/pixelbyreda/" target="_blank" rel="noopener">Rencontrer l'équipe <span class="ar" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+  <script>(function(){var b=document.getElementById('aboutVid');if(!b)return;var v=b.querySelector('video');function ok(){b.classList.add('ready')}if(v.poster)ok();v.addEventListener('loadedmetadata',ok)})();</script>
+</section>
+
+<!-- 10. Guides -->
+<section id="blog" class="guides">
+  <div class="wrap guides-row">
+    <div class="guides-k"><div class="kick">Guides</div><strong>Bien préparer votre site.</strong></div>
+    <a href="creation-site-web-paris.html"><span>Paris</span>Créer un site web à Paris : prix, délais, méthode<i>→</i></a>
+    <a href="creation-site-web-maroc.html"><span>Maroc</span>Créer un site web au Maroc : prix, délais, méthode<i>→</i></a>
+    <a href="blog/combien-coute-site-web-pme.html"><span>Tarifs</span>Combien coûte un site web pour une PME ?<i>→</i></a>
+  </div>
+</section>
+
+<!-- 11. FAQ -->
+<section id="faq" class="faq-sec">
+  <div class="wrap faq-grid">
+    <div class="faq-l">
+      <h2>Vos questions.</h2>
+      <p>Une autre question ? On vous répond en direct.</p>
+      <a class="btn" data-wa-geo href="https://wa.me/33620757517?text=Bonjour%20Pixeldor%2C%20j%27ai%20une%20question" target="_blank" rel="noopener">Poser ma question sur WhatsApp</a>
+    </div>
+    <div class="faq">
+      <details><summary>Quels sont les délais de livraison ?</summary><p>De 72 h pour un site vitrine simple à 2 semaines pour un site complet. Pour une web app ou une application mobile, le délai est fixé au devis. Dans tous les cas, vous recevez une maquette sous 48 h avant que l'on code.</p></details>
+      <details><summary>Combien coûte un site web ?</summary><p><span data-fr="Un site vitrine démarre à 990 €, une web app à 2 900 € et une application mobile à 3 900 €." data-ma="Un site vitrine démarre à 5 900 DH, une web app et une application mobile à 24 900 DH.">Un site vitrine démarre à 990 €, une web app à 2 900 € et une application mobile à 3 900 €.</span> La maquette est validée avec vous avant le développement.</p></details>
+      <details><summary>Vous rédigez les textes du site ?</summary><p>Oui, la rédaction est incluse. Un appel de 30 minutes suffit pour récolter les informations, vous relisez, on ajuste.</p></details>
+      <details><summary>Pourquoi pas Wix ou Squarespace ?</summary><p>C'est bien pour tester une idée. Un site sur mesure est plus rapide, plus facile à référencer, unique à votre image, et le code vous appartient.</p></details>
+      <details><summary>Y a-t-il des frais cachés ?</summary><p>Non. Le site et son code vous appartiennent. L'hébergement coûte environ 5 à 10 € par mois, payé directement à l'hébergeur. Les 3 premiers mois de support sont inclus.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- 12. Contact -->
+<section id="contact" class="final blk">
+  <img class="final-obj" src="/img/3d/contact.webp" width="720" height="720" alt="" loading="lazy">
+  <h2 class="rise"><span class="ln" style="--i:0"><span>Parlons de votre</span></span> <span class="ln" style="--i:2"><span class="gold">projet.</span></span></h2>
+  <p>Dites-nous ce que vous voulez construire. On revient vers vous sous 24 h, sans engagement.</p>
+  <div class="cta-row">
+    <button type="button" class="btn gold" onclick="openIntake()">Demander un devis <span class="ar" aria-hidden="true">→</span></button>
+    <a class="btn line" data-wa-geo href="https://wa.me/33620757517?text=Bonjour%20Pixeldor%2C%20je%20voudrais%20discuter%20d%27un%20projet" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn line" href="https://calendly.com/pixelbyreda/" target="_blank" rel="noopener">Réserver un appel</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="/" class="logo"><i aria-hidden="true">P.</i>Pixeldor</a>
+        <p>Sites web, web apps et applications mobiles sur mesure, à Paris et Casablanca.</p>
+        <p><span data-fr="+33 6 20 75 75 17" data-ma="07 88 33 04 13">+33 6 20 75 75 17</span></p>
+      </div>
+      <div>
+        <h4>Paris</h4>
+        <ul>
+          <li><a href="agence-web-paris.html">Agence web Paris</a></li>
+          <li><a href="agence-web-restaurant-paris.html">Site restaurant</a></li>
+          <li><a href="agence-web-avocat-paris.html">Site avocat</a></li>
+          <li><a href="agence-web-coiffeur-paris.html">Site coiffeur</a></li>
+          <li><a href="agence-web-plombier-paris.html">Site plombier</a></li>
+          <li><a href="agence-web-electricien-paris.html">Site électricien</a></li>
+          <li><a href="agence-web-osteopathe-paris.html">Site ostéopathe</a></li>
+          <li><a href="agence-web-comptable-paris.html">Site expert-comptable</a></li>
+          <li><a href="agence-web-coach-sportif-paris.html">Site coach sportif</a></li>
+          <li><a href="agence-web-photographe-paris.html">Site photographe</a></li>
+          <li><a href="agence-web-auto-ecole-paris.html">Site auto-école</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Casablanca</h4>
+        <ul>
+          <li><a href="agence-web-casablanca.html">Agence web Casablanca</a></li>
+          <li><a href="agence-web-restaurant-casablanca.html">Site restaurant</a></li>
+          <li><a href="agence-web-medecin-casablanca.html">Site médecin et clinique</a></li>
+          <li><a href="agence-web-immobilier-casablanca.html">Site immobilier</a></li>
+          <li><a href="agence-web-ecommerce-casablanca.html">Site e-commerce</a></li>
+          <li><a href="creation-site-web-maroc.html">Guide Maroc</a></li>
+          <li><a href="agence-web-rabat.html">Rabat</a> · <a href="agence-web-marrakech.html">Marrakech</a> · <a href="agence-web-tanger.html">Tanger</a> · <a href="agence-web-agadir.html">Agadir</a></li>
+          <li><a href="ar/agence-web-casablanca.html" lang="ar">الدار البيضاء بالعربية</a></li>
+          <li><a href="https://wa.me/212788330413" target="_blank" rel="noopener">+212 7 88 33 04 13</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pixeldor</h4>
+        <ul>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="portfolio.html">Réalisations</a></li>
+          <li><a href="recrutement.html">On recrute</a></li>
+          <li><a href="agence.html">L'agence</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© 2026 Pixeldor</span>
+      <span><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="cgv.html">CGV</a><a href="#" id="cnilReopen">Cookies</a></span>
+    </div>
+  </div>
+  <div class="foot-mark" aria-hidden="true">Pixel<span>dor</span></div>
+</footer>
+
+<a class="callbtn" id="callbtn" href="https://calendly.com/pixelbyreda/" target="_blank" rel="noopener"><i aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg></i><span>Appel gratuit · 30 min</span></a>

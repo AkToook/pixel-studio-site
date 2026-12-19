@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { applySkin } = require('./_skin.js');
 
 const data = require('./_niche-data.json');
 const OUT_DIR = __dirname;
@@ -255,7 +256,7 @@ for (const niche of data.niches) {
   for (const city of data.cities) {
     const filename = `agence-web-${niche.slug}-${city.slug}.html`;
     const filepath = path.join(OUT_DIR, filename);
-    fs.writeFileSync(filepath, generatePage(niche, city), 'utf8');
+    fs.writeFileSync(filepath, applySkin(generatePage(niche, city), path.basename(filepath)), 'utf8');
     newUrls.push(`https://pixelstudioo.fr/${filename}`);
     generated++;
     console.log(`✓ ${filename}`);

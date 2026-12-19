@@ -13,9 +13,6 @@
 <meta property="og:description" content="On vous répond en moins de 2h. Devis gratuit, sans engagement.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pixelstudioo.fr/contact.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contact — Pixeldor","url":"https://pixelstudioo.fr/contact.html","description":"Contactez Pixeldor pour votre projet web.","isPartOf":{"@type":"WebSite","name":"Pixeldor","url":"https://pixelstudioo.fr/"}}</script>
@@ -39,30 +36,29 @@ document.addEventListener('click',function(e){
 },true);
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.pd-dd.open').forEach(function(x){x.classList.remove('open')})});
 </script>
+<link rel="preload" href="/assets/fonts/cabinet-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="pd-skin pd-core">
 
 <div id="vanta-bg"></div>
 
-<header id="header">
-  <div class="wrap nav">
-    <a href="index.html" class="logo">Pixel<span>dor</span></a>
-    <ul class="nav-menu" id="menu">
-      <li><span class="pd-dd"><a href="/services.html">Services</a><span class="pd-dd-menu"><span class="pd-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pd-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pd-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pd-dd-all" href="/services.html">Tous les services</a></span></span></li>
-      <li><a href="portfolio.html">Portfolio</a></li>
-      <li><a href="agence.html">L'agence</a></li>
+<!--pdn-->
+<div class="pdn" id="pdn" role="banner">
+  <div class="pdn-in">
+    <a href="/" class="pdn-logo" aria-label="Pixeldor, accueil"><i aria-hidden="true">P.</i>Pixeldor</a>
+    <ul class="pdn-menu" id="pdnMenu">
+      <li><span class="pdn-dd"><a href="/services.html">Services</a><span class="pdn-dd-menu"><span class="pdn-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pdn-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pdn-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pdn-dd-all" href="/services.html">Tous les services</a></span></span></li>
+      <li><a href="/portfolio.html">Réalisations</a></li>
       <li><a href="/recrutement.html">On recrute</a></li>
-      <li><a href="blog.html">Blog</a></li>
-      <li><a href="contact.html" class="nav-active">Contact</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/contact.html">Contact</a></li>
     </ul>
-    <div style="display:flex;gap:10px;align-items:center;">
-      <button class="btn btn-primary" onclick="openIntake()" style="font-size:14px;padding:10px 20px;">Devis gratuit</button>
-      <button class="burger" id="burger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
+    <a class="pdn-cta" href="/contact.html">Démarrer un projet</a>
+    <button type="button" class="pdn-burger" id="pdnBurger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
-</header>
+</div>
+<!--/pdn-->
 
 <main>
 
@@ -213,38 +209,65 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 
 </main>
 
-<footer class="footer">
-  <div class="wrap footer-inner">
-    <div>
-      <div class="logo" style="font-family:var(--display);font-size:20px;font-weight:800;color:#0B0B0F;margin-bottom:10px;">Pixel<span style="color:var(--accent)">dor</span></div>
-      <p style="color:var(--muted);font-size:14px;line-height:1.6;max-width:28ch;">Agence web à Casablanca et Paris. On construit des sites qui travaillent pour vous.</p>
+<!--pdf-->
+<div class="pdf" role="contentinfo">
+  <div class="pdf-wrap">
+    <div class="pdf-grid">
+      <div>
+        <a href="/" class="pdn-logo"><i aria-hidden="true">P.</i>Pixeldor</a>
+        <p>Sites web, web apps et applications mobiles sur mesure, à Paris et Casablanca.</p>
+        <p>+33 6 20 75 75 17</p>
+      </div>
+      <div>
+        <h4>Paris</h4>
+        <ul>
+          <li><a href="/agence-web-paris.html">Agence web Paris</a></li>
+          <li><a href="/agence-web-restaurant-paris.html">Site restaurant</a></li>
+          <li><a href="/agence-web-avocat-paris.html">Site avocat</a></li>
+          <li><a href="/agence-web-coiffeur-paris.html">Site coiffeur</a></li>
+          <li><a href="/agence-web-plombier-paris.html">Site plombier</a></li>
+          <li><a href="/agence-web-electricien-paris.html">Site électricien</a></li>
+          <li><a href="/agence-web-osteopathe-paris.html">Site ostéopathe</a></li>
+          <li><a href="/agence-web-comptable-paris.html">Site expert-comptable</a></li>
+          <li><a href="/agence-web-coach-sportif-paris.html">Site coach sportif</a></li>
+          <li><a href="/agence-web-photographe-paris.html">Site photographe</a></li>
+          <li><a href="/agence-web-auto-ecole-paris.html">Site auto-école</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Casablanca</h4>
+        <ul>
+          <li><a href="/agence-web-casablanca.html">Agence web Casablanca</a></li>
+          <li><a href="/agence-web-restaurant-casablanca.html">Site restaurant</a></li>
+          <li><a href="/agence-web-medecin-casablanca.html">Site médecin et clinique</a></li>
+          <li><a href="/agence-web-immobilier-casablanca.html">Site immobilier</a></li>
+          <li><a href="/agence-web-ecommerce-casablanca.html">Site e-commerce</a></li>
+          <li><a href="/creation-site-web-maroc.html">Guide Maroc</a></li>
+          <li><a href="/agence-web-rabat.html">Rabat</a> · <a href="/agence-web-marrakech.html">Marrakech</a> · <a href="/agence-web-tanger.html">Tanger</a> · <a href="/agence-web-agadir.html">Agadir</a></li>
+          <li><a href="/ar/agence-web-casablanca.html" lang="ar">الدار البيضاء بالعربية</a></li>
+          <li><a href="https://wa.me/212788330413" target="_blank" rel="noopener">+212 7 88 33 04 13</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pixeldor</h4>
+        <ul>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/portfolio.html">Réalisations</a></li>
+          <li><a href="/recrutement.html">On recrute</a></li>
+          <li><a href="/agence.html">L'agence</a></li>
+          <li><a href="/blog.html">Blog</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <div style="font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sky);margin-bottom:14px;">Pages</div>
-      <ul style="list-style:none;display:flex;flex-direction:column;gap:8px;">
-        <li><a href="services.html" style="color:var(--muted);font-size:14px;text-decoration:none;">Services</a></li>
-        <li><a href="portfolio.html" style="color:var(--muted);font-size:14px;text-decoration:none;">Portfolio</a></li>
-        <li><a href="agence.html" style="color:var(--muted);font-size:14px;text-decoration:none;">L'agence</a></li>
-        <li><a href="/recrutement.html" style="color:var(--muted);font-size:14px;text-decoration:none;">On recrute</a></li>
-        <li><a href="blog.html" style="color:var(--muted);font-size:14px;text-decoration:none;">Blog</a></li>
-        <li><a href="contact.html" style="color:var(--muted);font-size:14px;text-decoration:none;">Contact</a></li>
-      </ul>
-    </div>
-    <div>
-      <div style="font-family:var(--display);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--sky);margin-bottom:14px;">Contact</div>
-      <ul style="list-style:none;display:flex;flex-direction:column;gap:8px;">
-        <li><a href="https://wa.me/33620757517" style="color:var(--muted);font-size:14px;text-decoration:none;">WhatsApp</a></li>
-        <li><a href="contact.html" style="color:var(--muted);font-size:14px;text-decoration:none;">Formulaire</a></li>
-        <li><a href="mentions-legales.html" style="color:var(--muted);font-size:14px;text-decoration:none;">Mentions légales</a></li>
-        <li><a href="confidentialite.html" style="color:var(--muted);font-size:14px;text-decoration:none;">Confidentialité</a></li>
-      </ul>
+    <div class="pdf-legal">
+      <span>© 2026 Pixeldor</span>
+      <span><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgv.html">CGV</a><a href="/cookies.html" id="cnilReopen">Cookies</a></span>
     </div>
   </div>
-  <div class="wrap" style="border-top:1px solid rgba(11,11,15,0.042);margin-top:40px;padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;">
-    <p style="color:var(--muted);font-size:13px;">&copy; 2025 Pixeldor. Tous droits réservés.</p>
-    <button id="cnilReopen" style="background:none;border:none;color:var(--muted);font-size:12px;cursor:pointer;padding:0;">Gérer mes cookies</button>
-  </div>
-</footer>
+  <div class="pdf-mark" aria-hidden="true">Pixel<span>dor</span></div>
+</div>
+<!--/pdf-->
 
 <!-- WA float -->
 <a href="https://wa.me/33620757517?text=Bonjour%20Pixeldor%2C%20je%20voudrais%20un%20devis" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">
@@ -369,5 +392,6 @@ function handleContact(e){
 })();
 </script>
 <script src="leads.js"></script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

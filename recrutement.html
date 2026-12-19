@@ -6,8 +6,6 @@
 <title>On recrute — Pixeldor</title>
 <meta name="description" content="Rejoins Pixeldor. On recrute des développeurs web et des closers / setters motivés.">
 <meta name="robots" content="noindex">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--accent:#0057FF;--sky:#3D7BFF;--green:#16A34A;--display:'Poppins',system-ui,sans-serif;--body:'Poppins',system-ui,sans-serif;--muted:rgba(11,11,15,0.5);--line:rgba(11,11,15,0.063)}
@@ -101,13 +99,27 @@ footer a{color:var(--accent)}
 .cv-note{font-size:14px;color:var(--muted);margin:4px 0 22px}
 </style>
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2430569001081411');fbq('track','PageView');</script>
+<link rel="preload" href="/assets/fonts/cabinet-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="pd-skin pd-misc">
 
-<nav>
-  <a href="index.html" class="nav-logo">Pixel<span>dor</span></a>
-  <a href="index.html" class="nav-back">← Retour au site</a>
-</nav>
+<!--pdn-->
+<div class="pdn" id="pdn" role="banner">
+  <div class="pdn-in">
+    <a href="/" class="pdn-logo" aria-label="Pixeldor, accueil"><i aria-hidden="true">P.</i>Pixeldor</a>
+    <ul class="pdn-menu" id="pdnMenu">
+      <li><span class="pdn-dd"><a href="/services.html">Services</a><span class="pdn-dd-menu"><span class="pdn-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pdn-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pdn-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pdn-dd-all" href="/services.html">Tous les services</a></span></span></li>
+      <li><a href="/portfolio.html">Réalisations</a></li>
+      <li><a href="/recrutement.html">On recrute</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+    <a class="pdn-cta" href="/contact.html">Démarrer un projet</a>
+    <button type="button" class="pdn-burger" id="pdnBurger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<!--/pdn-->
 
 <div class="wrap">
   <div class="page-header">
@@ -197,7 +209,65 @@ footer a{color:var(--accent)}
 
 </div>
 
-<footer><a href="index.html">← Pixeldor</a> &nbsp;·&nbsp; © 2026 Pixeldor</footer>
+<!--pdf-->
+<div class="pdf" role="contentinfo">
+  <div class="pdf-wrap">
+    <div class="pdf-grid">
+      <div>
+        <a href="/" class="pdn-logo"><i aria-hidden="true">P.</i>Pixeldor</a>
+        <p>Sites web, web apps et applications mobiles sur mesure, à Paris et Casablanca.</p>
+        <p>+33 6 20 75 75 17</p>
+      </div>
+      <div>
+        <h4>Paris</h4>
+        <ul>
+          <li><a href="/agence-web-paris.html">Agence web Paris</a></li>
+          <li><a href="/agence-web-restaurant-paris.html">Site restaurant</a></li>
+          <li><a href="/agence-web-avocat-paris.html">Site avocat</a></li>
+          <li><a href="/agence-web-coiffeur-paris.html">Site coiffeur</a></li>
+          <li><a href="/agence-web-plombier-paris.html">Site plombier</a></li>
+          <li><a href="/agence-web-electricien-paris.html">Site électricien</a></li>
+          <li><a href="/agence-web-osteopathe-paris.html">Site ostéopathe</a></li>
+          <li><a href="/agence-web-comptable-paris.html">Site expert-comptable</a></li>
+          <li><a href="/agence-web-coach-sportif-paris.html">Site coach sportif</a></li>
+          <li><a href="/agence-web-photographe-paris.html">Site photographe</a></li>
+          <li><a href="/agence-web-auto-ecole-paris.html">Site auto-école</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Casablanca</h4>
+        <ul>
+          <li><a href="/agence-web-casablanca.html">Agence web Casablanca</a></li>
+          <li><a href="/agence-web-restaurant-casablanca.html">Site restaurant</a></li>
+          <li><a href="/agence-web-medecin-casablanca.html">Site médecin et clinique</a></li>
+          <li><a href="/agence-web-immobilier-casablanca.html">Site immobilier</a></li>
+          <li><a href="/agence-web-ecommerce-casablanca.html">Site e-commerce</a></li>
+          <li><a href="/creation-site-web-maroc.html">Guide Maroc</a></li>
+          <li><a href="/agence-web-rabat.html">Rabat</a> · <a href="/agence-web-marrakech.html">Marrakech</a> · <a href="/agence-web-tanger.html">Tanger</a> · <a href="/agence-web-agadir.html">Agadir</a></li>
+          <li><a href="/ar/agence-web-casablanca.html" lang="ar">الدار البيضاء بالعربية</a></li>
+          <li><a href="https://wa.me/212788330413" target="_blank" rel="noopener">+212 7 88 33 04 13</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pixeldor</h4>
+        <ul>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/portfolio.html">Réalisations</a></li>
+          <li><a href="/recrutement.html">On recrute</a></li>
+          <li><a href="/agence.html">L'agence</a></li>
+          <li><a href="/blog.html">Blog</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pdf-legal">
+      <span>© 2026 Pixeldor</span>
+      <span><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgv.html">CGV</a><a href="/cookies.html" id="cnilReopen">Cookies</a></span>
+    </div>
+  </div>
+  <div class="pdf-mark" aria-hidden="true">Pixel<span>dor</span></div>
+</div>
+<!--/pdf-->
 
 <script>
 let _role = '';
@@ -274,5 +344,6 @@ function submitForm() {
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 </script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

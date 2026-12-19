@@ -25,8 +25,6 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Pixeldor a-t-il un bureau à Marrakech ?","acceptedAnswer":{"@type":"Answer","text":"Non. Pixeldor n'a ni bureau ni adresse au Maroc. Le projet se cadre lors d'un appel en visio, puis avance sur WhatsApp et par e-mail. Quand notre responsable est sur place à Casablanca, un rendez-vous en personne peut y être organisé ; pour un établissement de Marrakech, la visio reste le plus simple."}},{"@type":"Question","name":"Un site peut-il réduire notre dépendance aux plateformes de réservation ?","acceptedAnswer":{"@type":"Answer","text":"En partie. Les plateformes restent utiles pour être découvert, mais certains voyageurs cherchent ensuite votre nom sur Google. S'ils trouvent un site clair, avec vos tarifs, vos conditions et un contact WhatsApp, ils peuvent réserver directement chez vous. Nous ne promettons aucun volume de réservations."}},{"@type":"Question","name":"Pouvez-vous intégrer notre moteur de réservation ?","acceptedAnswer":{"@type":"Answer","text":"Oui, si votre outil fournit un module ou un lien de réservation à intégrer. Sinon, deux solutions : un formulaire de demande avec confirmation sur WhatsApp, possible dès le site vitrine, ou une application web sur mesure avec calendrier de disponibilités, à partir de 24 900 DH."}},{"@type":"Question","name":"Dans quelles langues faire le site d'un riad ou d'un restaurant ?","acceptedAnswer":{"@type":"Answer","text":"Le français et l'anglais sont le point de départ habituel pour une clientèle internationale ; l'arabe s'ajoute pour la clientèle marocaine, et d'autres langues selon l'origine de vos clients. Nous prévoyons la structure multilingue dès la maquette, pour ne rien reprendre ensuite."}},{"@type":"Question","name":"Comment aider nos clients à trouver le riad dans la médina ?","acceptedAnswer":{"@type":"Answer","text":"Avec une page dédiée : point de rendez-vous connu, photo de la porte et de la ruelle, lien Google Maps précis, parking le plus proche et numéro WhatsApp pour se faire guider à l'arrivée. Votre fiche Google doit reprendre exactement le même nom, les mêmes horaires et le même téléphone."}},{"@type":"Question","name":"Quel budget prévoir pour un site web à Marrakech ?","acceptedAnswer":{"@type":"Answer","text":"Un site vitrine démarre à 5 900 DH, une application web de réservation à 24 900 DH et une application mobile à 24 900 DH. Le devis est gratuit, et la maquette est livrée en 48 h après la commande. Vous réglez 40 % à la commande et 60 % à la livraison."}}]}
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{--accent:#0057FF;--sky:#3D7BFF;--green:#16A34A;--muted:rgba(11,11,15,0.55);--line:rgba(11,11,15,0.07);--display:'Poppins',system-ui,sans-serif;--body:'Poppins',system-ui,sans-serif}
@@ -137,18 +135,26 @@ document.addEventListener('click',function(e){
 },true);
 document.addEventListener('keydown',function(e){if(e.key==='Escape')document.querySelectorAll('.pd-dd.open').forEach(function(x){x.classList.remove('open')})});
 </script>
+<link rel="preload" href="/assets/fonts/cabinet-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
-<nav>
-  <a href="index.html" class="nav-logo">Pixel<span>dor</span></a>
-  <div class="nav-links">
-    <span class="pd-dd"><a href="/services.html">Services</a><span class="pd-dd-menu"><span class="pd-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pd-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pd-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pd-dd-all" href="/services.html">Tous les services</a></span></span>
-    <a href="portfolio.html">Projets</a>
-    <a href="recrutement.html">On recrute</a>
-    <a href="blog.html">Blog</a>
+<body class="pd-skin pd-city">
+<!--pdn-->
+<div class="pdn" id="pdn" role="banner">
+  <div class="pdn-in">
+    <a href="/" class="pdn-logo" aria-label="Pixeldor, accueil"><i aria-hidden="true">P.</i>Pixeldor</a>
+    <ul class="pdn-menu" id="pdnMenu">
+      <li><span class="pdn-dd"><a href="/services.html">Services</a><span class="pdn-dd-menu"><span class="pdn-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pdn-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pdn-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pdn-dd-all" href="/services.html">Tous les services</a></span></span></li>
+      <li><a href="/portfolio.html">Réalisations</a></li>
+      <li><a href="/recrutement.html">On recrute</a></li>
+      <li><a href="/blog.html">Blog</a></li>
+      <li><a href="/contact.html">Contact</a></li>
+    </ul>
+    <a class="pdn-cta" href="https://wa.me/212788330413?text=Bonjour%2C%20je%20souhaite%20un%20site%20web%20pour%20mon%20%C3%A9tablissement%20%C3%A0%20Marrakech" target="_blank" rel="noopener">Démarrer un projet</a>
+    <button type="button" class="pdn-burger" id="pdnBurger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
-  <a href="https://wa.me/212788330413?text=Bonjour%2C%20je%20souhaite%20un%20site%20web%20pour%20mon%20%C3%A9tablissement%20%C3%A0%20Marrakech" class="nav-cta">Devis gratuit →</a>
-</nav>
+</div>
+<!--/pdn-->
 
 <div class="wrap">
 
@@ -334,9 +340,66 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 
 </div>
 
-<footer>
-  <p><a href="index.html">← Retour au site Pixeldor</a> &nbsp;·&nbsp; <a href="agence-web-casablanca.html">Agence web Casablanca</a> &nbsp;·&nbsp; <a href="creation-site-web-maroc.html">Création de site web au Maroc</a> &nbsp;·&nbsp; <a href="recrutement.html">On recrute</a> &nbsp;·&nbsp; © 2026 Pixeldor</p>
-</footer>
+<!--pdf-->
+<div class="pdf" role="contentinfo">
+  <div class="pdf-wrap">
+    <div class="pdf-grid">
+      <div>
+        <a href="/" class="pdn-logo"><i aria-hidden="true">P.</i>Pixeldor</a>
+        <p>Sites web, web apps et applications mobiles sur mesure, à Paris et Casablanca.</p>
+        <p>+33 6 20 75 75 17</p>
+      </div>
+      <div>
+        <h4>Paris</h4>
+        <ul>
+          <li><a href="/agence-web-paris.html">Agence web Paris</a></li>
+          <li><a href="/agence-web-restaurant-paris.html">Site restaurant</a></li>
+          <li><a href="/agence-web-avocat-paris.html">Site avocat</a></li>
+          <li><a href="/agence-web-coiffeur-paris.html">Site coiffeur</a></li>
+          <li><a href="/agence-web-plombier-paris.html">Site plombier</a></li>
+          <li><a href="/agence-web-electricien-paris.html">Site électricien</a></li>
+          <li><a href="/agence-web-osteopathe-paris.html">Site ostéopathe</a></li>
+          <li><a href="/agence-web-comptable-paris.html">Site expert-comptable</a></li>
+          <li><a href="/agence-web-coach-sportif-paris.html">Site coach sportif</a></li>
+          <li><a href="/agence-web-photographe-paris.html">Site photographe</a></li>
+          <li><a href="/agence-web-auto-ecole-paris.html">Site auto-école</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Casablanca</h4>
+        <ul>
+          <li><a href="/agence-web-casablanca.html">Agence web Casablanca</a></li>
+          <li><a href="/agence-web-restaurant-casablanca.html">Site restaurant</a></li>
+          <li><a href="/agence-web-medecin-casablanca.html">Site médecin et clinique</a></li>
+          <li><a href="/agence-web-immobilier-casablanca.html">Site immobilier</a></li>
+          <li><a href="/agence-web-ecommerce-casablanca.html">Site e-commerce</a></li>
+          <li><a href="/creation-site-web-maroc.html">Guide Maroc</a></li>
+          <li><a href="/agence-web-rabat.html">Rabat</a> · <a href="/agence-web-marrakech.html">Marrakech</a> · <a href="/agence-web-tanger.html">Tanger</a> · <a href="/agence-web-agadir.html">Agadir</a></li>
+          <li><a href="/ar/agence-web-casablanca.html" lang="ar">الدار البيضاء بالعربية</a></li>
+          <li><a href="https://wa.me/212788330413" target="_blank" rel="noopener">+212 7 88 33 04 13</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pixeldor</h4>
+        <ul>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/portfolio.html">Réalisations</a></li>
+          <li><a href="/recrutement.html">On recrute</a></li>
+          <li><a href="/agence.html">L'agence</a></li>
+          <li><a href="/blog.html">Blog</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="pdf-legal">
+      <span>© 2026 Pixeldor</span>
+      <span><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgv.html">CGV</a><a href="/cookies.html" id="cnilReopen">Cookies</a></span>
+    </div>
+  </div>
+  <div class="pdf-mark" aria-hidden="true">Pixel<span>dor</span></div>
+</div>
+<!--/pdf-->
 
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

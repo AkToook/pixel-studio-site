@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { applySkin } = require('./_skin.js');
 
 const cities = require('./_city-data.json');
 const OUT_DIR = __dirname;
@@ -324,7 +325,7 @@ cities.forEach(city => {
   const filename = `agence-web-${city.slug}.html`;
   const filepath = path.join(OUT_DIR, filename);
   if (fs.existsSync(filepath)) { skipped++; return; }
-  fs.writeFileSync(filepath, generatePage(city), 'utf8');
+  fs.writeFileSync(filepath, applySkin(generatePage(city), path.basename(filepath)), 'utf8');
   newSitemapEntries.push(`  <url><loc>https://pixelstudioo.fr/${filename}</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>`);
   generated++;
   console.log(`✓ ${filename}`);

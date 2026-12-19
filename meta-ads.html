@@ -16,9 +16,6 @@
 <meta property="og:image" content="https://pixelstudioo.fr/og-cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#FFFFFF">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Meta Ads", "serviceType": "Gestion de publicité Meta Ads (Facebook et Instagram)", "url": "https://pixelstudioo.fr/meta-ads.html", "description": "Gestion de vos campagnes Facebook et Instagram : ciblage, créations, suivi des demandes et optimisation chaque semaine. Audit gratuit.", "provider": {"@type": "ProfessionalService", "name": "Pixeldor", "url": "https://pixelstudioo.fr/", "telephone": "+33620757517"}, "areaServed": [{"@type": "Country", "name": "France"}, {"@type": "Country", "name": "Maroc"}]}</script>
@@ -112,26 +109,27 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 .svc-other a:hover{border-color:#0057FF}
 @media(max-width:900px){.svc-grid3,.svc-two,.svc-steps,.svc-other{grid-template-columns:1fr}}
 </style>
+<link rel="preload" href="/assets/fonts/cabinet-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="pd-skin pd-core">
 
-<header id="header">
-  <div class="wrap nav">
-    <a href="/" class="logo">Pixel<span>dor</span></a>
-    <ul class="nav-menu" id="menu">
-      <li><span class="pd-dd"><a href="/services.html" class="nav-active">Services</a><span class="pd-dd-menu"><span class="pd-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pd-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pd-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pd-dd-all" href="/services.html">Tous les services</a></span></span></li>
+<!--pdn-->
+<div class="pdn" id="pdn" role="banner">
+  <div class="pdn-in">
+    <a href="/" class="pdn-logo" aria-label="Pixeldor, accueil"><i aria-hidden="true">P.</i>Pixeldor</a>
+    <ul class="pdn-menu" id="pdnMenu">
+      <li><span class="pdn-dd"><a href="/services.html">Services</a><span class="pdn-dd-menu"><span class="pdn-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pdn-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pdn-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pdn-dd-all" href="/services.html">Tous les services</a></span></span></li>
       <li><a href="/portfolio.html">Réalisations</a></li>
-      <li><a href="/agence.html">L'agence</a></li>
+      <li><a href="/recrutement.html">On recrute</a></li>
       <li><a href="/blog.html">Blog</a></li>
       <li><a href="/contact.html">Contact</a></li>
-      <li><a href="/recrutement.html" style="color:var(--green);font-weight:600">On recrute</a></li>
     </ul>
-    <div class="nav-r">
-      <a class="btn btn-blue nav-cta-btn" data-wa="Bonjour%2C%20je%20veux%20discuter%20d%27un%20projet" href="https://wa.me/33620757517?text=Bonjour%2C%20je%20veux%20discuter%20d%27un%20projet" target="_blank" rel="noopener">Démarrer un projet</a>
-      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
-    </div>
+    <a class="pdn-cta" href="https://wa.me/33620757517?text=Bonjour%2C%20je%20veux%20discuter%20d%27un%20projet" target="_blank" rel="noopener">Démarrer un projet</a>
+    <button type="button" class="pdn-burger" id="pdnBurger" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
-</header>
+</div>
+<!--/pdn-->
 
 <main>
 
@@ -243,26 +241,66 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <a href="/" class="logo">Pixel<span>dor</span></a>
-        <p>Agence web à Paris et Casablanca. Sites, applications et référencement.</p>
+<!--pdf-->
+<div class="pdf" role="contentinfo">
+  <div class="pdf-wrap">
+    <div class="pdf-grid">
+      <div>
+        <a href="/" class="pdn-logo"><i aria-hidden="true">P.</i>Pixeldor</a>
+        <p>Sites web, web apps et applications mobiles sur mesure, à Paris et Casablanca.</p>
+        <p>+33 6 20 75 75 17</p>
       </div>
-      <div class="foot-cols">
-        <div class="foot-col"><h4>Studio de développement</h4><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a></div><div class="foot-col"><h4>Agence de croissance et de visibilité</h4><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a></div><div class="foot-col"><h4>Cabinet de conseil en stratégie et en croissance</h4><a href="/conseil-strategie-digitale.html">Audits</a></div>
-        <div class="foot-col"><h4>Joindre</h4><a data-wa="" href="https://wa.me/33620757517"><span data-fr="WhatsApp · 06 20 75 75 17" data-ma="WhatsApp · +212 7 88 33 04 13">WhatsApp · 06 20 75 75 17</span></a></div>
+      <div>
+        <h4>Paris</h4>
+        <ul>
+          <li><a href="/agence-web-paris.html">Agence web Paris</a></li>
+          <li><a href="/agence-web-restaurant-paris.html">Site restaurant</a></li>
+          <li><a href="/agence-web-avocat-paris.html">Site avocat</a></li>
+          <li><a href="/agence-web-coiffeur-paris.html">Site coiffeur</a></li>
+          <li><a href="/agence-web-plombier-paris.html">Site plombier</a></li>
+          <li><a href="/agence-web-electricien-paris.html">Site électricien</a></li>
+          <li><a href="/agence-web-osteopathe-paris.html">Site ostéopathe</a></li>
+          <li><a href="/agence-web-comptable-paris.html">Site expert-comptable</a></li>
+          <li><a href="/agence-web-coach-sportif-paris.html">Site coach sportif</a></li>
+          <li><a href="/agence-web-photographe-paris.html">Site photographe</a></li>
+          <li><a href="/agence-web-auto-ecole-paris.html">Site auto-école</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Casablanca</h4>
+        <ul>
+          <li><a href="/agence-web-casablanca.html">Agence web Casablanca</a></li>
+          <li><a href="/agence-web-restaurant-casablanca.html">Site restaurant</a></li>
+          <li><a href="/agence-web-medecin-casablanca.html">Site médecin et clinique</a></li>
+          <li><a href="/agence-web-immobilier-casablanca.html">Site immobilier</a></li>
+          <li><a href="/agence-web-ecommerce-casablanca.html">Site e-commerce</a></li>
+          <li><a href="/creation-site-web-maroc.html">Guide Maroc</a></li>
+          <li><a href="/agence-web-rabat.html">Rabat</a> · <a href="/agence-web-marrakech.html">Marrakech</a> · <a href="/agence-web-tanger.html">Tanger</a> · <a href="/agence-web-agadir.html">Agadir</a></li>
+          <li><a href="/ar/agence-web-casablanca.html" lang="ar">الدار البيضاء بالعربية</a></li>
+          <li><a href="https://wa.me/212788330413" target="_blank" rel="noopener">+212 7 88 33 04 13</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pixeldor</h4>
+        <ul>
+          <li><a href="/services.html">Services</a></li>
+          <li><a href="/portfolio.html">Réalisations</a></li>
+          <li><a href="/recrutement.html">On recrute</a></li>
+          <li><a href="/agence.html">L'agence</a></li>
+          <li><a href="/blog.html">Blog</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+        </ul>
       </div>
     </div>
-    <div class="foot-bot">
-      <div class="foot-bot-top"><span>© 2026 Pixeldor · Paris &amp; Casablanca</span><span><a href="/agence-web-paris.html">Agence web Paris</a> · <a href="/agence-web-casablanca.html">Agence web Casablanca</a></span></div>
-      <div class="foot-legal">
-        <a href="/mentions-legales.html">Mentions légales</a><span class="foot-legal-sep">·</span><a href="/cgv.html">CGV</a><span class="foot-legal-sep">·</span><a href="/confidentialite.html">Confidentialité</a><span class="foot-legal-sep">·</span><button class="cnil-reopen" id="cnilReopen">Gérer les cookies</button>
-      </div>
+    <p class="pdf-more"><span>Voir aussi</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><a href="/conseil-strategie-digitale.html">Audits</a></p>
+    <div class="pdf-legal">
+      <span>© 2026 Pixeldor</span>
+      <span><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgv.html">CGV</a><a href="/cookies.html" id="cnilReopen">Cookies</a></span>
     </div>
   </div>
-</footer>
+  <div class="pdf-mark" aria-hidden="true">Pixel<span>dor</span></div>
+</div>
+<!--/pdf-->
 
 <div class="modal-overlay" id="bookingModal" onclick="if(event.target===this)this.classList.remove('open')">
   <div class="modal-box">
@@ -311,5 +349,6 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 </script>
 <script src="/ps-main.js"></script>
 <script src="/leads.js"></script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
