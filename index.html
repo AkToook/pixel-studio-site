@@ -200,7 +200,10 @@ h1{font-size:clamp(40px,5.1vw,82px);line-height:.94}
 
 /* ───── Les chiffres en une phrase ───── */
 .manifest-sec{padding:130px 0 150px}
-.manifest{font-family:var(--display);font-weight:700;font-size:clamp(32px,5vw,76px);line-height:1.04;letter-spacing:-.035em;max-width:1120px}
+.manifest{font-family:var(--display);font-weight:700;font-size:clamp(29px,4.3vw,64px);line-height:1.06;letter-spacing:-.035em;max-width:1160px}
+.manifest .mf{display:block}
+.manifest .mf+.mf{margin-top:.55em}
+.manifest b{white-space:nowrap}
 .manifest b{font-weight:800;color:var(--blue)}
 .fx .manifest .w{opacity:.14;transition:opacity .3s}
 .fx .manifest .w.on{opacity:1}
@@ -610,7 +613,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 <!-- 3. Les chiffres en une phrase -->
 <section class="manifest-sec" aria-label="Pixeldor en chiffres">
   <div class="wrap">
-    <p class="manifest" id="manifest"><b>45</b> projets livrés. Maquette en <b>48 h</b>. En ligne en <b>72 h</b> à <b>2 semaines</b>. <b>3 mois</b> de support inclus.</p>
+    <p class="manifest" id="manifest"><span class="mf">Vous voyez votre maquette en <b>48 h</b>, offerte. Votre site est en ligne en <b>72 h</b> à <b>2 semaines</b>. On reste à vos côtés <b>3 mois</b>. Déjà <b>45 projets</b> livrés comme ça.</span> <span class="mf">Et pour votre marketing et votre communication : plus de <b>2 M$</b> de budget publicitaire gérés, plus de <b>10 M$</b> générés pour nos clients.</span></p>
   </div>
 </section>
 
