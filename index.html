@@ -151,7 +151,9 @@ h1{font-size:clamp(40px,5.1vw,82px);line-height:.94}
 .cta-duo.col .btn{flex:none;width:100%}
 .btn.ink-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
 .btn.ink-line:hover{background:var(--blue);color:#fff;box-shadow:none}
-.hero-duo{max-width:780px}
+.hero-duo{max-width:860px}
+.btn .play{flex:none}
+#aboutVid{scroll-margin-top:104px}
 .final-duo{max-width:780px;margin:0 auto}
 .final-wa{display:inline-block;margin-top:26px;font-size:17px}
 .faq-btn{width:100%;font-size:19px;font-weight:700;padding:25px 22px;text-align:center}
@@ -617,10 +619,10 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
       <li><span>Google Ads, Meta Ads et marketing pour vous rendre visible</span></li>
     </ul>
     <div class="cta-duo hero-duo">
-      <button type="button" class="btn gold" onclick="openIntake()">Demander un devis <span class="ar" aria-hidden="true">→</span></button>
-      <a class="btn white" href="https://wa.me/212787489791?text=Bonjour%20Pixeldor%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20gratuit" target="_blank" rel="noopener">Réservez un appel gratuit</a>
+      <a class="btn gold" href="https://wa.me/212787489791?text=Bonjour%20Pixeldor%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20gratuit" target="_blank" rel="noopener">Réservez un appel gratuit <span class="ar" aria-hidden="true">→</span></a>
+      <a class="btn white" id="heroVid" href="#aboutVid"><svg class="play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Regardez la vidéo de présentation</a>
     </div>
-    <p class="assure"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="#FFC83D" stroke-width="2"/><path d="m6 10.3 2.7 2.7L14.2 7.5" stroke="#FFC83D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Devis gratuit, réponse sous 24 h</p>
+    <p class="assure"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="9" stroke="#FFC83D" stroke-width="2"/><path d="m6 10.3 2.7 2.7L14.2 7.5" stroke="#FFC83D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Appel et devis gratuits, réponse sous 24 h</p>
   </div>
 </section>
 
@@ -851,7 +853,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
       </div>
     </div>
   </div>
-  <script>(function(){var b=document.getElementById('aboutVid');if(!b)return;var v=b.querySelector('video');function ok(){b.classList.add('ready')}if(v.poster)ok();v.addEventListener('loadedmetadata',ok)})();</script>
+  <script>(function(){var b=document.getElementById('aboutVid');if(!b)return;var v=b.querySelector('video');function ok(){b.classList.add('ready')}if(v.poster)ok();v.addEventListener('loadedmetadata',ok);var h=document.getElementById('heroVid');if(h)h.addEventListener('click',function(e){ok();var p=v.play();if(p&&p.catch)p.catch(function(){});var L=window.pdLenis;if(!L)return;e.preventDefault();e.stopPropagation();var y=function(){return Math.max(0,Math.round(b.getBoundingClientRect().top+window.scrollY-104))};L.scrollTo(y(),{onComplete:function(){var t=y();if(Math.abs(t-window.scrollY)>4)L.scrollTo(t,{immediate:true})}})})})();</script>
 </section>
 
 <!-- 10. Guides -->

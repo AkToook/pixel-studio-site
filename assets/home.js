@@ -16,6 +16,7 @@
   var lenis = null;
   if (fx && w.Lenis && w.matchMedia('(pointer:fine)').matches) {
     lenis = new w.Lenis({ autoRaf: true, anchors: true, lerp: 0.1 });
+    w.pdLenis = lenis;
     $$('.modal-box,.cnil-modal-box,.menu').forEach(function (el) { el.setAttribute('data-lenis-prevent', ''); });
     ['openIntake', 'closeIntake'].forEach(function (name, i) {
       var orig = w[name]; if (typeof orig !== 'function') return;
