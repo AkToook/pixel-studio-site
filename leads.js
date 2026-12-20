@@ -54,7 +54,7 @@
     window[name]=function(){
       try{
         var d=collect.apply(this,arguments);
-        if(d&&d.nom&&d.email) save(d);
+        if(d&&d.nom&&(d.email||d.tel)) save(d);
       }catch(e){}
       return orig.apply(this,arguments);
     };
@@ -64,6 +64,13 @@
   wrap('submitIntake',function(){
     return {source:'Demande de devis (accueil)',type:intakeType(),activite:val('i-activity'),
       budget:val('i-budget'),projet:val('i-desc'),nom:val('i-name'),email:val('i-email'),tel:val('i-phone')};
+  });
+
+  // Formulaire en haut de l'accueil (à côté de la vidéo)
+  wrap('submitHero',function(){
+    var A=window.hqAnswers||{};
+    return {source:'QCM accueil (haut de page)',type:A.besoin||'',objectif:A.objectif||'',activite:A.activite||'',
+      delai:A.delai||'',entreprise:val('hq-company'),nom:val('hq-name'),email:val('hq-email'),tel:val('hq-phone')};
   });
 
   // Petit formulaire maquette

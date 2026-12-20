@@ -52,7 +52,9 @@ const html = html0.replace(/\+?(212788330413|33620757517)/g, (m) => (m[0] === '+
 const htmlMa = [
   ["try{mk=(Intl.DateTimeFormat().resolvedOptions().timeZone==='Africa/Casablanca')?'ma':'fr'}catch(e){}", "try{mk=/^Europe\\/(Paris|Brussels|Luxembourg|Zurich|Monaco)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone)?'fr':'ma'}catch(e){}"],
   ["var mk='fr',cached=null;", "var mk='ma',cached=null;"],
-  ["var m=(d&&d.country==='MA')?'ma':'fr'", "var m=(d&&/^(FR|BE|CH|LU|MC)$/.test(d.country))?'fr':'ma'"]
+  ["var m=(d&&d.country==='MA')?'ma':'fr'", "var m=(d&&/^(FR|BE|CH|LU|MC)$/.test(d.country))?'fr':'ma'"],
+  // Fenêtre « Demander un devis » : même formulation que le QCM du haut de page.
+  ['<h3>Où vous envoyer le devis ?</h3>', '<h3>Où vous recontacter ?</h3>']
 ].reduce((h, [a, c]) => h.split(a).join(c), html);
 // Aucun prix sur le site : tout est sur devis (voir _prix.js).
 fs.writeFileSync(path.join(root, 'index.html'), require('../_prix.js').sansPrix(htmlMa));
