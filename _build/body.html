@@ -17,9 +17,18 @@
 <main>
 <!-- 1. Hero -->
 <section class="hero blk" id="hero">
+  <div class="hero-fx" aria-hidden="true">
+    <span class="hf hf1" data-d="30"><img src="/img/3d/launch.webp" width="720" height="720" alt=""></span>
+    <span class="hf hf2" data-d="18"><img src="/img/3d/studio.webp" width="720" height="720" alt=""></span>
+    <span class="hf hf3" data-d="24"><img src="/img/3d/growth.webp" width="720" height="720" alt=""></span>
+    <span class="hf hf4" data-d="42"><img src="/img/3d/pixel.webp" width="720" height="720" alt=""></span>
+    <em class="hchip hc1">Maquette validée ✓</em>
+    <em class="hchip hc2"><i></i>Nouvelle demande de devis</em>
+  </div>
   <div class="wrap hero-c">
     <div class="eyebrow kick">Agence web et Google Ads · Casablanca · Paris</div>
     <h1><span class="ln" style="--i:0"><span>Votre équipe de développeurs</span></span> <span class="ln" style="--i:1"><span>et marketing externe,</span></span> <span class="ln" style="--i:2"><span class="gold">sans la recruter.</span></span></h1>
+    <script>(function(){var d=document,h=d.getElementById('hero');if(!h||!d.documentElement.classList.contains('fx'))return;var n=0;h.querySelectorAll('h1 .ln>span').forEach(function(s){var t=s.textContent.split(' ');s.textContent='';t.forEach(function(x,i){var e=d.createElement('span');e.className='hw';e.style.setProperty('--w',n++);e.textContent=x;s.appendChild(e);if(i<t.length-1)s.appendChild(d.createTextNode(' '))})});h.classList.add('kin');var f=h.querySelector('.hero-fx'),C=['#FFC83D','#fff','#9DBDFF','#FFC83D','#01B6FB'],P=[[6,12],[17,6],[30,15],[70,10],[84,7],[94,16],[4,52],[96,48],[12,86],[27,93],[73,92],[90,84],[45,5],[57,95],[2,30],[98,70]];P.forEach(function(p,k){var e=d.createElement('i');e.className='px';var st=e.style;st.setProperty('--x',p[0]+'%');st.setProperty('--y',p[1]+'%');st.setProperty('--s',(8+(k*7)%11)+'px');st.setProperty('--c',C[k%5]);st.setProperty('--k',k);st.setProperty('--du',(5+(k*3)%5)+'s');st.setProperty('--bx',((50-p[0])*.8)+'vw');st.setProperty('--by',((50-p[1])*.6)+'vh');f.appendChild(e)})})();</script>
     <ul class="hero-svc">
       <li><span>Site web, landing page</span> <em class="hero-tag">Maquette gratuite offerte</em></li>
       <li><span>Web app, application mobile</span></li>
@@ -75,14 +84,15 @@
         <div class="pole-l">
           <span class="pole-n">01</span>
           <img class="pole-obj" src="/img/3d/studio.webp" width="720" height="720" alt="" loading="lazy">
+          <div class="vg vg1" aria-hidden="true"><div class="vg-win"><i class="vg-dots"></i><span class="vg-img" style="--d:.5"></span><span class="vg-l" style="--d:.85"></span><span class="vg-l s" style="--d:1.15"></span><span class="vg-btn">Devis<i></i></span></div><div class="vg-ph"><span></span><span></span><span class="g"></span></div><svg class="vg-cur" width="24" height="24" viewBox="0 0 24 24"><path d="M5 3l14 8-6 2-2 6z" fill="#0B0B0F" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><em class="vg-chip c1"><i></i>En ligne</em></div>
           <h3>Studio de développement</h3>
           <p>Sites, applications et outils métier sur mesure, rapides et pensés pour vos clients comme pour votre équipe.</p>
         </div>
         <div class="pole-list">
-          <a href="creation-site-vitrine.html"><span>Sites web</span><em data-fr="dès 990 €" data-ma="dès 5 900 DH">dès 990 €</em></a>
-          <a href="creation-web-app.html"><span>Web apps</span><em data-fr="dès 2 900 €" data-ma="dès 24 900 DH">dès 2 900 €</em></a>
-          <a href="creation-application-mobile.html"><span>Applications mobiles</span><em data-fr="dès 3 900 €" data-ma="dès 24 900 DH">dès 3 900 €</em></a>
-          <a href="creation-crm-erp.html"><span>CRM / ERP</span><em>sur devis</em></a>
+          <a href="creation-site-vitrine.html" class="hv"><span>Sites web</span><em data-fr="dès 990 €" data-ma="dès 5 900 DH">dès 990 €</em></a><button type="button" class="pl-vid" data-v="site-web" aria-label="Voir la vidéo : Sites web"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>Vidéo</span></button>
+          <a href="creation-web-app.html" class="hv"><span>Web apps</span><em data-fr="dès 2 900 €" data-ma="dès 24 900 DH">dès 2 900 €</em></a><button type="button" class="pl-vid" data-v="web-app" aria-label="Voir la vidéo : Web apps"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>Vidéo</span></button>
+          <a href="creation-application-mobile.html" class="hv"><span>Applications mobiles</span><em data-fr="dès 3 900 €" data-ma="dès 24 900 DH">dès 3 900 €</em></a><button type="button" class="pl-vid" data-v="app-mobile" aria-label="Voir la vidéo : Applications mobiles"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>Vidéo</span></button>
+          <a href="creation-crm-erp.html" class="hv"><span>CRM / ERP</span><em>sur devis</em></a><button type="button" class="pl-vid" data-v="crm-erp" aria-label="Voir la vidéo : CRM / ERP"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>Vidéo</span></button>
           <a href="refonte-site-web.html"><span>Refonte de site</span><em>sur devis</em></a>
         </div>
         <div class="cta-duo pole-cta">
@@ -94,12 +104,13 @@
         <div class="pole-l">
           <span class="pole-n">02</span>
           <img class="pole-obj" src="/img/3d/growth.webp" width="720" height="720" alt="" loading="lazy">
+          <div class="vg vg2" aria-hidden="true"><div class="vg-win"><div class="vg-search"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#015AFE" stroke-width="3" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"/><path d="m21 21-5.2-5.2"/></svg><span>votre métier + votre ville</span></div><div class="vg-rows"><span class="vg-r"><u></u><s></s></span><span class="vg-r"><u></u><s></s></span><span class="vg-r r3"><u></u>Votre site<b>N°1</b></span></div></div><em class="vg-chip c2"><i></i>Nouvel appel</em></div>
           <h3>Croissance et visibilité</h3>
           <p>Être trouvé sur Google, apparaître sur Facebook et Instagram, et transformer les visites en appels.</p>
         </div>
         <div class="pole-list">
-          <a href="referencement-seo.html"><span>Référencement SEO</span><em>sur devis</em></a>
-          <a href="google-ads.html"><span>Google Ads</span><em>sur devis</em></a>
+          <a href="referencement-seo.html" class="hv"><span>Référencement SEO</span><em>sur devis</em></a><button type="button" class="pl-vid" data-v="seo" aria-label="Voir la vidéo : Référencement SEO"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>Vidéo</span></button>
+          <a href="google-ads.html" class="hv"><span>Google Ads</span><em>sur devis</em></a><button type="button" class="pl-vid" data-v="google-ads" aria-label="Voir la vidéo : Google Ads"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><span>Vidéo</span></button>
           <a href="meta-ads.html"><span>Meta Ads</span><em>sur devis</em></a>
           <a href="fiche-google-maps.html"><span>Fiche Google</span><em data-fr="290 €" data-ma="1 490 DH">290 €</em></a>
         </div>
@@ -112,6 +123,7 @@
         <div class="pole-l">
           <span class="pole-n">03</span>
           <img class="pole-obj" src="/img/3d/conseil.webp" width="720" height="720" alt="" loading="lazy">
+          <div class="vg vg3" aria-hidden="true"><svg class="vg-road" viewBox="0 0 300 150"><path class="bg" pathLength="1" d="M22 112C72 112 70 40 118 40s54 62 98 52 44-62 66-66"/><path pathLength="1" d="M22 112C72 112 70 40 118 40s54 62 98 52 44-62 66-66"/></svg><span class="vg-n" style="left:22px;top:112px;--d:.1">Idée</span><span class="vg-n" style="left:118px;top:40px;--d:1.1">MVP</span><span class="vg-n" style="left:216px;top:92px;--d:2.1">Lancement</span><span class="vg-n end" style="left:282px;top:26px;--d:3.1">Croissance</span><em class="vg-chip c3">Feuille de route ✓</em></div>
           <h3>Conseil en stratégie</h3>
           <p>Un projet de SaaS ou d'application ? On réfléchit avant de coder.</p>
         </div>
@@ -361,6 +373,14 @@
   </div>
   <div class="foot-mark" aria-hidden="true">Pixel<span data-t="dor"></span></div>
 </footer>
+
+<div class="vbox" id="vbox" role="dialog" aria-modal="true" aria-label="Vidéo du service" hidden>
+  <button type="button" class="vbox-x" id="vboxX" aria-label="Fermer la vidéo">×</button>
+  <div class="vbox-in">
+    <video id="vboxV" playsinline controls preload="none"></video>
+    <button type="button" class="btn gold" id="vboxCta">Demander un devis <span class="ar" aria-hidden="true">→</span></button>
+  </div>
+</div>
 
 <div class="fab" id="callbtn">
   <button type="button" class="fab-q" onclick="openIntake()">Demander un devis <span aria-hidden="true">→</span></button>
