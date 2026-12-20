@@ -1,6 +1,6 @@
 {
-  "name": "Pixel Studio",
-  "short_name": "Pixel S",
+  "name": "Pixeldor",
+  "short_name": "Pixeldor",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
+  "theme_color": "#0057FF",
   "background_color": "#ffffff",
   "display": "standalone"
 }

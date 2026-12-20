@@ -47,7 +47,9 @@ ${jsMenu}${jsGeo}${jsModal}</script>
 `;
 // Numéro unique de Pixeldor (+212 787-489791) : la base figée contient encore les anciens numéros.
 const html = html0.replace(/\+?(212788330413|33620757517)/g, (m) => (m[0] === '+' ? '+' : '') + '212787489791')
-  .replace(/https:\/\/calendly\.com\/[A-Za-z0-9_\/-]*/g, 'https://wa.me/212787489791?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20gratuit');
+  .replace(/https:\/\/calendly\.com\/[A-Za-z0-9_\/-]*/g, 'https://wa.me/212787489791?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20gratuit')
+  // Logo officiel (carré bleu « P. ») dans les données lues par Google, et siège à Casablanca.
+  .replace('"logo":"https://pixelstudioo.fr/og-cover.jpg"', '"logo":"https://pixelstudioo.fr/logo.png","address":{"@type":"PostalAddress","addressLocality":"Casablanca","addressCountry":"MA"}');
 // Marché par défaut : le Maroc ; la France seulement pour les visiteurs détectés en France (et pays voisins francophones).
 const htmlMa = [
   ["try{mk=(Intl.DateTimeFormat().resolvedOptions().timeZone==='Africa/Casablanca')?'ma':'fr'}catch(e){}", "try{mk=/^Europe\\/(Paris|Brussels|Luxembourg|Zurich|Monaco)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone)?'fr':'ma'}catch(e){}"],
