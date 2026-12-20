@@ -51,6 +51,13 @@
     if (miss.length) { err.textContent = 'Merci de remplir : ' + miss.map(function (x) { return x.label; }).join(', '); return; }
     if (d.tel.replace(/\D/g, '').length < 9) { err.textContent = 'Numéro de téléphone invalide.'; return; }
     ['utm_source', 'utm_campaign', 'utm_content', 'fbclid'].forEach(function (k) { if (params.get(k)) d[k] = params.get(k); });
+    // Données de correspondance Meta, pour que le CRM puisse renvoyer « Qualifié » à la bonne personne.
+    try {
+      var ck = function (n) { var m = document.cookie.match('(?:^|; )' + n + '=([^;]*)'); return m ? decodeURIComponent(m[1]) : ''; };
+      d.fbp = ck('_fbp');
+      d.fbc = ck('_fbc') || (params.get('fbclid') ? 'fb.1.' + Date.now() + '.' + params.get('fbclid') : '');
+      d.url = location.origin + location.pathname;
+    } catch (x) {}
     f.querySelector('.cta').disabled = true;
     track('Lead', { content_name: C.offre });
     try {

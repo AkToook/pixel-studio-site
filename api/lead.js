@@ -42,6 +42,46 @@ module.exports = async (req, res) => {
     return;
   }
 
+  // CRM Pixeldor : le lead y est enregistré et c'est le CRM qui poste dans Telegram (boutons Je prends / Qualifié / Disqualifié).
+  // Si le CRM ne répond pas, on retombe sur le message Telegram simple ci-dessous : aucun lead n'est perdu.
+  const crmUrl = process.env.CRM_INGEST_URL;
+  const crmKey = process.env.CRM_INGEST_KEY;
+  if (crmUrl && crmKey) {
+    try {
+      const ac = new AbortController();
+      const timer = setTimeout(() => ac.abort(), 6000);
+      const r = await fetch(crmUrl, {
+        method: 'POST',
+        signal: ac.signal,
+        headers: { 'Content-Type': 'application/json', 'x-key': crmKey },
+        body: JSON.stringify({
+          name: nom,
+          phone: tel,
+          company: clean(body.entreprise),
+          sector: clean(body.secteur),
+          answers: (Array.isArray(body.answers) ? body.answers.slice(0, 12) : [])
+            .filter((a) => a && a.q).map((a) => ({ q: clean(a.q), a: clean(a.r) })),
+          web: {
+            fbp: clean(body.fbp),
+            fbc: clean(body.fbc),
+            url: clean(body.url),
+            ip: String(req.headers['x-forwarded-for'] || '').split(',')[0].trim(),
+            ua: clean(req.headers['user-agent']),
+            offre: clean(body.offre),
+            utm_source: clean(body.utm_source),
+            utm_campaign: clean(body.utm_campaign),
+            utm_content: clean(body.utm_content),
+          },
+        }),
+      });
+      clearTimeout(timer);
+      if (r.ok) {
+        res.status(200).json({ ok: true });
+        return;
+      }
+    } catch (e) { /* on continue avec Telegram */ }
+  }
+
   const token = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = process.env.TELEGRAM_CHAT_ID;
   if (!token || !chatId) {
