@@ -16,6 +16,17 @@ const SKIP = new Set([
   'restaurant-dar-zitoune.html',
   'gestion-publicite.html', 'offre-site-web.html', 'pub-b2b.html', 'pub-btp.html', 'pub-immobilier.html',
 ]);
+// Pixel Meta (Pixeldor CRM) : même chargeur que sur l'accueil, déclenché une fois les cookies
+// « Marketing » acceptés (choix enregistré par le bandeau cookies dans ps_consent_v1).
+const META_PIXEL =
+  '<!-- Meta Pixel (Pixeldor CRM) : chargé uniquement après consentement « Marketing » -->\n' +
+  '<script>function loadMetaPixel(){if(window._metaPixelLoaded)return;window._metaPixelLoaded=true;' +
+  '!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};' +
+  "if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;" +
+  "s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');" +
+  "fbq('init','1478661860502688');fbq('track','PageView');}" +
+  "(function(){try{var c=JSON.parse(localStorage.getItem('ps_consent_v1'));if(c&&c.marketing)loadMetaPixel()}catch(e){}})();</script>\n";
+
 // Pages dont on garde le menu et le pied de page d'origine (arabe, lecture de droite à gauche).
 const KEEP_NAV = (rel) => rel.startsWith('ar/');
 
@@ -121,6 +132,9 @@ function applySkin(html, rel) {
   if (!html.includes('/assets/site.css')) {
     html = html.replace(/<\/head>/i, '<link rel="preload" href="/assets/fonts/cabinet-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>\n<link rel="stylesheet" href="/assets/site.css">\n</head>');
   }
+
+  // 2 bis. Pixel Meta, une seule fois, en fin de <head> (sauf si la page charge déjà un pixel).
+  if (!html.includes('fbevents.js')) html = html.replace(/<\/head>/i, () => META_PIXEL + '</head>');
 
   // 3. Classes sur <body>.
   html = html.replace(/<body([^>]*)>/i, (all, attrs) => {

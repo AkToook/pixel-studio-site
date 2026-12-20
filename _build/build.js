@@ -6,7 +6,9 @@ const old = execSync('git show 3ddb3a9:index.html', { cwd: root, maxBuffer: 1 <<
 const part = f => fs.readFileSync(path.join(__dirname, f), 'utf8').replace(/\r\n/g, '\n');
 const between = (a, b, from = 0) => { const i = old.indexOf(a, from); if (i < 0) throw new Error('introuvable : ' + a); const j = old.indexOf(b, i + a.length); if (j < 0) throw new Error('introuvable : ' + b); return old.slice(i, j); };
 
-const headTop = old.slice(0, old.indexOf('<link rel="preconnect" href="https://fonts.googleapis.com">'));
+// Second pixel Meta (Pixeldor CRM), ajouté à côté du premier dans le même chargeur.
+const headTop = old.slice(0, old.indexOf('<link rel="preconnect" href="https://fonts.googleapis.com">'))
+  .replace("fbq('init','2430569001081411');", "fbq('init','2430569001081411');fbq('init','1478661860502688');");
 const jsonld = between('<script type="application/ld+json">', '<style>');
 const lgCss = old.split('\n').filter(l => /^\.lg[{\-. ]/.test(l)).join('\n');
 const legacyCss = between('/* Cookies */', '/* Responsive */');

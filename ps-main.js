@@ -120,7 +120,7 @@ function submitIntake(){
 const CNIL_KEY='ps_consent_v1';
 function cnilGetStored(){try{return JSON.parse(localStorage.getItem(CNIL_KEY));}catch(e){return null;}}
 function cnilStore(p){try{localStorage.setItem(CNIL_KEY,JSON.stringify({...p,ts:Date.now()}));}catch(e){}}
-function cnilApply(a,m){if(typeof gtag==='function') gtag('consent','update',{analytics_storage:a?'granted':'denied',ad_storage:m?'granted':'denied',ad_user_data:m?'granted':'denied',ad_personalization:m?'granted':'denied'});}
+function cnilApply(a,m){if(typeof gtag==='function') gtag('consent','update',{analytics_storage:a?'granted':'denied',ad_storage:m?'granted':'denied',ad_user_data:m?'granted':'denied',ad_personalization:m?'granted':'denied'});if(m&&typeof loadMetaPixel==='function') loadMetaPixel();}
 function cnilHide(){const b=document.getElementById('cnil-banner');if(b) b.classList.remove('visible');}
 function cnilCloseModal(){const m=document.getElementById('cnil-modal');if(m) m.classList.remove('open');}
 function cnilAcceptAll(){cnilStore({analytics:true,marketing:true});cnilApply(true,true);cnilHide();cnilCloseModal();}
