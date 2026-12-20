@@ -88,7 +88,7 @@ function generatePage(city) {
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pixel Studio","url":"https://pixelstudioo.fr/","image":"https://pixelstudioo.fr/og-cover.jpg","description":"Agence web à ${city.name} : création de sites web qui convertissent, SEO local, livraison rapide.","telephone":"+33620757517","priceRange":"€€","areaServed":"${city.name}","address":{"@type":"PostalAddress","addressLocality":"${city.name}","postalCode":"${city.zip}","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":${city.lat},"longitude":${city.lng}}}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pixel Studio","url":"https://pixelstudioo.fr/","image":"https://pixelstudioo.fr/og-cover.jpg","description":"Agence web à ${city.name} : création de sites web qui convertissent, SEO local, livraison rapide.","telephone":"+212 7 87 48 97 91","priceRange":"€€","areaServed":"${city.name}","address":{"@type":"PostalAddress","addressLocality":"${city.name}","postalCode":"${city.zip}","addressCountry":"FR"},"geo":{"@type":"GeoCoordinates","latitude":${city.lat},"longitude":${city.lng}}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -178,7 +178,7 @@ footer a{color:var(--accent)}
     <a href="index.html#projets">Projets</a>
     <a href="blog.html">Blog</a>
   </div>
-  <a href="https://wa.me/33620757517?text=${encodeWA(city.name)}" class="nav-cta">Devis gratuit →</a>
+  <a href="https://wa.me/212787489791?text=${encodeWA(city.name)}" class="nav-cta">Devis gratuit →</a>
 </nav>
 
 <div class="wrap">
@@ -188,7 +188,7 @@ footer a{color:var(--accent)}
     <h1>Agence web à ${city.name} —<br><em>des sites qui convertissent</em><br>vos visiteurs en clients.</h1>
     <p class="lead">Pixel Studio conçoit des sites web professionnels pour les entrepreneurs et TPE/PME de ${city.name} et du ${city.dept}. ${city.name}, ${city.context}, mérite des entreprises aussi visibles en ligne qu'efficaces sur le terrain. Design sur mesure, SEO local inclus, livraison en 72h à 2 semaines.</p>
     <div class="hero-btns">
-      <a href="https://wa.me/33620757517?text=${encodeWA(city.name)}" class="btn-pink">Obtenir mon devis gratuit →</a>
+      <a href="https://wa.me/212787489791?text=${encodeWA(city.name)}" class="btn-pink">Obtenir mon devis gratuit →</a>
       <a href="index.html#projets" class="btn-ghost">Voir nos réalisations</a>
     </div>
     <div class="hero-stats">
@@ -223,14 +223,14 @@ footer a{color:var(--accent)}
           <li>Code source à vous dès la livraison — aucun abonnement caché</li>
           <li>Maquette gratuite avant tout paiement</li>
         </ul>
-        <a href="https://wa.me/33620757517?text=${encodeWA(city.name)}" class="btn-pink">Démarrer mon projet →</a>
+        <a href="https://wa.me/212787489791?text=${encodeWA(city.name)}" class="btn-pink">Démarrer mon projet →</a>
       </div>
       <div class="offer-box">
         <div class="price-was">Valeur normale : 79€</div>
         <div class="price-now">GRATUIT</div>
         <div class="price-label">Votre site V1 — offre limitée aujourd'hui</div>
         <p style="font-size:14px;color:rgba(255,255,255,.6);line-height:1.6;margin-bottom:20px">Première version de votre site livrée gratuitement pour valider ensemble le design et le contenu avant de passer à la version complète.</p>
-        <a href="https://wa.me/33620757517?text=Bonjour%2C%20je%20veux%20mon%20site%20V1%20gratuit" class="btn-pink" style="width:100%;justify-content:center">Je veux mon site gratuit →</a>
+        <a href="https://wa.me/212787489791?text=Bonjour%2C%20je%20veux%20mon%20site%20V1%20gratuit" class="btn-pink" style="width:100%;justify-content:center">Je veux mon site gratuit →</a>
       </div>
     </div>
   </section>
@@ -241,7 +241,7 @@ footer a{color:var(--accent)}
     <div class="process-steps">
       <div class="step">
         <div class="step-num">01</div>
-        <div><h3>Échange de 15 minutes</h3><p>On discute de votre activité à ${city.name}, vos clients, vos objectifs. Par WhatsApp ou Calendly — 100% digital, aucun déplacement nécessaire.</p></div>
+        <div><h3>Échange de 15 minutes</h3><p>On discute de votre activité à ${city.name}, vos clients, vos objectifs. Par WhatsApp — 100% digital, aucun déplacement nécessaire.</p></div>
       </div>
       <div class="step">
         <div class="step-num">02</div>
@@ -289,8 +289,8 @@ footer a{color:var(--accent)}
     <h2>Prêt à vous démarquer<br>sur Google à ${city.name} ?</h2>
     <p>Devis gratuit en moins de 24h. Maquette offerte avant paiement. Aucun engagement.</p>
     <div class="cta-btns">
-      <a href="https://wa.me/33620757517?text=${encodeWA(city.name)}" class="btn-pink">Démarrer sur WhatsApp →</a>
-      <a href="https://calendly.com/mredahmamouchi/30min" target="_blank" class="btn-ghost">Réserver un appel</a>
+      <a href="https://wa.me/212787489791?text=${encodeWA(city.name)}" class="btn-pink">Démarrer sur WhatsApp →</a>
+      <a class="btn-ghost" href="https://wa.me/212787489791?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20gratuit" target="_blank" rel="noopener">Réservez un appel gratuit</a>
     </div>
   </div>
 

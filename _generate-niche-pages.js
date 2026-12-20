@@ -28,7 +28,7 @@ function generatePage(niche, city) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pixel Studio","url":"https://pixelstudioo.fr/","description":"Agence web spécialisée dans la création de sites internet pour les ${niche.nameLong}s à ${city.name}. Design sur mesure, SEO local, livraison en 72h.","telephone":"+33620757517","email":"contact@pixelstudioo.fr","areaServed":["${city.name}","${city.region}","France"],"address":{"@type":"PostalAddress","addressLocality":"Reims","postalCode":"51100","addressCountry":"FR"},"priceRange":"€€"}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Pixel Studio","url":"https://pixelstudioo.fr/","description":"Agence web spécialisée dans la création de sites internet pour les ${niche.nameLong}s à ${city.name}. Design sur mesure, SEO local, livraison en 72h.","telephone":"+212 7 87 48 97 91","email":"contact@pixelstudioo.fr","areaServed":["${city.name}","${city.region}","France"],"address":{"@type":"PostalAddress","addressLocality":"Reims","postalCode":"51100","addressCountry":"FR"},"priceRange":"€€"}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[${niche.faqs.map(f => `{"@type":"Question","name":${JSON.stringify(f.q)},"acceptedAnswer":{"@type":"Answer","text":${JSON.stringify(f.a)}}}`).join(',')}]}
@@ -134,7 +134,7 @@ footer a:hover{color:#fff}
 
 <nav>
   <a href="index.html" class="nav-logo">Pixel<span>Studio</span></a>
-  <a href="https://wa.me/33620757517?text=${waMsg}" class="nav-cta" target="_blank" rel="noopener">Devis gratuit</a>
+  <a href="https://wa.me/212787489791?text=${waMsg}" class="nav-cta" target="_blank" rel="noopener">Devis gratuit</a>
 </nav>
 
 <!-- HERO -->
@@ -144,7 +144,7 @@ footer a:hover{color:#fff}
     <h1>Site web<br><em>${niche.name.toLowerCase()}</em><br>à ${city.name}.</h1>
     <p class="hero-lead">${niche.intro} Pixel Studio crée votre site sur mesure — SEO local ciblé ${city.name}, copywriting inclus, code source à vous dès la livraison.</p>
     <div class="hero-actions">
-      <a href="https://wa.me/33620757517?text=${waMsg}" class="btn-main" target="_blank" rel="noopener">Obtenir ma maquette gratuite →</a>
+      <a href="https://wa.me/212787489791?text=${waMsg}" class="btn-main" target="_blank" rel="noopener">Obtenir ma maquette gratuite →</a>
       <a href="index.html#offres" class="btn-sec">Voir les tarifs</a>
     </div>
     <div class="hero-note">Maquette incluse avant paiement · Réponse sous 24h</div>
@@ -198,7 +198,7 @@ footer a:hover{color:#fff}
       <div class="offer-price">
         <div class="from">À partir de</div>
         <div class="amount">490€</div>
-        <a href="https://wa.me/33620757517?text=${waMsg}" class="btn-main" target="_blank" rel="noopener" style="margin-top:20px;font-size:14px">Démarrer →</a>
+        <a href="https://wa.me/212787489791?text=${waMsg}" class="btn-main" target="_blank" rel="noopener" style="margin-top:20px;font-size:14px">Démarrer →</a>
         <div class="free">Maquette gratuite avant paiement</div>
       </div>
     </div>
@@ -235,7 +235,7 @@ footer a:hover{color:#fff}
   <div class="wrap">
     <h2>Votre site de ${niche.name.toLowerCase()} à ${city.name}.</h2>
     <p>Devis gratuit sous 24h. Maquette incluse. Code source à vous dès la livraison.</p>
-    <a href="https://wa.me/33620757517?text=${waMsg}" class="btn-main" target="_blank" rel="noopener">Obtenir mon devis gratuit →</a>
+    <a href="https://wa.me/212787489791?text=${waMsg}" class="btn-main" target="_blank" rel="noopener">Obtenir mon devis gratuit →</a>
   </div>
 </section>
 

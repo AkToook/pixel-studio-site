@@ -62,10 +62,10 @@
   // Bloc « Le constat » : la recherche Google s'écrit puis les résultats arrivent, une seule fois.
   var pc = d.querySelector('.pd-constat');
   if (pc) {
-    var pq = pc.querySelector('.pdc-q'), pres = pc.querySelectorAll('.pdc-res'), mk = null, city = 'Paris';
+    var pq = pc.querySelector('.pdc-q'), pres = pc.querySelectorAll('.pdc-res'), mk = null, city = 'Casablanca';
     try { mk = sessionStorage.getItem('pd_geo'); } catch (e) {}
-    if (!mk) { try { if (Intl.DateTimeFormat().resolvedOptions().timeZone === 'Africa/Casablanca') mk = 'ma'; } catch (e) {} }
-    if (mk === 'ma') city = 'Casablanca';
+    if (!mk) { try { if (/^Europe\/(Paris|Brussels|Luxembourg|Zurich|Monaco)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone)) mk = 'fr'; } catch (e) {} }
+    if (mk === 'fr') city = 'Paris';
     [].forEach.call(pc.querySelectorAll('.pdc-v'), function (e) { e.textContent = city; });
     var full = 'restaurant ' + city;
     var write = function (n) {

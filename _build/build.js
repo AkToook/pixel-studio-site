@@ -11,9 +11,9 @@ const headTop = old.slice(0, old.indexOf('<link rel="preconnect" href="https://f
   .replace("fbq('init','2430569001081411');", "fbq('init','2430569001081411');fbq('init','1478661860502688');")
   // Titre et descriptions : « agence web et marketing digital » (mots-clés visés), Casablanca et Paris.
   .split('Agence web & Google Ads à Casablanca | Pixeldor').join('Agence web et marketing digital à Casablanca | Pixeldor')
-  .replace('content="Pixeldor crée vos sites web, web apps et applications mobiles à Paris et Casablanca. Devis gratuit, livraison en 72 h à 2 semaines."', 'content="Pixeldor, agence web et marketing digital à Casablanca et Paris : sites web, web apps, applications mobiles, Google Ads, Meta Ads et SEO. Devis gratuit."')
+  .replace('content="Pixeldor crée vos sites web, web apps et applications mobiles à Paris et Casablanca. Devis gratuit, livraison en 72 h à 2 semaines."', 'content="Pixeldor, agence web et marketing digital à Casablanca et partout au Maroc : sites web, web apps, applications mobiles, Google Ads, Meta Ads et SEO. Devis gratuit."')
   .replace('content="Sites web, web apps et applications mobiles sur mesure. Devis gratuit."', 'content="Agence web et marketing digital : sites web, web apps, applications mobiles, Google Ads, Meta Ads et SEO. Devis gratuit."')
-  .replace('content="Sites web, web apps et applications mobiles sur mesure à Paris et Casablanca."', 'content="Agence web et marketing digital à Casablanca et Paris : sites, applications, Google Ads, Meta Ads et SEO."');
+  .replace('content="Sites web, web apps et applications mobiles sur mesure à Paris et Casablanca."', 'content="Agence web et marketing digital à Casablanca et partout au Maroc : sites, applications, Google Ads, Meta Ads et SEO."');
 const jsonld = between('<script type="application/ld+json">', '<style>');
 const lgCss = old.split('\n').filter(l => /^\.lg[{\-. ]/.test(l)).join('\n');
 const legacyCss = between('/* Cookies */', '/* Responsive */');
@@ -27,7 +27,7 @@ const jsModal = between('/* Modal maquette */\nvar _intakeType', '</script>\n<sc
 const fixFont = s => s.replace(/'Poppins',\s*sans-serif/g, 'var(--body)').replace(/Poppins,sans-serif/g, 'var(--body)');
 const css = part('style.css').replace('/*LG*/', fixFont(lgCss)).replace('/*LEGACY*/', fixFont(legacyCss).trim());
 
-const html = `${headTop}<link rel="preload" href="/assets/fonts/cabinet-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
+const html0 = `${headTop}<link rel="preload" href="/assets/fonts/cabinet-grotesk-var.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/general-sans-var.woff2" as="font" type="font/woff2" crossorigin>
 <script>(function(){var r=document.documentElement,c=r.classList;c.add('js');if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){c.add('fx');if(matchMedia('(min-width:1000px) and (min-height:640px)').matches)c.add('pin');setTimeout(function(){if(!window.__pd)c.remove('fx','pin')},3500)}})();</script>
 
@@ -45,6 +45,15 @@ ${jsMenu}${jsGeo}${jsModal}</script>
 </body>
 </html>
 `;
-fs.writeFileSync(path.join(root, 'index.html'), html);
+// Numéro unique de Pixeldor (+212 787-489791) : la base figée contient encore les anciens numéros.
+const html = html0.replace(/\+?(212788330413|33620757517)/g, (m) => (m[0] === '+' ? '+' : '') + '212787489791')
+  .replace(/https:\/\/calendly\.com\/[A-Za-z0-9_\/-]*/g, 'https://wa.me/212787489791?text=Bonjour%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20gratuit');
+// Marché par défaut : le Maroc ; la France seulement pour les visiteurs détectés en France (et pays voisins francophones).
+const htmlMa = [
+  ["try{mk=(Intl.DateTimeFormat().resolvedOptions().timeZone==='Africa/Casablanca')?'ma':'fr'}catch(e){}", "try{mk=/^Europe\\/(Paris|Brussels|Luxembourg|Zurich|Monaco)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone)?'fr':'ma'}catch(e){}"],
+  ["var mk='fr',cached=null;", "var mk='ma',cached=null;"],
+  ["var m=(d&&d.country==='MA')?'ma':'fr'", "var m=(d&&/^(FR|BE|CH|LU|MC)$/.test(d.country))?'fr':'ma'"]
+].reduce((h, [a, c]) => h.split(a).join(c), html);
+fs.writeFileSync(path.join(root, 'index.html'), htmlMa);
 console.log('index.html', (html.length / 1024).toFixed(1), 'Ko |', 'css', (css.length / 1024).toFixed(1), 'Ko | lg', lgCss.split('\n').length, 'lignes');
 for (const k of ['Poppins', 'rotWord', 'class="wa"', 'fonts.googleapis']) console.log(' reste «' + k + '» :', html.split(k).length - 1);

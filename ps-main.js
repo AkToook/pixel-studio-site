@@ -53,7 +53,7 @@ function handleContact(e){
   e.preventDefault();
   const v=id=>(document.getElementById(id)||{}).value||'';
   const text=`Bonjour Pixel Studio 👋\n\nNom : ${v('cf-name')}${v('cf-company')?' ('+v('cf-company')+')':''}\nEmail : ${v('cf-email')}${v('cf-phone')?'\nTél : '+v('cf-phone'):''}\n${v('cf-service')?'Service : '+v('cf-service')+'\n':''}\nMessage :\n${v('cf-message')}`;
-  window.open('https://wa.me/33620757517?text='+encodeURIComponent(text),'_blank');
+  window.open('https://wa.me/212787489791?text='+encodeURIComponent(text),'_blank');
   const s=document.getElementById('formSuccess');if(s) s.style.display='block';
   e.target.reset();
 }
@@ -63,7 +63,7 @@ function openOptionModal(label){
   const waTexts={'Pack design ADS / LinkedIn · +390€':'Je%20veux%20le%20Pack%20design%20ADS','Campagne Google Ads · +750€':'Je%20veux%20la%20campagne%20Google%20Ads'};
   const sub=document.getElementById('optionModalSub'),wa=document.getElementById('optionWhatsapp'),m=document.getElementById('optionModal');
   if(sub) sub.textContent=label;
-  if(wa) wa.href='https://wa.me/33620757517?text='+(waTexts[label]||'Je%20veux%20en%20savoir%20plus');
+  if(wa) wa.href='https://wa.me/212787489791?text='+(waTexts[label]||'Je%20veux%20en%20savoir%20plus');
   if(m) m.classList.add('open');
 }
 
@@ -112,7 +112,7 @@ function submitIntake(){
   if(!name||!email){alert('Merci de renseigner votre nom et email.');return;}
   const labels={ecommerce:'Site e-commerce',vitrine:'Site vitrine',b2b:'B2B',b2c:'B2C',app:'App mobile',saas:'SaaS'};
   const text=`Bonjour Pixel Studio 👋\n\nDemande de maquette :\n• Type : ${labels[_intakeType]||'Non précisé'}\n• Activité : ${v('i-activity')||'N/A'}\n• Budget : ${v('i-budget')||'N/A'}\n• Projet : ${v('i-desc')||'N/A'}\n\nNom : ${name}\nEmail : ${email}${v('i-phone')?'\nTél : '+v('i-phone'):''}`;
-  const wa=document.getElementById('intakeWhatsapp');if(wa) wa.href='https://wa.me/33620757517?text='+encodeURIComponent(text);
+  const wa=document.getElementById('intakeWhatsapp');if(wa) wa.href='https://wa.me/212787489791?text='+encodeURIComponent(text);
   nextIntakeStep(4);
 }
 

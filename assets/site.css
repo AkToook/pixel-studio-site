@@ -320,3 +320,8 @@ body.pd-skin .pd-constat h2 em{font-style:normal;color:var(--pd-blue)}
 .pd-rel span{display:block;margin-top:6px;font-size:14.5px;line-height:1.45;color:var(--pd-muted)}
 @media(max-width:900px){.pd-skin .pd-rel ul{grid-template-columns:1fr 1fr}}
 @media(max-width:560px){.pd-rel{margin-top:56px}.pd-skin .pd-rel ul{grid-template-columns:1fr}}
+
+/* Fil d'Ariane des pages service + ville */
+.pd-skin .pd-bc{font-size:13.5px;line-height:1.5;color:#5C6170;padding:24px 0 0;margin:0;background:none;position:static;height:auto;display:block;border:0}
+.pd-skin .pd-bc a{color:#004FE6;text-decoration:underline;text-underline-offset:2px}
+.pd-skin .pd-bc span[aria-current]{color:#0B0B0F;font-weight:600}

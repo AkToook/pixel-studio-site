@@ -53,26 +53,24 @@ function navHtml(cta) {
 
 const FOOT_COLS =
   '      <div>\n        <a href="/" class="pdn-logo"><i aria-hidden="true">P.</i>Pixeldor</a>\n' +
-  '        <p>Sites web, web apps et applications mobiles sur mesure, à Paris et Casablanca.</p>\n' +
-  '        <p>+33 6 20 75 75 17</p>\n      </div>\n' +
-  '      <div>\n        <h3>Paris</h3>\n        <ul>\n' +
-  [['agence-web-paris', 'Agence web Paris'], ['agence-web-restaurant-paris', 'Site restaurant'], ['agence-web-avocat-paris', 'Site avocat'],
-    ['agence-web-coiffeur-paris', 'Site coiffeur'], ['agence-web-plombier-paris', 'Site plombier'], ['agence-web-electricien-paris', 'Site électricien'],
-    ['agence-web-osteopathe-paris', 'Site ostéopathe'], ['agence-web-comptable-paris', 'Site expert-comptable'], ['agence-web-coach-sportif-paris', 'Site coach sportif'],
-    ['agence-web-photographe-paris', 'Site photographe'], ['agence-web-auto-ecole-paris', 'Site auto-école']]
+  '        <p>Agence web et marketing digital au Maroc : sites web, web apps, applications mobiles et campagnes Google et Meta.</p>\n' +
+  '        <p><a href="https://wa.me/212787489791" target="_blank" rel="noopener">+212 7 87 48 97 91</a></p>\n      </div>\n' +
+  '      <div>\n        <h3>Maroc</h3>\n        <ul>\n' +
+  [['agence-web-casablanca', 'Agence web Casablanca'], ['agence-web-rabat', 'Agence web Rabat'], ['agence-web-marrakech', 'Agence web Marrakech'],
+    ['agence-web-tanger', 'Agence web Tanger'], ['agence-web-agadir', 'Agence web Agadir'], ['creation-site-web-maroc', 'Création de site web au Maroc']]
     .map(([h, t]) => '          <li><a href="/' + h + '.html">' + t + '</a></li>\n').join('') +
-  '        </ul>\n      </div>\n' +
-  '      <div>\n        <h3>Casablanca</h3>\n        <ul>\n' +
-  [['agence-web-casablanca', 'Agence web Casablanca'], ['agence-web-restaurant-casablanca', 'Site restaurant'], ['agence-web-medecin-casablanca', 'Site médecin et clinique'],
-    ['agence-web-immobilier-casablanca', 'Site immobilier'], ['agence-web-ecommerce-casablanca', 'Site e-commerce'], ['creation-site-web-maroc', 'Guide Maroc']]
-    .map(([h, t]) => '          <li><a href="/' + h + '.html">' + t + '</a></li>\n').join('') +
-  '          <li><a href="/agence-web-rabat.html">Rabat</a> · <a href="/agence-web-marrakech.html">Marrakech</a> · <a href="/agence-web-tanger.html">Tanger</a> · <a href="/agence-web-agadir.html">Agadir</a></li>\n' +
   '          <li><a href="/ar/agence-web-casablanca.html" lang="ar">الدار البيضاء بالعربية</a></li>\n' +
-  '          <li><a href="https://wa.me/212788330413" target="_blank" rel="noopener">+212 7 88 33 04 13</a></li>\n' +
+  '        </ul>\n      </div>\n' +
+  '      <div>\n        <h3>À Casablanca</h3>\n        <ul>\n' +
+  [['creation-site-web-casablanca', 'Création de site web'], ['creation-application-mobile-casablanca', 'Application mobile'], ['creation-web-app-casablanca', 'Web app'],
+    ['landing-page-casablanca', 'Landing page'], ['logiciel-interne-casablanca', 'Logiciel interne'], ['agence-web-restaurant-casablanca', 'Site restaurant'],
+    ['agence-web-medecin-casablanca', 'Site médecin et clinique'], ['agence-web-immobilier-casablanca', 'Site immobilier'], ['agence-web-ecommerce-casablanca', 'Site e-commerce']]
+    .map(([h, t]) => '          <li><a href="/' + h + '.html">' + t + '</a></li>\n').join('') +
   '        </ul>\n      </div>\n' +
   '      <div>\n        <h3>Pixeldor</h3>\n        <ul>\n' +
-  [['services', 'Services'], ['portfolio', 'Réalisations'], ['recrutement', 'On recrute'], ['agence', "L'agence"], ['blog', 'Blog'], ['contact', 'Contact']]
+  [['services', 'Services'], ['portfolio', 'Réalisations'], ['agence', "L'agence"], ['recrutement', 'On recrute'], ['blog', 'Blog'], ['contact', 'Contact']]
     .map(([h, t]) => '          <li><a href="/' + h + '.html">' + t + '</a></li>\n').join('') +
+  '          <li class="pdf-fr">Aussi en France : <a href="/agence-web-paris.html">Agence web Paris</a></li>\n' +
   '        </ul>\n      </div>\n';
 
 const FOOT_HREFS = new Set((FOOT_COLS.match(/href="([^"]+)"/g) || []).map((h) => h.slice(6, -1))
