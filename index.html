@@ -840,33 +840,27 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
           <p class="hq-q" tabindex="-1">Quel est votre objectif ?</p>
           <div class="hq-cs">
             <button type="button" class="hq-c" aria-pressed="false" data-v="Avoir plus de clients">Avoir plus de clients</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Être visible sur Google">Être visible sur Google</button>
             <button type="button" class="hq-c" aria-pressed="false" data-v="Vendre en ligne">Vendre en ligne</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Gagner du temps (automatiser)">Gagner du temps (automatiser)</button>
             <button type="button" class="hq-c" aria-pressed="false" data-v="Lancer un nouveau projet">Lancer un nouveau projet</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Moderniser mon image">Moderniser mon image</button>
+            <button type="button" class="hq-c" aria-pressed="false" data-v="Gagner du temps (automatiser)">Gagner du temps (automatiser)</button>
           </div>
         </div>
         <div class="hq-s" data-k="activite">
           <p class="hq-q" tabindex="-1">Quelle est votre activité ?</p>
           <div class="hq-cs">
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Restaurant ou café">Restaurant ou café</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Santé ou beauté">Santé ou beauté</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Immobilier ou BTP">Immobilier ou BTP</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Commerce ou e-commerce">Commerce ou e-commerce</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Startup">Startup</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Industrie">Industrie</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="B2B">B2B</button>
+            <button type="button" class="hq-c" aria-pressed="false" data-v="Commerce ou restaurant">Commerce ou restaurant</button>
+            <button type="button" class="hq-c" aria-pressed="false" data-v="Services (santé, immobilier, BTP…)">Services (santé, immobilier, BTP…)</button>
+            <button type="button" class="hq-c" aria-pressed="false" data-v="Startup ou tech">Startup ou tech</button>
             <button type="button" class="hq-c" aria-pressed="false" data-v="Autre activité">Autre activité</button>
           </div>
         </div>
-        <div class="hq-s" data-k="delai">
-          <p class="hq-q" tabindex="-1">Quand voulez-vous démarrer ?</p>
+        <div class="hq-s" data-k="budget">
+          <p class="hq-q" tabindex="-1">Quel est votre budget ?</p>
           <div class="hq-cs">
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Dès que possible">Dès que possible</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Dans le mois">Dans le mois</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Dans 2 à 3 mois">Dans 2 à 3 mois</button>
-            <button type="button" class="hq-c" aria-pressed="false" data-v="Je me renseigne">Je me renseigne</button>
+            <button type="button" class="hq-c" aria-pressed="false" data-fr="Moins de 1&nbsp;000&nbsp;€" data-ma="Moins de 10&nbsp;000&nbsp;DH">Moins de 10&nbsp;000&nbsp;DH</button>
+            <button type="button" class="hq-c" aria-pressed="false" data-fr="1&nbsp;000 à 3&nbsp;000&nbsp;€" data-ma="10&nbsp;000 à 30&nbsp;000&nbsp;DH">10&nbsp;000 à 30&nbsp;000&nbsp;DH</button>
+            <button type="button" class="hq-c" aria-pressed="false" data-fr="Plus de 3&nbsp;000&nbsp;€" data-ma="Plus de 30&nbsp;000&nbsp;DH">Plus de 30&nbsp;000&nbsp;DH</button>
+            <button type="button" class="hq-c" aria-pressed="false" data-v="Je ne sais pas encore">Je ne sais pas encore</button>
           </div>
         </div>
         <div class="hq-s" data-k="contact">
@@ -884,8 +878,8 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
         <div class="hq-foot"><button type="button" class="hq-back" id="hq-back" hidden>← Retour</button><p class="hq-note">Gratuit, sans engagement, réponse sous 24 h. Ou <a href="https://wa.me/212787489791?text=Bonjour%20Pixeldor%2C%20je%20souhaite%20r%C3%A9server%20un%20appel%20gratuit" target="_blank" rel="noopener">écrivez-nous sur WhatsApp</a>.</p></div>
       </form>
     </div>
-    <script>(function(){var f=document.getElementById('heroForm');if(!f)return;var S=f.querySelectorAll('.hq-s'),n=S.length,i=0,A={},bk=document.getElementById('hq-back'),num=document.getElementById('hq-n'),bar=document.getElementById('hq-bar');function go(k,fo){i=k;S.forEach(function(s,j){s.classList.toggle('on',j===k)});bk.hidden=k===0;num.textContent=(k+1)+' / '+n;bar.style.width=((k+1)/n*100)+'%';if(fo){var q=S[k].querySelector('.hq-q');if(q)q.focus({preventScroll:true})}}f.querySelectorAll('.hq-c').forEach(function(b){b.addEventListener('click',function(){var s=b.closest('.hq-s');s.querySelectorAll('.hq-c').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});A[s.dataset.k]=b.dataset.v;setTimeout(function(){go(Math.min(i+1,n-1),1)},200)})});bk.addEventListener('click',function(){go(Math.max(0,i-1),1)});window.hqAnswers=A;go(0)})();
-function submitHero(e){if(e)e.preventDefault();var g=function(i){return document.getElementById(i).value.trim()},n=g('hq-name'),p=g('hq-phone'),co=g('hq-company'),A=window.hqAnswers||{},er=document.getElementById('hq-err'),f=document.getElementById('heroForm');er.className='hq-err';if(!n||!co||p.replace(/\D/g,'').length<9){er.textContent='Indiquez votre nom, votre entreprise et votre numéro WhatsApp.';return false}er.textContent='';var Q=new URLSearchParams(location.search),d={offre:'Accueil du site (QCM)',nom:n,tel:p,entreprise:co,secteur:A.activite||'',website:f.website.value,answers:[{q:'Besoin',r:A.besoin||''},{q:'Objectif',r:A.objectif||''},{q:'Activité',r:A.activite||''},{q:'Démarrage',r:A.delai||''}].filter(function(x){return x.r}),url:location.origin+location.pathname};['utm_source','utm_campaign','utm_content','fbclid'].forEach(function(k){if(Q.get(k))d[k]=Q.get(k)});try{var ck=function(c){var r=document.cookie.match('(?:^|; )'+c+'=([^;]*)');return r?decodeURIComponent(r[1]):''};d.fbp=ck('_fbp');d.fbc=ck('_fbc')||(Q.get('fbclid')?'fb.1.'+Date.now()+'.'+Q.get('fbclid'):'')}catch(x){}try{fetch('https://pixel-studio-site.vercel.app/api/lead',{method:'POST',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)})}catch(x){}try{if(window.fbq)fbq('track','Lead',{content_name:d.offre})}catch(x){}var x='Bonjour Pixeldor,\n\nDemande de devis :\n- Besoin : '+(A.besoin||'Non précisé')+'\n- Objectif : '+(A.objectif||'Non précisé')+'\n- Activité : '+(A.activite||'Non précisée')+'\n- Démarrage : '+(A.delai||'Non précisé')+'\n\nNom : '+n+(co?'\nEntreprise : '+co:'')+'\nWhatsApp : '+p,a=document.createElement('a');a.href='https://wa.me/212787489791?text='+encodeURIComponent(x);a.target='_blank';a.rel='noopener noreferrer';document.body.appendChild(a);a.click();a.remove();f.reset();er.className='hq-err ok';er.textContent='Merci '+n.split(' ')[0]+', votre demande est envoyée. On vous répond sous 24 h.';return false}</script>
+    <script>(function(){var f=document.getElementById('heroForm');if(!f)return;var S=f.querySelectorAll('.hq-s'),n=S.length,i=0,A={},bk=document.getElementById('hq-back'),num=document.getElementById('hq-n'),bar=document.getElementById('hq-bar');function go(k,fo){i=k;S.forEach(function(s,j){s.classList.toggle('on',j===k)});bk.hidden=k===0;num.textContent=(k+1)+' / '+n;bar.style.width=((k+1)/n*100)+'%';if(fo){var q=S[k].querySelector('.hq-q');if(q)q.focus({preventScroll:true})}}f.querySelectorAll('.hq-c').forEach(function(b){b.addEventListener('click',function(){var s=b.closest('.hq-s');s.querySelectorAll('.hq-c').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false')});A[s.dataset.k]=b.dataset.v||b.textContent.trim();setTimeout(function(){go(Math.min(i+1,n-1),1)},200)})});bk.addEventListener('click',function(){go(Math.max(0,i-1),1)});window.hqAnswers=A;go(0)})();
+function submitHero(e){if(e)e.preventDefault();var g=function(i){return document.getElementById(i).value.trim()},n=g('hq-name'),p=g('hq-phone'),co=g('hq-company'),A=window.hqAnswers||{},er=document.getElementById('hq-err'),f=document.getElementById('heroForm');er.className='hq-err';if(!n||!co||p.replace(/\D/g,'').length<9){er.textContent='Indiquez votre nom, votre entreprise et votre numéro WhatsApp.';return false}er.textContent='';var Q=new URLSearchParams(location.search),d={offre:'Accueil du site (QCM)',nom:n,tel:p,entreprise:co,secteur:A.activite||'',website:f.website.value,answers:[{q:'Besoin',r:A.besoin||''},{q:'Objectif',r:A.objectif||''},{q:'Activité',r:A.activite||''},{q:'Budget',r:A.budget||''}].filter(function(x){return x.r}),url:location.origin+location.pathname};['utm_source','utm_campaign','utm_content','fbclid'].forEach(function(k){if(Q.get(k))d[k]=Q.get(k)});try{var ck=function(c){var r=document.cookie.match('(?:^|; )'+c+'=([^;]*)');return r?decodeURIComponent(r[1]):''};d.fbp=ck('_fbp');d.fbc=ck('_fbc')||(Q.get('fbclid')?'fb.1.'+Date.now()+'.'+Q.get('fbclid'):'')}catch(x){}try{fetch('https://pixel-studio-site.vercel.app/api/lead',{method:'POST',keepalive:true,headers:{'Content-Type':'text/plain'},body:JSON.stringify(d)})}catch(x){}try{if(window.fbq)fbq('track','Lead',{content_name:d.offre})}catch(x){}var x='Bonjour Pixeldor,\n\nDemande de devis :\n- Besoin : '+(A.besoin||'Non précisé')+'\n- Objectif : '+(A.objectif||'Non précisé')+'\n- Activité : '+(A.activite||'Non précisée')+'\n- Budget : '+(A.budget||'Non précisé')+'\n\nNom : '+n+(co?'\nEntreprise : '+co:'')+'\nWhatsApp : '+p,a=document.createElement('a');a.href='https://wa.me/212787489791?text='+encodeURIComponent(x);a.target='_blank';a.rel='noopener noreferrer';document.body.appendChild(a);a.click();a.remove();f.reset();er.className='hq-err ok';er.textContent='Merci '+n.split(' ')[0]+', votre demande est envoyée. On vous répond sous 24 h.';return false}</script>
   </div>
 </section>
 

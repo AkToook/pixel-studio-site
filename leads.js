@@ -70,7 +70,7 @@
   wrap('submitHero',function(){
     var A=window.hqAnswers||{};
     return {source:'QCM accueil (haut de page)',type:A.besoin||'',objectif:A.objectif||'',activite:A.activite||'',
-      delai:A.delai||'',entreprise:val('hq-company'),nom:val('hq-name'),email:val('hq-email'),tel:val('hq-phone')};
+      budget:A.budget||'',entreprise:val('hq-company'),nom:val('hq-name'),email:val('hq-email'),tel:val('hq-phone')};
   });
 
   // Petit formulaire maquette
