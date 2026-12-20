@@ -22,7 +22,7 @@
 .pd-dd-menu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:10px;min-width:300px;background:#fff;border:1px solid #E8ECF4;border-radius:18px;box-shadow:0 22px 50px rgba(11,11,15,.12);padding:12px;z-index:2000;text-align:left;font-family:'Poppins',system-ui,sans-serif}
 .pd-dd-menu::before{content:"";position:absolute;top:-14px;left:0;right:0;height:14px}
 .pd-dd:hover .pd-dd-menu,.pd-dd:focus-within .pd-dd-menu,.pd-dd.open .pd-dd-menu{display:block}
-.pd-dd-menu .pd-dd-h{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#6B7280;padding:10px 12px 4px}
+.pd-dd-menu .pd-dd-h{display:block;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#5C6170;padding:10px 12px 4px}
 .pd-dd-menu a{display:block;padding:8px 12px;border-radius:10px;color:#0B0B0F!important;font-weight:500;font-size:14px;white-space:nowrap;text-decoration:none}
 .pd-dd-menu a:hover{background:#F5F7FC;color:#0057FF!important}
 .pd-dd-menu a.pd-dd-all{margin-top:6px;border-top:1px solid #E8ECF4;border-radius:0 0 10px 10px;color:#0057FF!important;font-weight:600}
@@ -48,7 +48,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 <!--pdn-->
 <div class="pdn" id="pdn" role="banner">
   <div class="pdn-in">
-    <a href="/" class="pdn-logo" aria-label="Pixeldor, accueil"><i aria-hidden="true">P.</i>Pixeldor</a>
+    <a href="/" class="pdn-logo"><i aria-hidden="true">P.</i>Pixeldor<span class="pd-vh">, accueil</span></a>
     <ul class="pdn-menu" id="pdnMenu">
       <li><span class="pdn-dd"><a href="/services.html">Services</a><span class="pdn-dd-menu"><span class="pdn-dd-h">Studio de développement</span><a href="/creation-site-vitrine.html">Sites web</a><a href="/creation-application-mobile.html">Applications mobiles</a><a href="/creation-web-app.html">Web apps</a><a href="/creation-crm-erp.html">CRM / ERP</a><span class="pdn-dd-h">Agence de croissance et de visibilité</span><a href="/referencement-seo.html">SEO</a><a href="/google-ads.html">Google Ads</a><a href="/meta-ads.html">Meta Ads</a><span class="pdn-dd-h">Cabinet de conseil en stratégie et en croissance</span><a href="/conseil-strategie-digitale.html">Audits</a><a class="pdn-dd-all" href="/services.html">Tous les services</a></span></span></li>
       <li><a href="/portfolio.html">Réalisations</a></li>
@@ -82,10 +82,10 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 .hub-fam{margin-top:34px}.hub-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:14px}
 .hub-card{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #E8ECF4;border-radius:20px;padding:26px;color:#0B0B0F;transition:border-color .2s,transform .2s}
 .hub-card:hover{border-color:#0057FF;transform:translateY(-2px)}
-.hub-card h3{font-size:20px;font-weight:700}.hub-card p{color:#6B7280;font-size:14.5px;line-height:1.55;flex:1}
+.hub-card h3{font-size:20px;font-weight:700}.hub-card p{color:#5C6170;font-size:14.5px;line-height:1.55;flex:1}
 .hub-pr{font-weight:700;color:#0057FF}.hub-go{font-weight:600;font-size:14px}
 .svc-mk{display:none!important;}.x-mk{display:inline-flex;background:#F5F7FC;border:1px solid #E8ECF4;border-radius:50px;padding:4px;gap:4px}
-.svc-mk button{border:0;background:transparent;font:600 14px 'Poppins',sans-serif;padding:8px 18px;border-radius:50px;cursor:pointer;color:#6B7280}
+.svc-mk button{border:0;background:transparent;font:600 14px 'Poppins',sans-serif;padding:8px 18px;border-radius:50px;cursor:pointer;color:#5C6170}
 .svc-mk button.on{background:#0057FF;color:#fff}
 @media(max-width:900px){.hub-grid{grid-template-columns:1fr}}
 </style>
@@ -305,7 +305,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
         <p>+33 6 20 75 75 17</p>
       </div>
       <div>
-        <h4>Paris</h4>
+        <h3>Paris</h3>
         <ul>
           <li><a href="/agence-web-paris.html">Agence web Paris</a></li>
           <li><a href="/agence-web-restaurant-paris.html">Site restaurant</a></li>
@@ -321,7 +321,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
         </ul>
       </div>
       <div>
-        <h4>Casablanca</h4>
+        <h3>Casablanca</h3>
         <ul>
           <li><a href="/agence-web-casablanca.html">Agence web Casablanca</a></li>
           <li><a href="/agence-web-restaurant-casablanca.html">Site restaurant</a></li>
@@ -335,7 +335,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
         </ul>
       </div>
       <div>
-        <h4>Pixeldor</h4>
+        <h3>Pixeldor</h3>
         <ul>
           <li><a href="/services.html">Services</a></li>
           <li><a href="/portfolio.html">Réalisations</a></li>
@@ -351,7 +351,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
       <span><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgv.html">CGV</a><a href="/cookies.html" id="cnilReopen">Cookies</a></span>
     </div>
   </div>
-  <div class="pdf-mark" aria-hidden="true">Pixel<span>dor</span></div>
+  <div class="pdf-mark" aria-hidden="true">Pixel<span data-t="dor"></span></div>
 </div>
 <!--/pdf-->
 

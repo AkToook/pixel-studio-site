@@ -38,7 +38,7 @@ const DROPDOWN = '<span class="pdn-dd"><a href="/services.html">Services</a><spa
 function navHtml(cta) {
   const ext = /^https?:/.test(cta) ? ' target="_blank" rel="noopener"' : '';
   return '<!--pdn-->\n<div class="pdn" id="pdn" role="banner">\n  <div class="pdn-in">\n' +
-    '    <a href="/" class="pdn-logo" aria-label="Pixeldor, accueil"><i aria-hidden="true">P.</i>Pixeldor</a>\n' +
+    '    <a href="/" class="pdn-logo"><i aria-hidden="true">P.</i>Pixeldor<span class="pd-vh">, accueil</span></a>\n' +
     '    <ul class="pdn-menu" id="pdnMenu">\n' +
     '      <li>' + DROPDOWN + '</li>\n' +
     '      <li><a href="/portfolio.html">Réalisations</a></li>\n' +
@@ -55,14 +55,14 @@ const FOOT_COLS =
   '      <div>\n        <a href="/" class="pdn-logo"><i aria-hidden="true">P.</i>Pixeldor</a>\n' +
   '        <p>Sites web, web apps et applications mobiles sur mesure, à Paris et Casablanca.</p>\n' +
   '        <p>+33 6 20 75 75 17</p>\n      </div>\n' +
-  '      <div>\n        <h4>Paris</h4>\n        <ul>\n' +
+  '      <div>\n        <h3>Paris</h3>\n        <ul>\n' +
   [['agence-web-paris', 'Agence web Paris'], ['agence-web-restaurant-paris', 'Site restaurant'], ['agence-web-avocat-paris', 'Site avocat'],
     ['agence-web-coiffeur-paris', 'Site coiffeur'], ['agence-web-plombier-paris', 'Site plombier'], ['agence-web-electricien-paris', 'Site électricien'],
     ['agence-web-osteopathe-paris', 'Site ostéopathe'], ['agence-web-comptable-paris', 'Site expert-comptable'], ['agence-web-coach-sportif-paris', 'Site coach sportif'],
     ['agence-web-photographe-paris', 'Site photographe'], ['agence-web-auto-ecole-paris', 'Site auto-école']]
     .map(([h, t]) => '          <li><a href="/' + h + '.html">' + t + '</a></li>\n').join('') +
   '        </ul>\n      </div>\n' +
-  '      <div>\n        <h4>Casablanca</h4>\n        <ul>\n' +
+  '      <div>\n        <h3>Casablanca</h3>\n        <ul>\n' +
   [['agence-web-casablanca', 'Agence web Casablanca'], ['agence-web-restaurant-casablanca', 'Site restaurant'], ['agence-web-medecin-casablanca', 'Site médecin et clinique'],
     ['agence-web-immobilier-casablanca', 'Site immobilier'], ['agence-web-ecommerce-casablanca', 'Site e-commerce'], ['creation-site-web-maroc', 'Guide Maroc']]
     .map(([h, t]) => '          <li><a href="/' + h + '.html">' + t + '</a></li>\n').join('') +
@@ -70,7 +70,7 @@ const FOOT_COLS =
   '          <li><a href="/ar/agence-web-casablanca.html" lang="ar">الدار البيضاء بالعربية</a></li>\n' +
   '          <li><a href="https://wa.me/212788330413" target="_blank" rel="noopener">+212 7 88 33 04 13</a></li>\n' +
   '        </ul>\n      </div>\n' +
-  '      <div>\n        <h4>Pixeldor</h4>\n        <ul>\n' +
+  '      <div>\n        <h3>Pixeldor</h3>\n        <ul>\n' +
   [['services', 'Services'], ['portfolio', 'Réalisations'], ['recrutement', 'On recrute'], ['agence', "L'agence"], ['blog', 'Blog'], ['contact', 'Contact']]
     .map(([h, t]) => '          <li><a href="/' + h + '.html">' + t + '</a></li>\n').join('') +
   '        </ul>\n      </div>\n';
@@ -83,7 +83,7 @@ function footHtml(more) {
     (more ? '    <p class="pdf-more"><span>Voir aussi</span>' + more + '</p>\n' : '') +
     '    <div class="pdf-legal">\n      <span>© 2026 Pixeldor</span>\n' +
     '      <span><a href="/mentions-legales.html">Mentions légales</a><a href="/confidentialite.html">Confidentialité</a><a href="/cgv.html">CGV</a><a href="/cookies.html" id="cnilReopen">Cookies</a></span>\n' +
-    '    </div>\n  </div>\n  <div class="pdf-mark" aria-hidden="true">Pixel<span>dor</span></div>\n</div>\n<!--/pdf-->';
+    '    </div>\n  </div>\n  <div class="pdf-mark" aria-hidden="true">Pixel<span data-t="dor"></span></div>\n</div>\n<!--/pdf-->';
 }
 
 // Résout un lien de l'ancien pied de page en chemin absolu du site.
