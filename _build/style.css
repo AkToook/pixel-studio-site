@@ -405,6 +405,8 @@ footer{margin:var(--gut) var(--gut) 0;background:var(--sky);color:var(--ink);bor
 .fab-wa svg{width:28px;height:28px;flex:none;color:#fff}
 .fab-q{display:none}
 @media(min-width:1000px){.fab{transform:none}}
+/* Le bouton flottant ne doit jamais recouvrir le QCM du haut de page */
+body.hq-vis .fab{transform:translateY(170%);pointer-events:none}
 .mid-cta{margin-top:56px}
 
 /*LEGACY*/
