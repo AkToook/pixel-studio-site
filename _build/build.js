@@ -54,6 +54,7 @@ const htmlMa = [
   ["var mk='fr',cached=null;", "var mk='ma',cached=null;"],
   ["var m=(d&&d.country==='MA')?'ma':'fr'", "var m=(d&&/^(FR|BE|CH|LU|MC)$/.test(d.country))?'fr':'ma'"]
 ].reduce((h, [a, c]) => h.split(a).join(c), html);
-fs.writeFileSync(path.join(root, 'index.html'), htmlMa);
+// Aucun prix sur le site : tout est sur devis (voir _prix.js).
+fs.writeFileSync(path.join(root, 'index.html'), require('../_prix.js').sansPrix(htmlMa));
 console.log('index.html', (html.length / 1024).toFixed(1), 'Ko |', 'css', (css.length / 1024).toFixed(1), 'Ko | lg', lgCss.split('\n').length, 'lignes');
 for (const k of ['Poppins', 'rotWord', 'class="wa"', 'fonts.googleapis']) console.log(' reste «' + k + '» :', html.split(k).length - 1);

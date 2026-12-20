@@ -26,13 +26,13 @@ const SERVICES = {
     what: 'un site web',
     slug: 'creation-site-web', label: 'Création de site web', low: 'création de site web', short: 'Site web',
     h1: (c) => 'Création de site web à <em>' + c + '</em>',
-    title: (c) => 'Création de site web à ' + c + ' dès 5 900 DH | Pixeldor',
-    desc: (c) => 'Création de site web à ' + c + ' : design sur mesure, textes rédigés, WhatsApp et Google Maps. Site vitrine dès 5 900 DH, maquette en 48 h.',
+    title: (c) => 'Création de site web à ' + c + ' : devis gratuit | Pixeldor',
+    desc: (c) => 'Création de site web à ' + c + ' : design sur mesure, textes rédigés, WhatsApp et Google Maps. Devis gratuit, maquette en 48 h.',
     lead: (c) => 'Pixeldor crée des sites web sur mesure pour les entreprises ' + c.de + ' : un design créé pour vous, des textes rédigés, un site rapide sur téléphone, relié à WhatsApp et à Google Maps. La maquette de la page d\'accueil arrive en 48 h et vous la validez avant le développement.',
-    stat: ['5 900', ' DH', 'Prix de départ d\'un site vitrine'],
+    stat: ['48', ' h', 'Pour voir la maquette'],
     generic: ['/creation-site-vitrine.html', 'Tout sur la création de site vitrine'],
     included: ['Maquette de la page d\'accueil en 48 h, validée avant le développement', 'Design sur mesure, pas de modèle acheté', 'Textes rédigés pour vous', 'Site rapide et adapté au téléphone', 'Bouton WhatsApp, appel en un clic et formulaire de contact', 'Bases du référencement Google : titres, descriptions, vitesse', 'Deux révisions, trois mois de support, le code vous appartient'],
-    price: 'Un site vitrine démarre à 5 900 DH (offre Essentiel, jusqu\'à 7 pages). Le nom de domaine et l\'hébergement, enregistrés à votre nom, s\'ajoutent à part.',
+    price: 'Le prix est fixé sur devis, après un appel de trente minutes : il dépend du nombre de pages, des langues et des fonctions (réservation, catalogue, formulaire). Le nom de domaine et l\'hébergement, enregistrés à votre nom, s\'ajoutent à part.',
     delay: 'La maquette arrive sous 48 h ; le site est ensuite livré entre 72 h et deux semaines selon son ampleur.',
     min: 5900,
     extra: (c) => 'Pour être trouvé ensuite, voyez notre <a href="/referencement-seo.html">agence SEO</a> et l\'optimisation de votre <a href="/fiche-google-maps.html">fiche Google Maps</a>.',
@@ -43,12 +43,12 @@ const SERVICES = {
     slug: 'creation-application-mobile', label: 'Création d\'application mobile', low: 'création d\'application mobile', short: 'Application mobile',
     h1: (c) => 'Création d\'application mobile à <em>' + c + '</em>',
     title: (c) => 'Création d\'application mobile à ' + c + ' | Pixeldor',
-    desc: (c) => 'Création d\'application mobile à ' + c + ' : iPhone et Android, réservation, fidélité, commande ou outil terrain. Dès 24 900 DH, devis gratuit.',
+    desc: (c) => 'Création d\'application mobile à ' + c + ' : iPhone et Android, réservation, fidélité, commande ou outil terrain. Devis gratuit.',
     lead: (c) => 'Pixeldor conçoit des applications mobiles pour les entreprises ' + c.de + ' : réservation, fidélité, commande ou outil pour vos équipes sur le terrain. Une seule application, disponible sur iPhone et Android, simple à utiliser et publiée sur les stores.',
-    stat: ['24 900', ' DH', 'Prix de départ d\'une application'],
+    stat: ['3', ' mois', 'De support après la mise en ligne'],
     generic: ['/creation-application-mobile.html', 'Tout sur la création d\'application mobile'],
     included: ['Cadrage des fonctions et des écrans', 'Design des écrans iPhone et Android', 'Développement de l\'application', 'Comptes utilisateurs et notifications', 'Publication sur l\'App Store et Google Play', 'Trois mois de support, le code vous appartient'],
-    price: 'Une application mobile démarre à 24 900 DH pour une première version avec les fonctions essentielles. Les comptes développeur Apple (environ 99 $ par an) et Google (25 $ une fois) et les serveurs restent à votre charge.',
+    price: 'Le prix est fixé sur devis, après le cadrage : il dépend du nombre d\'écrans et de fonctions de la première version. Les comptes développeur Apple (environ 99 $ par an) et Google (25 $ une fois) et les serveurs restent à votre charge.',
     delay: 'Le planning est fixé dans le devis, après le cadrage. Vous testez les écrans sur votre téléphone avant le développement, puis des versions de test régulières.',
     min: 24900,
     extra: (c) => 'Si vos clients n\'ont pas besoin d\'installer quelque chose, une <a href="/creation-web-app.html">web app</a> coûte souvent moins cher.',
@@ -59,12 +59,12 @@ const SERVICES = {
     slug: 'creation-web-app', label: 'Création de web app', low: 'création de web app', short: 'Web app',
     h1: (c) => 'Création de web app à <em>' + c + '</em>',
     title: (c) => 'Création de web app à ' + c + ' : outil sur mesure | Pixeldor',
-    desc: (c) => 'Création de web app à ' + c + ' : espace client, réservation, tableau de bord, outil interne ou SaaS. Dès 24 900 DH, code livré, devis gratuit.',
+    desc: (c) => 'Création de web app à ' + c + ' : espace client, réservation, tableau de bord, outil interne ou SaaS. Code livré, devis gratuit.',
     lead: (c) => 'Pixeldor développe des web apps pour les entreprises ' + c.de + ' : espace client, prise de rendez-vous, tableau de bord, outil interne ou première version d\'un SaaS. Un outil construit pour votre métier, accessible depuis n\'importe quel navigateur, sur ordinateur comme sur téléphone.',
-    stat: ['24 900', ' DH', 'Prix de départ d\'une web app'],
+    stat: ['3', ' mois', 'De support après la mise en ligne'],
     generic: ['/creation-web-app.html', 'Tout sur la création de web app'],
     included: ['Atelier de cadrage : fonctions indispensables et priorités', 'Maquettes des écrans principaux', 'Développement de l\'application et de sa base de données', 'Comptes utilisateurs et accès sécurisés', 'Hébergement configuré et mise en ligne', 'Formation à l\'utilisation', 'Trois mois de support, le code vous appartient'],
-    price: 'Une web app démarre à 24 900 DH pour une première version avec les fonctions essentielles. Le prix final dépend du nombre d\'écrans et de fonctions : vous recevez un devis fixe après le cadrage.',
+    price: 'Le prix est fixé sur devis, pour une première version avec les fonctions essentielles. Il dépend du nombre d\'écrans et de fonctions : vous recevez un devis fixe après le cadrage.',
     delay: 'En général quelques semaines pour une première version, livrée par étapes pour que vous testiez au fur et à mesure. Le planning précis est donné avec le devis.',
     min: 24900,
     extra: (c) => 'Pour un outil qui gère toute l\'entreprise, voyez aussi nos <a href="/creation-crm-erp.html">CRM et ERP sur mesure</a>.',
@@ -75,12 +75,12 @@ const SERVICES = {
     slug: 'landing-page', label: 'Landing page', low: 'landing page', short: 'Landing page',
     h1: (c) => 'Landing page à <em>' + c + '</em> : une page, une action',
     title: (c) => 'Création de landing page à ' + c + ' | Pixeldor',
-    desc: (c) => 'Création de landing page à ' + c + ' pour vos campagnes Google Ads et Meta Ads : une page rapide, un message, une action. Dès 5 900 DH.',
+    desc: (c) => 'Création de landing page à ' + c + ' pour vos campagnes Google Ads et Meta Ads : une page rapide, un message, une action. Devis gratuit.',
     lead: (c) => 'Une landing page est une page unique, pensée pour une seule action : demander un devis, réserver, s\'inscrire ou écrire sur WhatsApp. Pixeldor les conçoit pour les entreprises ' + c.de + ' qui lancent une offre ou une campagne publicitaire, avec un texte écrit pour convaincre et une page rapide sur téléphone.',
-    stat: ['5 900', ' DH', 'Dans notre offre site vitrine'],
+    stat: ['48', ' h', 'Pour voir la maquette'],
     generic: ['/creation-site-vitrine.html', 'Notre offre site web et landing page'],
     included: ['Maquette en 48 h, validée avant le développement', 'Un message clair et une seule action, écrits pour vous', 'Formulaire ou bouton WhatsApp avec un message déjà rédigé', 'Page rapide et adaptée au téléphone', 'Page prête pour la mesure des conversions de vos campagnes', 'Deux révisions, trois mois de support, le code vous appartient'],
-    price: 'Une landing page fait partie de notre offre site vitrine, qui démarre à 5 900 DH. Le devis, gratuit, précise le nombre de sections, les langues et les outils à relier.',
+    price: 'Le prix d\'une landing page est fixé sur devis. Le devis, gratuit, précise le nombre de sections, les langues et les outils à relier.',
     delay: 'Comme un site vitrine : la maquette sous 48 h, puis une mise en ligne entre 72 h et deux semaines selon son ampleur.',
     min: 5900,
     extra: (c) => 'Pour lui envoyer du trafic, voyez notre <a href="/google-ads.html">agence Google Ads</a> et notre <a href="/meta-ads.html">agence Meta Ads</a>.',
@@ -91,12 +91,12 @@ const SERVICES = {
     slug: 'logiciel-interne', label: 'Logiciel interne', low: 'logiciel interne', short: 'Logiciel interne',
     h1: (c) => 'Logiciel interne sur mesure à <em>' + c + '</em>',
     title: (c) => 'Logiciel interne sur mesure à ' + c + ' | Pixeldor',
-    desc: (c) => 'Logiciel interne sur mesure à ' + c + ' : clients, devis, commandes, stocks et plannings dans un seul outil. Dès 24 900 DH, CRM et ERP sur devis.',
+    desc: (c) => 'Logiciel interne sur mesure à ' + c + ' : clients, devis, commandes, stocks et plannings dans un seul outil. Devis gratuit.',
     lead: (c) => 'Clients, devis, commandes, stocks, plannings, équipes : Pixeldor réunit dans un seul outil ce qui est aujourd\'hui éparpillé entre Excel, WhatsApp et plusieurs logiciels. Un logiciel interne construit autour de la façon de travailler des entreprises ' + c.de + ', pas l\'inverse.',
-    stat: ['24 900', ' DH', 'Prix de départ d\'un outil web'],
+    stat: ['3', ' mois', 'De support après la mise en ligne'],
     generic: ['/creation-crm-erp.html', 'Tout sur nos CRM et ERP sur mesure'],
     included: ['Atelier de cadrage : vos processus actuels et ce qu\'il faut automatiser', 'Maquettes des écrans principaux', 'Modules selon vos besoins : clients, devis, factures, stocks, plannings, équipes', 'Comptes utilisateurs, rôles et accès sécurisés', 'Import de vos données existantes (Excel, ancien logiciel)', 'Connexion à vos outils : site web, e-mail, WhatsApp, comptabilité', 'Formation de l\'équipe, trois mois de support, le code vous appartient'],
-    price: 'Un outil interne sous forme de web app démarre à 24 900 DH. Un CRM ou un ERP complet est chiffré sur devis, selon le nombre de modules et d\'utilisateurs, avec un prix fixe découpé par module.',
+    price: 'Un logiciel interne est chiffré sur devis, selon le nombre de modules et d\'utilisateurs, avec un prix fixe découpé par module.',
     delay: 'Livraison module par module : vous testez au fur et à mesure, puis nous importons vos données et formons l\'équipe. Le planning précis est donné avec le devis.',
     min: 24900,
     extra: (c) => 'Le même savoir-faire sert à nos <a href="/creation-web-app.html">web apps sur mesure</a>.',
@@ -177,7 +177,7 @@ function page(s, c) {
   const msg = wa('Bonjour, je souhaite un devis : ' + S.low + ' à ' + name);
   const faq = [
     ['Combien coûte ' + S.what + ' à ' + name + ' ?',
-      S.price + ' Le paiement se fait en deux fois, 40 % à la commande et 60 % à la livraison, en trois fois au-delà de 20 000 DH. Le devis est gratuit et fixé avant de commencer.'],
+      S.price + ' Le paiement se fait en deux fois, 40 % à la commande et 60 % à la livraison, en trois fois possible pour les projets importants. Le devis est gratuit et fixé avant de commencer.'],
     ['En combien de temps est-ce prêt ?', S.delay],
     ['Avez-vous un bureau à ' + name + ' ?', 'Non : Pixeldor n\'a ni bureau ni adresse au Maroc, et nous préférons le dire. Le projet se cadre en visio, puis se suit sur WhatsApp au ' + TEL + ' et par e-mail.' + C.visit],
     ['Dans quelles langues ?', 'Les textes sont rédigés ' + C.langs + '. Nous prévoyons les langues dès la maquette pour ne rien reprendre ensuite.'],
@@ -187,8 +187,7 @@ function page(s, c) {
   const ld = [
     { '@context': 'https://schema.org', '@type': 'Service', name: h1txt.replace(' : une page, une action', ''), serviceType: S.label, url,
       areaServed: { '@type': 'City', name, containedInPlace: { '@type': 'Country', name: 'Maroc' } },
-      provider: { '@type': 'ProfessionalService', name: 'Pixeldor', url: SITE + '/', telephone: '+' + WA_NUM, image: SITE + '/og-cover.jpg' },
-      offers: { '@type': 'Offer', priceSpecification: { '@type': 'PriceSpecification', minPrice: S.min, priceCurrency: 'MAD' } } },
+      provider: { '@type': 'ProfessionalService', name: 'Pixeldor', url: SITE + '/', telephone: '+' + WA_NUM, image: SITE + '/og-cover.jpg' } },
     { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Accueil', item: SITE + '/' },
       { '@type': 'ListItem', position: 2, name: 'Agence web ' + name, item: SITE + C.hub },
@@ -197,7 +196,7 @@ function page(s, c) {
   ].map((o) => '<script type="application/ld+json">\n' + JSON.stringify(o) + '\n</script>\n').join('');
 
   const others = ORDER_S.filter((x) => x !== s).map((x) => card('/' + file(x, c), SERVICES[x].short + ' à ' + name, pitch(x, name))).join('');
-  const cities = ORDER_C.filter((x) => x !== c).map((x) => card('/' + file(s, x), S.label + ' à ' + CITIES[x].name, 'Les besoins des entreprises ' + CITIES[x].de + ', les mêmes prix.')).join('');
+  const cities = ORDER_C.filter((x) => x !== c).map((x) => card('/' + file(s, x), S.label + ' à ' + CITIES[x].name, 'Les besoins des entreprises ' + CITIES[x].de + ', le même accompagnement.')).join('');
   const up = card(S.generic[0], S.generic[1], 'Ce qui est inclus, la méthode et les prix, sans ville.') +
     card(C.hub, 'Agence web à ' + name, 'Tous nos services et nos pages métiers à ' + name + '.') +
     card('/creation-site-web-maroc.html', 'Création de site web au Maroc', 'Prix, délais et méthode, ville par ville.');
@@ -276,7 +275,7 @@ ${S.included.map((t) => '      <li><span>' + t + '</span></li>').join('\n')}
   <section style="border-top:1px solid rgba(11,11,15,0.042);padding-top:80px">
     <div class="sec-tag">Prix</div>
     <h2>Combien coûte ${S.what}<br>à ${name} ?</h2>
-    <p class="sec-lead" style="margin-bottom:0">${S.price} Comparez avec les prix du marché dans notre guide sur le <a href="/blog/prix-site-web-maroc.html" style="text-decoration:underline">prix d'un site web au Maroc</a>.</p>
+    <p class="sec-lead" style="margin-bottom:0">${S.price} Pour situer les prix du marché, lisez notre guide sur le <a href="/blog/prix-site-web-maroc.html" style="text-decoration:underline">prix d'un site web au Maroc</a>.</p>
   </section>
 
   <section style="border-top:1px solid rgba(11,11,15,0.042);padding-top:80px">

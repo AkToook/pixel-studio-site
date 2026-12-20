@@ -14,6 +14,8 @@ Mode d'emploi :
 - Accueil : modifier `_build/body.html` ou `_build/style.css`, puis `node _build/build.js` (ne jamais toucher `index.html` à la main).
 
 ## En cours (20/12/2026)
+
+- [x] **Prix retirés du site (20/12/2026)** : tout est « sur devis ». Script `_prix.js` (réutilisable, appelé aussi par `_build/build.js` pour l'accueil) ; `_villes.js` et `_links.js` corrigés à la source. On garde les fourchettes du marché des guides, les tarifs Wix, l'hébergement, le .ma, les budgets des formulaires et les résultats clients. Pages pub noindex (`pub-*`, `offre-site-web`) : seuls des budgets de formulaire restent. À relancer après toute régénération des anciens générateurs (`_generate-pages.js`, `_generate-niche-pages.js`) : `node _prix.js`.
 - [x] Remplacer les deux anciens numéros (+212 7 88 33 04 13, +33 6 20 75 75 17) par +212 787-489791 partout
 - [x] Remplacer tous les liens Calendly par « Réservez un appel gratuit » vers WhatsApp
 - [x] Retirer LifeOS, Arena Pizza et Imobuycash des pages ; mettre Pizza Reims, Drip Moto, Maison Rivage, Arc de Triomphe Auto

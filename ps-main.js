@@ -60,7 +60,7 @@ function handleContact(e){
 
 // Option modal
 function openOptionModal(label){
-  const waTexts={'Pack design ADS / LinkedIn · +390€':'Je%20veux%20le%20Pack%20design%20ADS','Campagne Google Ads · +750€':'Je%20veux%20la%20campagne%20Google%20Ads'};
+  const waTexts={'Pack design ADS / LinkedIn · +sur devis':'Je%20veux%20le%20Pack%20design%20ADS','Campagne Google Ads · +sur devis':'Je%20veux%20la%20campagne%20Google%20Ads'};
   const sub=document.getElementById('optionModalSub'),wa=document.getElementById('optionWhatsapp'),m=document.getElementById('optionModal');
   if(sub) sub.textContent=label;
   if(wa) wa.href='https://wa.me/212787489791?text='+(waTexts[label]||'Je%20veux%20en%20savoir%20plus');
