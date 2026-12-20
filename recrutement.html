@@ -21,7 +21,7 @@ nav{background:rgba(255,255,255,0.97);border-bottom:1px solid rgba(11,11,15,0.05
 
 /* ── HEADER ── */
 .page-header{padding:64px 0 48px;text-align:center}
-.hiring-tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--green);background:rgba(22,163,74,.08);border:1px solid rgba(22,163,74,.2);padding:7px 16px;border-radius:50px;margin-bottom:22px}
+.hiring-tag{display:inline-flex;align-items:center;gap:8px;font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#166534;background:rgba(22,163,74,.08);border:1px solid rgba(22,163,74,.2);padding:7px 16px;border-radius:50px;margin-bottom:22px}
 .hiring-dot{width:7px;height:7px;border-radius:50%;background:var(--green);animation:pulse 1.8s ease-in-out infinite}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(22,163,74,.5)}60%{box-shadow:0 0 0 7px rgba(22,163,74,0)}}
 .page-header h1{font-family:var(--display);font-size:clamp(32px,6vw,56px);font-weight:900;letter-spacing:-.04em;line-height:1.05;margin-bottom:14px}
@@ -85,7 +85,7 @@ nav{background:rgba(255,255,255,0.97);border-bottom:1px solid rgba(11,11,15,0.05
 /* ── SUCCESS ── */
 .success-box{text-align:center;padding:40px 0 80px}
 .success-icon{font-size:56px;margin-bottom:20px;display:block}
-.success-box h2{font-family:var(--display);font-size:28px;font-weight:900;letter-spacing:-.03em;margin-bottom:10px}
+.success-box h2,.success-box .success-t{color:var(--pd-ink,#0B0B0F);line-height:1.1;font-family:var(--display);font-size:28px;font-weight:900;letter-spacing:-.03em;margin-bottom:10px}
 .success-box p{color:var(--muted);margin-bottom:6px}
 .success-box strong{color:#0B0B0F}
 .success-note{background:rgba(22,163,74,.08);border:1px solid rgba(22,163,74,.2);border-radius:12px;padding:16px 20px;margin:24px 0;font-size:13.5px;color:rgba(11,11,15,0.7);line-height:1.6}
@@ -200,7 +200,7 @@ footer a{color:var(--accent)}
   <div class="step" id="step3">
     <div class="success-box">
       <span class="success-icon">🎉</span>
-      <h2>Candidature envoyée !</h2>
+      <p class="success-t">Candidature envoyée !</p>
       <p>On revient vers toi sous <strong>48h</strong>.</p>
       <div class="success-note" id="successNote"></div>
       <a href="index.html" style="display:inline-block;margin-top:8px;font-family:var(--display);font-size:14px;font-weight:700;color:var(--accent)">← Retour au site</a>
@@ -219,7 +219,7 @@ footer a{color:var(--accent)}
         <p>+33 6 20 75 75 17</p>
       </div>
       <div>
-        <h3>Paris</h3>
+        <h3 aria-level="2">Paris</h3>
         <ul>
           <li><a href="/agence-web-paris.html">Agence web Paris</a></li>
           <li><a href="/agence-web-restaurant-paris.html">Site restaurant</a></li>
@@ -235,7 +235,7 @@ footer a{color:var(--accent)}
         </ul>
       </div>
       <div>
-        <h3>Casablanca</h3>
+        <h3 aria-level="2">Casablanca</h3>
         <ul>
           <li><a href="/agence-web-casablanca.html">Agence web Casablanca</a></li>
           <li><a href="/agence-web-restaurant-casablanca.html">Site restaurant</a></li>
@@ -249,7 +249,7 @@ footer a{color:var(--accent)}
         </ul>
       </div>
       <div>
-        <h3>Pixeldor</h3>
+        <h3 aria-level="2">Pixeldor</h3>
         <ul>
           <li><a href="/services.html">Services</a></li>
           <li><a href="/portfolio.html">Réalisations</a></li>

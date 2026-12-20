@@ -8,7 +8,12 @@ const between = (a, b, from = 0) => { const i = old.indexOf(a, from); if (i < 0)
 
 // Second pixel Meta (Pixeldor CRM), ajouté à côté du premier dans le même chargeur.
 const headTop = old.slice(0, old.indexOf('<link rel="preconnect" href="https://fonts.googleapis.com">'))
-  .replace("fbq('init','2430569001081411');", "fbq('init','2430569001081411');fbq('init','1478661860502688');");
+  .replace("fbq('init','2430569001081411');", "fbq('init','2430569001081411');fbq('init','1478661860502688');")
+  // Titre et descriptions : « agence web et marketing digital » (mots-clés visés), Casablanca et Paris.
+  .split('Agence web & Google Ads à Casablanca | Pixeldor').join('Agence web et marketing digital à Casablanca | Pixeldor')
+  .replace('content="Pixeldor crée vos sites web, web apps et applications mobiles à Paris et Casablanca. Devis gratuit, livraison en 72 h à 2 semaines."', 'content="Pixeldor, agence web et marketing digital à Casablanca et Paris : sites web, web apps, applications mobiles, Google Ads, Meta Ads et SEO. Devis gratuit."')
+  .replace('content="Sites web, web apps et applications mobiles sur mesure. Devis gratuit."', 'content="Agence web et marketing digital : sites web, web apps, applications mobiles, Google Ads, Meta Ads et SEO. Devis gratuit."')
+  .replace('content="Sites web, web apps et applications mobiles sur mesure à Paris et Casablanca."', 'content="Agence web et marketing digital à Casablanca et Paris : sites, applications, Google Ads, Meta Ads et SEO."');
 const jsonld = between('<script type="application/ld+json">', '<style>');
 const lgCss = old.split('\n').filter(l => /^\.lg[{\-. ]/.test(l)).join('\n');
 const legacyCss = between('/* Cookies */', '/* Responsive */');

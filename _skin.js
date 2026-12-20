@@ -179,7 +179,23 @@ function applySkin(html, rel) {
     // 6. Script du menu.
     if (!html.includes('/assets/site.js')) html = html.replace(/<\/body>/i, '<script src="/assets/site.js" defer></script>\n</body>');
   }
+  // 7. Ordre des titres : un titre ne descend jamais de plus d'un niveau à la fois. Quand la page saute
+  //    un niveau (h2 puis h4), on déclare le bon niveau aux lecteurs d'écran sans changer la balise ni le style.
+  html = fixHeadingLevels(html);
   return html;
+}
+
+function fixHeadingLevels(html) {
+  const stack = []; // titres ouverts : { n: niveau de la balise, eff: niveau annoncé }
+  return html.replace(/<h([1-6])\b([^>]*)>/g, (all, n, attrs) => {
+    n = +n; attrs = attrs.replace(/\s+aria-level="\d"/, '');
+    while (stack.length && stack[stack.length - 1].n > n) stack.pop();
+    const top = stack[stack.length - 1];
+    let eff;
+    if (top && top.n === n) eff = top.eff; // même balise que le titre précédent : même niveau
+    else { eff = top ? Math.min(n, top.eff + 1) : n; stack.push({ n, eff }); }
+    return '<h' + n + attrs + (eff !== n ? ' aria-level="' + eff + '"' : '') + '>';
+  });
 }
 
 function listPages() {

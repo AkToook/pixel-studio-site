@@ -4,7 +4,7 @@ html,body{background:var(--cream);color:var(--ink);font-family:'Poppins',system-
 .wrap{max-width:560px;margin:0 auto;padding:22px 18px 40px}
 .brand{display:flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.06em;font-size:15px}
 .brand i{width:26px;height:26px;border-radius:7px;background:var(--b);color:#fff;display:grid;place-items:center;font-style:normal;font-size:15px}
-.tag{display:inline-block;margin-top:22px;background:var(--r);color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;padding:6px 10px;border-radius:6px}
+.tag{display:inline-block;margin-top:22px;background:#D92D20;color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;padding:6px 10px;border-radius:6px}
 h1{font-size:31px;line-height:1.12;font-weight:900;margin-top:12px}
 h1 em{font-style:normal;color:var(--b)}
 .price{margin-top:12px;font-size:17px;font-weight:600}
