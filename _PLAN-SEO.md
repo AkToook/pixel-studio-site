@@ -28,11 +28,11 @@ Ces tâches tournent quand l'app Claude est ouverte et que le PC est allumé. Si
 - [x] robots.txt : on ne bloque plus recrutement (le noindex suffit). Outils internes (tracker, scripts WhatsApp, démo Dar Zitoune) en noindex (20/12).
 - [ ] Demandes d'indexation quotidiennes jusqu'à vider la file (72 pages, environ 9 jours).
 - [ ] **Reda (5 min)** : créer Bing Webmaster Tools et importer le site depuis Search Console (bouton « Importer »). Bing alimente aussi ChatGPT et Copilot.
-- [ ] **Reda** : créer ou compléter la **fiche Google Business Profile de Pixeldor à Casablanca** (catégorie « Concepteur de sites Web », lien vers agence-web-casablanca.html, numéro +212 787-489791, photos, premiers avis clients). Pour les recherches locales, c'est le levier le plus fort.
+- [ ] **Reda, en cours le 20/12** : créer ou compléter la **fiche Google Business Profile de Pixeldor à Casablanca** (catégorie « Concepteur de sites Web », lien vers agence-web-casablanca.html, numéro +212 787-489791, photos, premiers avis clients). Pour les recherches locales, c'est le levier le plus fort.
 
-## Étape 2 : moins de pages faibles (décision de Reda)
+## Étape 2 : les pages faibles
 
-- [ ] Décider du sort des ~155 pages de villes françaises en noindex. Proposition : les supprimer et rediriger leurs visiteurs vers agence-web-paris.html, en ne gardant que Paris et quelques métiers à Paris. Google lit alors moins de pages faibles et revient plus souvent sur les pages Maroc. À ne faire que si tu es d'accord : la vitrine internationale reste assurée par Paris.
+- [x] Décision de Reda (20/12) : on **garde** les ~155 pages de villes françaises en noindex. Ne pas les supprimer. Si le bilan du lundi montre que les pages Maroc restent « détectées, non indexées » après la file d'indexation, on en reparle.
 - [ ] Sortir `tracker_prospects_reims.html` du site public : il contient une centaine de numéros et d'emails de prospects lisibles par tout le monde (il est maintenant en noindex, mais toujours en ligne).
 
 ## Étape 3 : des pages qui méritent la 1re place (semaines 2 à 6)
