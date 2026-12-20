@@ -15,7 +15,7 @@ Mode d'emploi :
 
 ## En cours (20/12/2026)
 
-- [ ] **Demandes d'indexation Search Console (≈ 8 par jour max)** : faites le 20/12 → accueil, agence-web-casablanca, les 5 pages Casablanca, creation-site-web-rabat. À faire ensuite, dans l'ordre : creation-site-web-marrakech, creation-site-web-tanger, creation-site-web-agadir, agence-web-rabat, agence-web-marrakech, agence-web-tanger, agence-web-agadir, creation-site-web-maroc, creation-site-vitrine, creation-application-mobile, creation-web-app, puis les autres pages ville (application, web app, landing, logiciel) de Rabat, Marrakech, Tanger, Agadir. Le reste est couvert par le sitemap.
+- [x] **SEO automatisé (20/12/2026)** : plan complet dans `_PLAN-SEO.md`. Demandes d'indexation chaque jour à 9 h depuis `_indexation.txt` (tâche programmée), contrôle Search Console chaque lundi (bilan dans `_SEO-suivi.md`), `node _seo-check.js --fix` avant chaque mise en ligne.
 - [x] **Prix retirés du site (20/12/2026)** : tout est « sur devis ». Script `_prix.js` (réutilisable, appelé aussi par `_build/build.js` pour l'accueil) ; `_villes.js` et `_links.js` corrigés à la source. On garde les fourchettes du marché des guides, les tarifs Wix, l'hébergement, le .ma, les budgets des formulaires et les résultats clients. Pages pub noindex (`pub-*`, `offre-site-web`) : seuls des budgets de formulaire restent. À relancer après toute régénération des anciens générateurs (`_generate-pages.js`, `_generate-niche-pages.js`) : `node _prix.js`.
 - [x] Remplacer les deux anciens numéros (+212 7 88 33 04 13, +33 6 20 75 75 17) par +212 787-489791 partout
 - [x] Remplacer tous les liens Calendly par « Réservez un appel gratuit » vers WhatsApp
