@@ -6,9 +6,9 @@ const old = execSync('git show 3ddb3a9:index.html', { cwd: root, maxBuffer: 1 <<
 const part = f => fs.readFileSync(path.join(__dirname, f), 'utf8').replace(/\r\n/g, '\n');
 const between = (a, b, from = 0) => { const i = old.indexOf(a, from); if (i < 0) throw new Error('introuvable : ' + a); const j = old.indexOf(b, i + a.length); if (j < 0) throw new Error('introuvable : ' + b); return old.slice(i, j); };
 
-// Second pixel Meta (Pixeldor CRM), ajouté à côté du premier dans le même chargeur.
+// Pixel Meta : la base figée porte l'ancien identifiant, remplacé par celui de Pixeldor CRM (le seul utilisé).
 const headTop = old.slice(0, old.indexOf('<link rel="preconnect" href="https://fonts.googleapis.com">'))
-  .replace("fbq('init','2430569001081411');", "fbq('init','2430569001081411');fbq('init','1478661860502688');")
+  .replace("fbq('init','2430569001081411');", "fbq('init','1478661860502688');")
   // Titre et descriptions : « agence web et marketing digital » (mots-clés visés), Casablanca et Paris.
   .split('Agence web & Google Ads à Casablanca | Pixeldor').join('Agence web et marketing digital à Casablanca | Pixeldor')
   .replace('content="Pixeldor crée vos sites web, web apps et applications mobiles à Paris et Casablanca. Devis gratuit, livraison en 72 h à 2 semaines."', 'content="Pixeldor, agence web et marketing digital à Casablanca et partout au Maroc : sites web, web apps, applications mobiles, Google Ads, Meta Ads et SEO. Devis gratuit."')
