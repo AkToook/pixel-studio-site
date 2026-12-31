@@ -1,8 +1,6 @@
 # File d'attente des demandes d'indexation Search Console (une URL par ligne, la plus importante en haut).
 # La tâche programmée « Pixeldor : demandes d'indexation » prend les premières chaque jour (≈ 8 par jour, limite Google),
 # puis les déplace dans _indexation-faites.txt. Pour pousser une page en priorité : mets-la tout en haut.
-https://pixelstudioo.fr/agence-web-tanger.html
-https://pixelstudioo.fr/agence-web-agadir.html
 https://pixelstudioo.fr/creation-site-restaurant.html
 https://pixelstudioo.fr/blog/restaurant-invisible-google.html
 https://pixelstudioo.fr/blog/wix-squarespace-ou-site-sur-mesure-2026.html
